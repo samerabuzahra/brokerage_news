@@ -1,5 +1,43 @@
 [
  {
+  "id": "8465ca0da6e8",
+  "title": "Brent Crude Price $95.44: OPEC+ Set to Hold Q1 2027 Output",
+  "link": "https://financefeeds.com/brent-crude-oil-price-95-44-sunday-opec-plus-set-to-hold-q1-2027-output-bull-98-bear-92-57/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T13:43:59Z",
+  "summary": "Updated 29 November 2026. Brent crude for January delivery last settled at $95.44 a barrel on Friday 27 November, down 1.2 percent on the day but up 3.1 percent for the week (ICE Brent via CNBC). Futures reopen ahead of Monday's session. OPEC+ ministers began a series of virtual…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/offshore-oil-rig-brent-crude-price-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "301708d19c40",
+  "title": "Dow Jones 50,775: Salesforce Results and Jobs Data This Week",
+  "link": "https://financefeeds.com/dow-jones-50775-sunday-week-ahead-salesforce-and-jobs-data-bull-51770-bear-49595/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T13:14:47Z",
+  "summary": "Updated 29 November 2026. The Dow Jones Industrial Average last closed at 50,774.94 on Friday 27 November, up 591.99 points or 1.18 percent in the half session that ended at 1:00 p.m. ET (CNBC; Yahoo Finance). Dow futures reopen at 6:00 p.m. ET on Sunday. The index gained 5.5…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-broad-street-facade-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "432d84efe6ad",
   "title": "Oracle Stock $107.13: Quarter Ends Monday, Results Date Next",
   "link": "https://financefeeds.com/oracle-orcl-stock-107-sunday-week-ahead-fiscal-quarter-ends-monday-bull-114-bear-99/",
@@ -7,11 +45,12 @@
   "feed": "FinanceFeeds",
   "published": "2026-11-29T13:14:30Z",
   "summary": "Updated 29 November 2026. Oracle (NYSE: ORCL) last closed at $107.13 on Friday 27 November, up 3.13 percent in the half session that ended at 1:00 p.m. ET (StockAnalysis; CNBC). US markets are shut for the weekend, so that is still the latest price. The stock is 7.8 percent…",
-  "image": "https://financefeeds.com/wp-content/uploads/2024/06/FF-Thumb.jpg",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/oracle-san-jose-wordmark-760x428.jpg",
   "section": "deals",
   "also": [],
   "assets": [
-   "Equities"
+   "Equities",
+   "Wealth"
   ],
   "regions": [
    "Americas"
