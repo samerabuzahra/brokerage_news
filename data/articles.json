@@ -1,5 +1,68 @@
 [
  {
+  "id": "4a72b112619e",
+  "title": "CZ Threatens Legal Action Over Netflix’s FTX Drama…",
+  "link": "https://financefeeds.com/cz-threatens-legal-action-over-netflixs-ftx-drama-the-altruists/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T16:54:59Z",
+  "summary": "Binance founder Changpeng Zhao is consulting lawyers over his portrayal in Netflix's cryptocurrency drama The Altruists , accusing the streaming company of misrepresenting his relationship with convicted FTX founder Sam Bankman-Fried. Speaking at Binance Blockchain Week in…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/CZ-760x428.jpg",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "c1c84adb15cc",
+  "title": "Russian Investor Vitaly Bezrodnykh Reportedly Holds…",
+  "link": "https://financefeeds.com/russian-investor-vitaly-bezrodnykh-reportedly-holds-multibillion-dollar-tether-stake/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T16:10:11Z",
+  "summary": "Russian venture capitalist Vitaly Bezrodnykh holds a previously undisclosed multibillion-dollar equity stake in Tether, the issuer of the world's largest stablecoin, USDT, according to a November 28 report by the Financial Times citing people familiar with the investment…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Tether-Backs-Stablecoin-Payments-Across-17-Countries-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "74b2ce5e8550",
+  "title": "Pots Money’s IBS Token Crashes 100% After $5.71…",
+  "link": "https://financefeeds.com/pots-moneys-ibs-token-crashes-100-after-5-71-million-exploit-on-bnb-chain/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T15:40:15Z",
+  "summary": "Decentralized finance protocol Pots Money suffered an exploit on BNB Smart Chain on November 29, resulting in the withdrawal of approximately $5.71 million in USDT from its IBS liquidity pool. The incident involved an account with privileged governance permissions and caused the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/03/‘ClickFix-Hackers-Impersonate-VCs-Hijack-QuickLens-in-Latest-Crypto-Attacks-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "8465ca0da6e8",
   "title": "Brent Crude Price $95.44: OPEC+ Set to Hold Q1 2027 Output",
   "link": "https://financefeeds.com/brent-crude-oil-price-95-44-sunday-opec-plus-set-to-hold-q1-2027-output-bull-98-bear-92-57/",
@@ -49275,42 +49338,6 @@
   "assets": [
    "Equities",
    "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "dc67e39ba3cd",
-  "title": "SEC Charges Two Individuals With Orchestrating Fraud Scheme That Targeted Veterans",
-  "link": "https://www.sec.gov/newsroom/press-releases/2026-97-sec-charges-two-individuals-orchestrating-fraud-scheme-targeted-veterans",
-  "source": "SEC",
-  "feed": "SEC",
-  "published": "2026-09-30T16:42:15Z",
-  "summary": "The Securities and Exchange Commission today announced charges against Christopher Kenji Dinelli and Jacob David “Kobe” Frankel for allegedly orchestrating a fraud scheme that raised more than $8.7 million from 35 investors through their fund, Beyond…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "c0d0f7cfe841",
-  "title": "SEC Proposes Amendments to Expand Responsible Retailization of Private Markets",
-  "link": "https://www.sec.gov/newsroom/press-releases/2026-96-sec-proposes-amendments-expand-responsible-retailization-private-markets",
-  "source": "SEC",
-  "feed": "SEC",
-  "published": "2026-09-30T15:45:00Z",
-  "summary": "The Securities and Exchange Commission today voted to propose rule amendments that would facilitate capital formation in the public and private markets by expanding retail investor choice and promoting innovation in regulated fund structures while…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
   ],
   "regions": [
    "Americas"
