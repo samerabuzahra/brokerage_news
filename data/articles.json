@@ -1,5 +1,61 @@
 [
  {
+  "id": "432d84efe6ad",
+  "title": "Oracle Stock $107.13: Quarter Ends Monday, Results Date Next",
+  "link": "https://financefeeds.com/oracle-orcl-stock-107-sunday-week-ahead-fiscal-quarter-ends-monday-bull-114-bear-99/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T13:14:30Z",
+  "summary": "Updated 29 November 2026. Oracle (NYSE: ORCL) last closed at $107.13 on Friday 27 November, up 3.13 percent in the half session that ended at 1:00 p.m. ET (StockAnalysis; CNBC). US markets are shut for the weekend, so that is still the latest price. The stock is 7.8 percent…",
+  "image": "https://financefeeds.com/wp-content/uploads/2024/06/FF-Thumb.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6a2d9613149d",
+  "title": "Intel Stock $57.40: Down 12.7% in November Into Month-End",
+  "link": "https://financefeeds.com/intel-intc-stock-57-sunday-week-ahead-down-12-7-percent-in-november-bull-62-bear-51/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-29T13:14:11Z",
+  "summary": "Updated 29 November 2026. Intel (NASDAQ: INTC) last closed at $57.40 on Friday 27 November, up 5.38 percent in the half session that ended at 1:00 p.m. ET (CNBC; Yahoo Finance). US markets are shut for the weekend, so that is still the latest price. Against the 30 October close…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-headquarters-santa-clara-2023-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "5c019c9fe6cb",
+  "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+  "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-11-29T12:43:57Z",
+  "summary": "In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was shocked by clips of the Netflix show running on X.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/d3b0012ee91ace25714d9cd726e345705bb5bdd1-3000x1688.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "bbee892d2ef4",
   "title": "Banks Opened the Door to Crypto. Most Advisors Still Want…",
   "link": "https://financefeeds.com/financial-advisors-crypto-valuation-banks/",
@@ -665,6 +721,7 @@
   ],
   "regions": [
    "Americas",
+   "UK & Europe",
    "Asia Pacific"
   ],
   "img_checked": true
