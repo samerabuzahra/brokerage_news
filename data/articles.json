@@ -1,5 +1,158 @@
 [
  {
+  "id": "dde19577dfb8",
+  "title": "CME Group plans to launch two new Carbon offset futures in Jan 2027",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/cme-group-plans-to-launch-two-new-carbon-offset-futures-in-jan-2027/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T07:07:26Z",
+  "summary": "International derivatives marketplace CME Group today announced plans to launch two new Carbon offset futures on January 25, 2027.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/10/CME-Group-HQ-Fall-2025-Long-View.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "9e3b27ef4d11",
+  "title": "AI Agents Signal The End of Traditional Software Interfaces in Post-Trade",
+  "link": "https://www.tradersmagazine.com/am/ai-agents-signal-the-end-of-traditional-software-interfaces-in-post-trade/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-11-30T07:00:00Z",
+  "summary": "By Christian Nentwich, CEO of Duco.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/Christian-Nentwich.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "0a469f1a0656",
+  "title": "Flow Traders APAC COO (and ex CEO) Fabian Rijlaarsdam departs",
+  "link": "https://fxnewsgroup.com/forex-news/executives/flow-traders-apac-coo-and-ex-ceo-fabian-rijlaarsdam-departs/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T06:55:26Z",
+  "summary": "Fabian Rijlaarsdam had been with the Amsterdam headquartered market maker, prop trading and liquidity provider for nine years.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/Fabian-Rijlaarsdam-Flow-Traders.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "ee47cff82c05",
+  "title": "Capital.com Hires Former Oanda Risk Chief Mark Chesterman",
+  "link": "https://www.financemagnates.com/executives/capitalcom-hires-former-oanda-risk-chief-mark-chesterman/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Executives",
+  "published": "2026-11-30T06:50:39Z",
+  "summary": "Capital.com has appointed industry veteran Mark Chesterman as its new Chief Risk Officer (CRO). Chesterman recently stepped down from his role at OANDA Europe Limited to lead Capital.com’s global risk strategy and operational governance. Expressing his enthusiasm for the role on…",
+  "image": "https://images.financemagnates.com/images/Mark%20Chesterman%2C%20Chief%20Risk%20Officer%2C%20Capital.com_id_3535eff7-9430-45b2-aeac-98b8095e8c58_size900.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a43c5d01e02d",
+  "title": "Futures Prop Firms Are Competing on More Than Challenge Fees",
+  "link": "https://www.financemagnates.com/forex/futures-prop-firms-are-competing-on-more-than-challenge-fees/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-11-30T06:33:36Z",
+  "summary": "Futures are taking a growing share of the funded trader market from the CFD model. An industry survey cited by Finance Magnates in August found that a $100,000 futures evaluation averaged about $193, compared with $419 for a comparable CFD evaluation. Price, however, is only…",
+  "image": "https://images.financemagnates.com/images/Futures%20Prop%20Firms_id_4f4b054d-2982-4962-a36d-d4b7d723ed31_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fbc66e8070fe",
+  "title": "ASIC disqualifies Shane Allan Rose for five years",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-disqualifies-shane-allan-rose-for-five-years/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T06:18:48Z",
+  "summary": "ASIC has disqualified Queensland director Shane Allan Rose from managing corporations for the maximum period of five years.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/ASIC-office.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "ea73801c87f4",
+  "title": "PayModum Launches Closed-Loop ACH with RTP and FedNow Payouts for the US Market",
+  "link": "https://www.financemagnates.com/thought-leadership/paymodum-launches-closed-loop-ach-with-rtp-and-fednow-payouts-for-the-us-market/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-11-30T06:12:48Z",
+  "summary": "PayModum, a global payment and technology provider, today announced the launch of its closed-loop ACH solution featuring real-time payouts via Real-Time Payments (RTP) and FedNow for merchants operating in the United States. Designed to streamline high-volume online transaction…",
+  "image": "https://images.financemagnates.com/images/PayModum_id_f6818b00-a687-413a-8ed1-ad003d767d0d_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6a1c17e8eab5",
+  "title": "Capital.com hires OANDA alum Mark Chesterman as Chief Risk Officer",
+  "link": "https://fxnewsgroup.com/forex-news/executives/capital-com-hires-oanda-alum-mark-chesterman-as-chief-risk-officer/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T05:58:13Z",
+  "summary": "Mark Chesterman had been with OANDA for seven years in London, serving as Chief Risk Officer since 2022.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/10/Mark-Chesterman-OANDA.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
   "id": "8b45bf427a8f",
   "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
   "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
@@ -2224,7 +2377,7 @@
   "source": "Private Banker International",
   "feed": "Private Banker International",
   "published": "2026-11-27T10:41:41Z",
-  "summary": "Bedford’s retirement brings an end to a three-decade career focused on private client investment management.",
+  "summary": "Bedford’s retirement brings an end to an over three-decade career focused on private client investment management.",
   "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/11/jm-shutterstock_1935252497.jpg",
   "section": "people",
   "also": [],
