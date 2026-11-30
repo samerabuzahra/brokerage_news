@@ -1,5 +1,448 @@
 [
  {
+  "id": "085dd12d3e6f",
+  "title": "Merit Buys Its Way Into Northern California With $930M RIA",
+  "link": "https://www.advisorhub.com/merit-buys-its-way-into-northern-california-with-930m-ria/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-11-30T15:17:12Z",
+  "summary": "The acquisition of Roof Eidam Maycock Peralta gives Merit its first Bay Area office.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2026/11/merit.png",
+  "section": "deals",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7a4caa9857d4",
+  "title": "Hoskinson Blasts Trump Over Crypto Corruption Claims",
+  "link": "https://financefeeds.com/hoskinson-blasts-trump-over-crypto-corruption-claims/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T15:14:18Z",
+  "summary": "Cardano founder Charles Hoskinson posted on X on November 29 that the crypto industry's ties to the Trump administration represent \"pervasive, unending graft and corruption,\" warning that expected 2027 congressional investigations will be the \"mother of all investigations\" . He…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Cardano-founder-Charles-Hoskinson-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4f5298cb40cd",
+  "title": "Crypto powers daily payments across Latin America, frequently without users knowing",
+  "link": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-11-30T15:08:11Z",
+  "summary": "From protecting savings against inflation to sending money home and paying abroad, stablecoins are becoming part of everyday finance across Latin America.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/e598d535f763201551f35475180bf01dbf5422a5-5472x3648.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "220c760049e0",
+  "title": "Nvidia Stock Near $149, Down 27% in November as Chip Rivals…",
+  "link": "https://financefeeds.com/nvidia-stock-near-149-down-27-in-november-as-chip-rivals-rally/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T15:06:19Z",
+  "summary": "Nvidia stock traded at $149.10 on Monday, November 30, down 0.92% from Friday's $150.49 close, as the AI chipmaker approached the end of November with a potential monthly loss of 27.1%. The decline contrasted with gains across other semiconductor stocks following a sharp rally…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/NVIDIA-Board-Shuts-Down-Jensen-Huang-Comeback-Talk-760x428.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "c724b34d6d90",
+  "title": "Match-Trade Adds Claude Connector After Launching MCP Tools for Brokers and Prop Firms",
+  "link": "https://www.financemagnates.com/forex/match-trade-adds-claude-connector-after-launching-mcp-tools-for-brokers-and-prop-firms/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-11-30T15:04:21Z",
+  "summary": "Match-Trade Technologies has added its Match-Trader platform to Anthropic’s Claude connector directory, allowing traders to connect their trading accounts to the AI assistant and query account and market data. Brokers and Platforms Extend AI Connectivity The integration follows…",
+  "image": "https://images.financemagnates.com/images/Match-Trader_id_93d245eb-525a-4b4c-a32f-f58b7f846b50_size900.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2406bcdf6d5c",
+  "title": "CFDs broker Admirals giving up FCA license, leaving UK market",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/cfds-broker-admirals-giving-up-fca-license-leaving-uk-market/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T14:59:13Z",
+  "summary": "Admirals brought in 43% of its global Revenue from the UK in 2025, although the Admirals UK entity posted a net loss of £2.03 million.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/Admirals-UK-closing.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "90c4370ada53",
+  "title": "NordFX Connects Trading Accounts to AI Assistants Without…",
+  "link": "https://financefeeds.com/nordfx-connects-trading-accounts-to-ai-assistants-without-confirming-every-order/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T14:58:02Z",
+  "summary": "NordFX has opened its trading and account services to ChatGPT, Claude and other compatible assistants, giving clients the option to review performance, request eligible internal transfers and manage positions through a conversation. The broker’s AI Trading documentation spells…",
+  "image": "https://financefeeds.com/wp-content/uploads/2017/11/robot_gold_tech-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "ec2301303bdc",
+  "title": "Intermex Sues Western Union to Enforce $500 Million Merger…",
+  "link": "https://financefeeds.com/intermex-sues-western-union-to-enforce-500-million-merger-agreement/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T14:38:14Z",
+  "summary": "International Money Express (Intermex) filed a lawsuit against Western Union in the Delaware Court of Chancery on November 24, seeking to compel the payments company to complete its $500 million acquisition at the agreed price of $16 per share in cash. The litigation follows…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Western-Union-Crypto-Wallet-760x428.webp",
+  "section": "deals",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "c45f09d9d8f4",
+  "title": "Deutsche Bank wires Elliptic blockchain risk monitoring into crypto custody controls",
+  "link": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-11-30T14:38:00Z",
+  "summary": "Deutsche Bank has chosen cryptocurrency and blockchain surveillance and analytics specialist Elliptic to support on-chain risk management for its digital asset custody service.",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a8ce080ece25",
+  "title": "South Korea Indicts $261 Million NFT Fraud Operation",
+  "link": "https://financefeeds.com/south-korea-indicts-261-million-nft-fraud/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T14:37:58Z",
+  "summary": "South Korean prosecutors have indicted members of an alleged fraudulent investment organisation linked to approximately 350 billion won ($261 million) in NFT-related fundraising. Investigators also secured 109 billion won ($81.2 million) in suspected criminal proceeds through…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/South-Korea-Crushes-261-Million-NFT-Fraud-Operation-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "cf97f7db8c56",
+  "title": "The WealthStack Podcast: When AI Stops Taking Notes and Starts Driving Growth with Torie Happe",
+  "link": "https://www.wealthmanagement.com/artificial-intelligence/the-wealthstack-podcast-when-ai-stops-taking-notes-and-starts-driving-growth-with-torie-happe",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-11-30T14:35:16Z",
+  "summary": "Jump’s Torie Happe talks about the next phase of AI in wealth management.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt9131d0a3dcbbb1d7/6b0d89fed41bdce2afa72ba5/WS_Torie_Happe_1540x800.png?width=720&quality=80&disable=upscale",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "670543398360",
+  "title": "Vantage reportedly doubles leverage on 24/7 gold CFD",
+  "link": "https://www.leaprate.com/retail-fx-cfd/vantage-reportedly-doubles-leverage-on-24-7-gold-cfd/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-11-30T14:34:16Z",
+  "summary": "Vantage has reportedly raised the maximum leverage on its 24/7 gold contract for difference to 1:1000 from 1:500, though the top ratio applies only to positions of up to 100 ounces outside news periods. The post Vantage reportedly doubles leverage on 24/7 gold CFD first appeared…",
+  "image": "",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3d45faaaf64a",
+  "title": "Admirals Applies to Cancel UK License in Global Retrenchment",
+  "link": "https://www.financemagnates.com/forex/admirals-applies-to-cancel-uk-license-in-global-retrenchment/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-11-30T14:29:10Z",
+  "summary": "Admirals has applied to cancel the UK regulatory authorisation of its London subsidiary. This marks the latest step in a sweeping geographic retrenchment by the Tallinn-based retail broker amid acquisition talks with Infinox. The Financial Conduct Authority’s Financial Services…",
+  "image": "https://images.financemagnates.com/images/Admirals_id_bda5c413-643f-47a8-9e4c-18489141940a_size900.jpg",
+  "section": "regulation",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e2b7d65c6f08",
+  "title": "Tesla and SpaceX Barrel Toward A $3.4 Trillion Deal",
+  "link": "https://financefeeds.com/tesla-and-spacex-barrel-toward-a-3-4-trillion/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T14:21:41Z",
+  "summary": "SpaceX and Tesla are nearing an all-stock merger agreement that could be reached by the end of 2026 or shortly after, The Wall Street Journal reported on November 29, citing people familiar with the talks. The combined entity would be valued at roughly $3.4 trillion, with SpaceX…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Tesla-and-SpaceX-Barrel-Toward-A-3.4-Trillion-Deal.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f3143732b4b2",
+  "title": "Back to the Future of the Liquidity Desk",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/back-to-the-future-of-the-liquidity-desk/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T14:18:00Z",
+  "summary": "Data science, automation and AI are rapidly reshaping how liquidity providers analyse flow, manage risk and make decisions.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/Finalto-Back-to-the-Future-of-the-Liquidity-Desk.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "14750f035469",
+  "title": "Strategy Braces For $2.8 Billion MSCI Selloff Today",
+  "link": "https://financefeeds.com/strategy-braces-for-2-8-billion-msci-selloff/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T14:16:18Z",
+  "summary": "MSCI will delete Strategy's Class A shares from the MSCI USA Index at the market close on November 30, removing the stock from the broader MSCI World and ACWI indexes as well, the index provider confirmed in its November 2026 review . The deletion forces index-tracking funds to…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/strategy-inc-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "e13781d37ac6",
+  "title": "AI investment startup Supertake raises $20m",
+  "link": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-11-30T14:04:00Z",
+  "summary": "Supertake, an investing startup that uses AI to turn users' 'takes' into portfolios, has raised $20 million in a seed funding round.",
+  "image": "",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fb5a6c515b24",
+  "title": "FCA: Talk to Us Before Installing Financial Services AI Agents",
+  "link": "https://www.financemagnates.com/forex/fca-calls-on-financial-ai-agent-developers-to-engage-regulators-before-launch/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-11-30T14:02:22Z",
+  "summary": "The UK Financial Conduct Authority has urged firms developing AI agents for financial services to engage with regulators, including the FCA, before launching their products. It has also outlined examples of good and poor practice as the technology becomes more widely available…",
+  "image": "https://images.financemagnates.com/images/FCA%20%28Shutterstock%29_id_990e027c-e0bd-4b74-9466-e2d145671dff_size900.jpg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e44318dbc4d9",
+  "title": "Equity swaps gain ground against cash in RIA deals, dealmakers say",
+  "link": "https://www.investmentnews.com/ria-news/equity-swaps-gain-ground-over-cash-in-ria-deals-dealmakers-say/269231",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-11-30T14:00:00Z",
+  "summary": "Tax deferral and upside lure sellers toward equity, while costlier debt raises the bar for RIA M&A buyers",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_639316429370738019.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8ec2df85cadb",
+  "title": "Match-Trader lands in Claude’s connector directory as…",
+  "link": "https://financefeeds.com/match-trader-first-trading-platform-claude-directory/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T13:55:40Z",
+  "summary": "Key Facts Match-Trader is the first trading platform listed in Anthropic’s Claude connector directory. Traders connect an account through Match-Trader MCP, a remote server on the Match-Trader API, with no extra software to install. The link is read-only: Claude can view account…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/match-trader-claude-connector-directory-760x428.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "106ee7e3fd16",
+  "title": "SABCOR INDEX to grade every country daily, with an analyst’s signature on each score",
+  "link": "https://www.leaprate.com/platforms-technology/sabcor-index-to-grade-every-country-daily-with-an-analysts-signature-on-each-score/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-11-30T13:54:27Z",
+  "summary": "SABCOR France opens SABCOR INDEX on 14 December 2026. The Paris-based company scores every country from 0 to 100 every day; 60% of each grade is measured by machine and 40% is judged by an analyst, in a ratio that never changes. Country risk is still largely read on a slow…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2026/11/01-globe-country-score.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "cd3abed9b579",
+  "title": "Match-Trader becomes first trading platform in the Claude Connector Directory",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/match-trader-becomes-first-trading-platform-in-the-claude-connector-directory/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-11-30T13:44:46Z",
+  "summary": "The listing gives traders a simple way to connect their Match-Trader account to Claude through Match-Trader MCP.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/Match-Trader-Claude-Connector-Directory.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "463aa06224db",
+  "title": "Iranian Bank Sepah’s UK Subsidiary Faces…",
+  "link": "https://financefeeds.com/iranian-bank-sepahs-uk-subsidiary-faces-administration-after-failure-warning/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-11-30T13:42:23Z",
+  "summary": "Bank Sepah International Plc, the British subsidiary of sanctioned Iranian lender Bank Sepah, is seeking court approval to enter administration after UK financial regulators determined that the institution was failing and had no reasonable prospect of recovery. HM Treasury and…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/UKs-FCA-Opens-DeFi-Consultations-Ahead-of-2027-Overhaul-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
   "id": "928986af15ee",
   "title": "LME introduces new standardised market data licensing framework",
   "link": "https://fxnewsgroup.com/forex-news/exchanges/lme-introduces-new-standardised-market-data-licensing-framework/",
@@ -51048,24 +51491,6 @@
    "Equities",
    "Wealth",
    "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "3f074b908634",
-  "title": "SEC’s Division of Examinations Announces New Exam Handbook",
-  "link": "https://www.sec.gov/newsroom/press-releases/2026-99-secs-division-examinations-announces-new-exam-handbook",
-  "source": "SEC",
-  "feed": "SEC",
-  "published": "2026-10-01T15:03:35Z",
-  "summary": "The Securities and Exchange Commission’s Division of Examinations today published its new handbook, “The SEC Exam Handbook: A Practical Guide on Process and Engagement,” which replaces and expands upon the previous examination brochure by providing…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
   ],
   "regions": [
    "Americas"
