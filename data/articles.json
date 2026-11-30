@@ -1,5 +1,22 @@
 [
  {
+  "id": "cc5bea35eed9",
+  "title": "Briqs raises €1.5m to let payment companies offer financing under their own brand",
+  "link": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-11-30T00:01:00Z",
+  "summary": "Briqs, a startup founded by former Adyen staffers to help payment companies offer financing under their own brands, has raised €1.5 million in pre-seed funding.",
+  "image": "",
+  "section": "deals",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "ac4642f51516",
   "title": "Massachusetts Faces January 5 Deadline to Pass…",
   "link": "https://financefeeds.com/massachusetts-faces-january-5-deadline-to-pass-cryptocurrency-atm-ban/",
@@ -2259,6 +2276,24 @@
   "img_checked": true
  },
  {
+  "id": "7ba28430935c",
+  "title": "IOIPG Malaysia REIT and Big Caring debut on Bursa Malaysia",
+  "link": "https://www.financeasia.com/article/ioipg-malaysia-reit-and-big-caring-debut-on-bursa-malaysia/508784",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-11-27T10:27:00Z",
+  "summary": "The two large listings reflect strong IPO momentum in Malaysia this year.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_4234392951.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "d8203ab93e0a",
   "title": "Paysafe partners with The5ers to expand presence in prop trading space",
   "link": "https://www.finextra.com/pressarticle/111800/paysafe-partners-with-the5ers-to-expand-presence-in-prop-trading-space?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -3051,6 +3086,22 @@
   "img_checked": true
  },
  {
+  "id": "2e7008aeee73",
+  "title": "Brookfield's PE arm snaps up PGP Glass from Blackstone PE for $1.7bn",
+  "link": "https://www.financeasia.com/article/brookfields-pe-arm-snaps-up-pgp-glass-from-blackstone-pe-for-1-7bn/508781",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-11-27T05:31:00Z",
+  "summary": "India's PGP Glass is a manufacturer of glass packaging for cosmetics and perfumery, food and beverage, and pharmaceutical industries, with a global footprint.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2833909499.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "markets",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "97e0be3fd534",
   "title": "Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins",
   "link": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
@@ -3066,6 +3117,43 @@
   ],
   "regions": [
    "Global"
+  ]
+ },
+ {
+  "id": "f7e18acb2385",
+  "title": "Dubai Islamic Bank to acquire Emirates Islamic in all-share deal",
+  "link": "https://www.financeasia.com/article/dubai-islamic-bank-to-acquire-emirates-islamic-in-all-share-deal/508779",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-11-27T04:25:00Z",
+  "summary": "The combination will create an Islamic banking group with approximately AED585bn in assets, while Emirates NBD will become a significant shareholder in the enlarged DIB.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2523124729.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "cad43d7565fd",
+  "title": "HKMA launches CMU digital asset platform for debt securities",
+  "link": "https://www.financeasia.com/article/hkma-launches-cmu-digital-asset-platform-for-debt-securities/508778",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-11-27T03:46:00Z",
+  "summary": "The infrastructure is aiming to support end-to-end processing of conventional and tokenised debt securities.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2602771989.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
   ]
  },
  {
