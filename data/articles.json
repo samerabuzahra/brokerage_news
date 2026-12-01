@@ -1,5 +1,57 @@
 [
  {
+  "id": "f2f626555ee7",
+  "title": "The pressure to scale AI is on. Is the oversight ready?",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953396/the-pressure-to-scale-ai-is-on-is-the-oversight-ready",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-01T01:52:54Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a4453fdbef11",
+  "title": "Linklaters hires Korea energy and infrastructure partner",
+  "link": "https://www.financeasia.com/article/linklaters-hires-korea-energy-and-infrastructure-partner/508797",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-01T01:47:00Z",
+  "summary": "Inhong Kim has joined the global law firm from A&O Shearman in Seoul.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2835623321.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "people",
+  "also": [
+   "tech"
+  ],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "480b7339562f",
+  "title": "AWS launches specialised AI for financial services",
+  "link": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-01T00:01:00Z",
+  "summary": "Amazon Web Services has launched a financial services industry catalogue for its Quick AI workspace, providing users with pre-built plugins, agents, skills, and connectors to domain-specific data providers.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "4f8eabd04c2e",
   "title": "U.S. Senate committee advances CFTC nominees to final vote",
   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
