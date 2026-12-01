@@ -1,5 +1,95 @@
 [
  {
+  "id": "b40029e5db8e",
+  "title": "ASIC disqualifies Adam Gillett from managing corporations for five years",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-disqualifies-adam-gillett-from-managing-corporations-for-five-years/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T06:22:34Z",
+  "summary": "ASIC has disqualified Adam William Gillett of West Hobart from managing corporations for five years following his involvement in five failed companies.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/ASIC-office.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "5954f27b6e51",
+  "title": "FINRA fines OCP Capital for alleged rule violations",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/finra-fines-ocp-capital-for-alleged-rule-violations/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T06:04:57Z",
+  "summary": "OCP Capital, LLC has agreed to pay a fine of $25,000 as a part of a settlement with the Financial Industry Regulatory Authority (FINRA).",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/FINRA-office.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dff17d317fba",
+  "title": "CME Group to Launch World’s First Basketball Futures",
+  "link": "https://www.tradersmagazine.com/am/cme-group-to-launch-worlds-first-basketball-futures/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-01T05:15:00Z",
+  "summary": "The monthly and weekly futures contracts are benchmarked to official, real-time NBA statistics.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2023/03/tim-mccourt-1.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7fe3045802ce",
+  "title": "AI Agents Can Move Money, but Who Pays When They Get It Wrong?",
+  "link": "https://www.financemagnates.com/fintech/ai-agents-can-move-money-but-who-pays-when-they-get-it-wrong/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Fintech",
+  "published": "2026-12-01T05:10:27Z",
+  "summary": "In August, the transparency rules of the EU AI Act entered their enforcement phase, making media commentators ask whether European law can keep pace with systems that act on their own. Small business owners will read those stories differently than people in Brussels do. A…",
+  "image": "https://images.financemagnates.com/images/Ai%20Agents_id_0f6251db-104f-49d6-999a-f8b65c5ed74b_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "4264cfab7221",
+  "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+  "link": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-01T04:24:06Z",
+  "summary": "The Truth Social owner repaid $883.5 million in convertible notes and says it will look to turn more of its bitcoin holdings into cash to fund operations.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/84a461bc77fdc8be2e55a8cfa0a0aa196e958396-4928x2772.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "f2f626555ee7",
   "title": "The pressure to scale AI is on. Is the oversight ready?",
   "link": "https://www.waterstechnology.com/emerging-technologies/7953396/the-pressure-to-scale-ai-is-on-is-the-oversight-ready",
@@ -215,7 +305,7 @@
   "source": "FinanceFeeds",
   "feed": "FinanceFeeds",
   "published": "2026-11-30T21:18:03Z",
-  "summary": "Oracle’s Default Insurance Costs Hit Record as AI Spending Fuels Debt Concerns Oracle’s five-year credit default swaps climbed to a reported record of 371 basis points on November 30, reflecting growing concerns over the technology giant’s ability to finance its artificial…",
+  "summary": "Oracle’s Default Insurance Costs Hit Record as AI Spending Fuels Debt Concerns Oracle ’s five-year credit default swaps climbed to a reported record of 371 basis points on November 30, reflecting growing concerns over the technology giant’s ability to finance its artificial…",
   "image": "https://financefeeds.com/wp-content/uploads/2026/11/Oracle-Stock-Faces-Its-20-Billion-Raise-the-Morning-After-760x428.webp",
   "section": "tech",
   "also": [],
