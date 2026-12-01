@@ -1,5 +1,956 @@
 [
  {
+  "id": "cfbd9965893c",
+  "title": "Building the agentic future: A blueprint for European banking institutions",
+  "link": "https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-01T10:46:32Z",
+  "summary": "How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption?",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "ae220fa94d5e",
+  "title": "KuCoin’s Security Guard Protects US$2.07 Billion in…",
+  "link": "https://financefeeds.com/kucoin-security-guard-first-year-2-07-billion-user-funds/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T10:45:24Z",
+  "summary": "Key Facts Security Guard protected 1,003,756 users and US$2.07 billion in user funds between 1 October 2025 and 30 September 2026. KuCoin's anti-scam work helped 33,571 users avoid scams and averted US$47.79 million in potential scam losses. 55% of Security Guard users switched…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/kucoin-security-guard-one-year-review-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f936b29f5247",
+  "title": "Wealth tech firm FlyerFT lands investment from Primus Capital",
+  "link": "https://www.privatebankerinternational.com/news/flyerft-investment-primus-capital/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-01T10:45:07Z",
+  "summary": "FlyerFT will use the funds for client engagement, product development, and AI capabilities.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/FLERFT-shutterstock_2650847687-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "76c5a02d4c37",
+  "title": "Merit expands into Northern California with acquisition of $930m RIA",
+  "link": "https://www.privatebankerinternational.com/news/merit-northern-california-acquisition/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-01T10:34:55Z",
+  "summary": "The transaction gives Merit its inaugural presence in Northern California and the wider Bay Area.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/MERIT-shutterstock_2197478261.jpg",
+  "section": "deals",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a8e29e0de46e",
+  "title": "ESMA to examine use of AI in investment services",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/esma-to-examine-use-of-ai-in-investment-services/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T10:31:26Z",
+  "summary": "ESMA will launch a Common Supervisory Action (CSA) with national competent authorities to examine how firms use AI and other innovative technologies.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/01/glasses_computer.jpg",
+  "section": "regulation",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "66643b487726",
+  "title": "Tech sell-off spurs Japan bond rally, but BoJ pivot needs bigger drop, say economists",
+  "link": "https://www.privatebankerinternational.com/news/tech-sell-off-spurs-japan-bond-rally/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-01T10:31:16Z",
+  "summary": "GlobalData.TS Lombard economists Daniel von Ahlen and Rory Green argued that domestic shares must show clear year-to-date losses before the central bank dials down its hawkish tone.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/BOJ-shutterstock_2341998257.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "559ee5578493",
+  "title": "Why small business owners’ exit plans deserve a harder look",
+  "link": "https://www.financial-planning.com/opinion/why-small-business-owners-exit-plans-deserve-a-harder-look",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-01T10:30:00Z",
+  "summary": "A closure is far more likely than a sale and can affect retirement outcomes. Here’s how advisors can frame alternate scenarios with clients.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/Kamyar-Shah.jpg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "bae1b4f001e2",
+  "title": "The 28 best places to work in money management",
+  "link": "https://www.financial-planning.com/news/the-28-best-places-to-work-in-money-management",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-01T10:30:00Z",
+  "summary": "Financial Planning collaborated with Best Companies Group, an HR research firm, to put together a list of the 28 best workplaces in money management. See which firm is number one in 2026.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/2026-FP-Workplaces-1-2.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "60843a33600a",
+  "title": "Duco Connects to AWS Quick as AI Agents Take On Post-Trade…",
+  "link": "https://financefeeds.com/duco-connects-to-aws-quick-as-ai-agents-take-on-post-trade-breaks/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T10:27:35Z",
+  "summary": "An operations analyst can now ask AWS Quick which trades have failed reconciliation and have an agent investigate the exceptions inside Duco. The connector announced by Duco gives Quick access to reconciliation results through Duco’s Model Context Protocol server. Duco’s…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/AWS-Amazon-AMZN-Data-Center-760x428.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "9d5fa1c95375",
+  "title": "Zeal Capital Market (UK) applies to cancel FCA authorisation",
+  "link": "https://www.leaprate.com/regulation/zeal-capital-market-uk-applies-to-cancel-fca-authorisation/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-01T10:24:16Z",
+  "summary": "The Financial Conduct Authority register lists Zeal Capital Market (UK) Limited as having applied to cancel its authorisation, while the wider Zeal Group has reportedly moved most of its operations to the UAE. The post Zeal Capital Market (UK) applies to cancel FCA authorisation…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7eba0ef4fb29",
+  "title": "Nike Stock Slips as Black Friday Footwear Store Visits Fall…",
+  "link": "https://financefeeds.com/nike-stock-slips-as-black-friday-footwear-store-visits-fall-6-8-and-bmo-stays-bearish/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T10:14:36Z",
+  "summary": "Nike stock closed Monday at $36.27, down 2.81%, after Black Friday brought fewer shoppers into US footwear stores despite deep discounts on some of Nike’s best-known shoes. Footwear visits fell 6.8% year over year in RetailNext’s data, the weakest category it tracked…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nike-store-downtown-portland-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "4fc023fa60ec",
+  "title": "United Fidelity Bank Failure Costs the FDIC $1.83 Billion:…",
+  "link": "https://financefeeds.com/united-fidelity-bank-failure-costs-the-fdic-1-83-billion-what-happens-to-the-brokered-deposits-first-citizens-left-out/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T10:14:09Z",
+  "summary": "Customers who banked directly with United Fidelity Bank can continue using their accounts at First Citizens. Customers who bought a United Fidelity certificate of deposit through a brokerage should contact that broker to find out whether their CD transferred and how their funds…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/united-fidelity-bank-678x428.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "9372165543e3",
+  "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+  "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-01T09:56:03Z",
+  "summary": "There are now over 70 companies on the registry, including Robinhood, Revolut, Coinbase, Gemini and traditional financial giants like BlackRock and Fidelity.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/0039c52c8e2a7d43da9a54bf827e40105326930e-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "ef1d3cacb60a",
+  "title": "FCA invites AI agent developers to engage before launch",
+  "link": "https://www.leaprate.com/regulation/fca-invites-ai-agent-developers-to-engage-before-launch/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-01T09:55:30Z",
+  "summary": "The Financial Conduct Authority's \"Our approach to Agentic AI\" statement, published last Tuesday, tells technology providers to check whether their AI agents carry out regulated activities, and says regulated firms remain accountable for them. The post FCA invites AI agent…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2026/11/STORY-37727-a.png",
+  "section": "regulation",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a4940245be1e",
+  "title": "Best Binance Alternatives in 2026: 5 Crypto Exchanges to Consider",
+  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/best-binance-alternatives-in-2026-5-crypto-exchanges-to-consider/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T09:45:18Z",
+  "summary": "This guide compares BYDFi with four other exchanges across trading products, tools and account features.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Best-Binance-Alternatives-in-2026.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "92d584a19631",
+  "title": "Bloomberg FXGO introduces basket algo routing for FX clients",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/bloomberg-fxgo-introduces-basket-algo-routing-for-fx-clients/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T09:41:31Z",
+  "summary": "With this capability now live, major liquidity providers including Goldman Sachs, BNP Paribas and State Street have selected FXGO to offer their basket algo strategies.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/future_speed_tunnel.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "b23ae410d41b",
+  "title": "EU Regulators to Check What AI Told Retail Investors",
+  "link": "https://www.financemagnates.com/fintech/eu-regulators-to-check-what-ai-told-retail-investors/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Fintech",
+  "published": "2026-12-01T09:39:06Z",
+  "summary": "The European Securities and Markets Authority (ESMA) will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence and other innovative technologies when providing investment services. The CSA will look…",
+  "image": "https://images.financemagnates.com/images/Inside%20ESMA%20headquarters_id_74f2f752-b5e7-48b5-914c-52488593ff95_size900.jpg",
+  "section": "regulation",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "32e407ca9bd3",
+  "title": "ZFX Applies to Drop UK FCA License",
+  "link": "https://www.financemagnates.com/forex/zeal-capital-applies-to-drop-uk-fca-license/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-01T09:28:53Z",
+  "summary": "Zeal Capital Market (UK) Limited, part of the Zeal Group, is winding down its UK operations, while sister brand Traze expands. It follows a growing trend of brokers leaving the UK market. The FCA’s Financial Services Register updated on Monday to show an “Applied to Cancel”…",
+  "image": "https://images.financemagnates.com/images/A%20screenshot%20of%20ZFX%20UK%27s%20website_id_f9f02659-5dd6-4867-bce1-eeab301ea716_size900.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3dc7eed7d9c9",
+  "title": "Zeal Group / Traze applies to cancel UK FCA license",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/zeal-group-traze-applies-to-cancel-uk-fca-license/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T09:24:25Z",
+  "summary": "Zeal Group operates under several retail brokerage brands, including Zeal Capital Market, ZFX, and Traze.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/ZFX-UK-closing.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "b44b095c5bb2",
+  "title": "Bloom Energy Stock Jumps 18% as SpaceX Filing Lists 4.3 GW…",
+  "link": "https://financefeeds.com/bloom-energy-stock-spacex-starbase-fuel-cells/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T09:14:00Z",
+  "summary": "Bloom Energy shares had their best day in months on Monday, and the reason was a document Bloom did not write. In an air-quality permit request filed with the Texas Commission on Environmental Quality (TCEQ) on 13 November, SpaceX said a $24 billion supercomputing facility at…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/bloom-energy-fuel-cell-servers-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f4ff26a0fd57",
+  "title": "Saxo’s 2027 Outrageous Predictions: No human driving allowed, Stock pickers’ revenge, Lamine Yamal monetizes his fame",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/saxos-2027-outrageous-predictions-no-human-driving-allowed-stock-pickers-revenge-lamine-yamal-monetizes-his-fame/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T09:10:17Z",
+  "summary": "Multi-asset investment specialist Saxo today announced its annual Outrageous Predictions for 2027.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Screenshot-2026-12-01-at-11.00.51.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "9fa48150ecb9",
+  "title": "BlackRock’s HPS Closes its Inaugural Captive CLO Equity Fund",
+  "link": "https://www.marketsmedia.com/blackrocks-hps-closes-its-inaugural-captive-clo-equity-fund/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-01T09:00:59Z",
+  "summary": "The fund is expected to enable $7bn of CLO issuance over its investment period.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2017/07/iStock-494940062-1-150x150.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "9e6189112240",
+  "title": "Tradeweb Launches Indian Government Bond Trading",
+  "link": "https://www.marketsmedia.com/tradeweb-launches-indian-government-bond-trading/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-01T08:55:29Z",
+  "summary": "The domestic market is highly electronic but international investors have relied on more manual processes.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2014/03/indian_wedding-950-150x150.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "6ddaffc0cc15",
+  "title": "Impax AM Selects Russell Investments for Equity Trading",
+  "link": "https://www.marketsmedia.com/impax-am-selects-russell-investments-for-listed-equity-trading/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-01T08:45:22Z",
+  "summary": "The asset manager will access a global trading platform, specialist expertise, broker network & analytics.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2019/12/Depositphotos_247188000_l-2015-150x150.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "a52726cbd30e",
+  "title": "BMO’s Anthropic CDR Begins Trading on Cboe Canada",
+  "link": "https://www.marketsmedia.com/bmos-anthropic-cdr-begins-trading-on-cboe-canada/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-01T08:43:36Z",
+  "summary": "Canadian investors get Canadian dollar, currency-hedged access to the AI company.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2015/03/tmx-aims-to-keep-retail-flow-in-canada-150x150.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6fa6af726685",
+  "title": "FM Academy Offers Free AI Training on Business Adoption and EU AI Act Compliance",
+  "link": "https://www.financemagnates.com/thought-leadership/fm-academy-offers-free-ai-training-on-business-adoption-and-eu-ai-act-compliance/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-01T08:33:48Z",
+  "summary": "FM Academy, the professional training platform of Finance Magnates, is offering a free live online course on artificial intelligence (AI), business applications and regulatory responsibilities on 9 December 2026, from 16:00 to 17:00 Cyprus time. Titled AI in Your Organisation…",
+  "image": "https://images.financemagnates.com/images/FM%20Academy%20Free%20AI%20Training%20%E2%80%93%20EU%20AI%20Act%20and%20Governance_id_fb152a9f-1fd4-4503-8f82-34d5421c8fa4_size900.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "97cc40191ea1",
+  "title": "CFTC Retail Crypto Leverage Plan Tests Offshore Venues",
+  "link": "https://financefeeds.com/cftc-retail-crypto-leverage-plan-offshore-venues/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T08:29:30Z",
+  "summary": "Key Facts On 5 October 2026, CFTC Chairman Michael Selig outlined Regulation CTX and Regulation CAM for leveraged retail crypto trading. The public consultation closes on 14 December 2026, and the framework has not been adopted. Kraken's US margin documentation lists BTC/USD at…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/cftc-entrance-lafayette-centre-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6c6d5fb2e558",
+  "title": "Paysafe to Handle Card Payments and Wallet Payouts for Prop Firm The5ers",
+  "link": "https://www.leaprate.com/payments-fintech/paysafe-to-handle-card-payments-and-wallet-payouts-for-prop-firm-the5ers/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-01T08:29:28Z",
+  "summary": "Paysafe will process card payments for funded trading company The5ers and supply its Skrill and Neteller wallets, which will also carry trader profit payouts, widening a prop firm's payment stack beyond checkout. The post Paysafe to Handle Card Payments and Wallet Payouts for…",
+  "image": "",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "84651a09f5e4",
+  "title": "Cambridge Associates Acquires Palladio Partners",
+  "link": "https://www.marketsmedia.com/cambridge-associates-acquires-palladio-partners/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-01T08:23:16Z",
+  "summary": "The deal will add a complementary global infrastructure business to CA’s private investment platform",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2020/03/Depositphotos_215581932_l-2015-150x150.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "8037f8967f80",
+  "title": "Bybit limits 100x stock CFD leverage to first $100 of exposure",
+  "link": "https://www.leaprate.com/retail-fx-cfd/bybit-limits-100x-stock-cfd-leverage-to-first-100-of-exposure/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-01T08:23:15Z",
+  "summary": "Bybit will apply tiered margin to every stock contract for difference (CFD) from Saturday, so 100x leverage covers only the first $100 of a position, and will force-close positions below 10 lots in 52 shares. The post Bybit limits 100x stock CFD leverage to first $100 of…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2026/12/maximum-leverage-by-exposure-band-bybit-stock-cfds.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "ee556acb981c",
+  "title": "Russia’s Largest Bank Sberbank Launches Bitcoin,…",
+  "link": "https://financefeeds.com/russias-largest-bank-sberbank-launches-bitcoin-ethereum-and-usdt-trading-through-mobile-banking-app/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T08:18:50Z",
+  "summary": "Russia's largest lender, Sberbank, has introduced cryptocurrency wallet functionality directly into its mobile banking application, allowing customers to access Bitcoin, Ethereum and Tether's USDT stablecoin through its existing banking infrastructure. The bank announced the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Russias-Sberbank-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "137286d2ac60",
+  "title": "Ripple’s RLUSD Becomes Third-Largest Fiat-Backed…",
+  "link": "https://financefeeds.com/ripples-rlusd-becomes-third-largest-fiat-backed-dollar-stablecoin-with-2-8-billion-supply/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T08:18:20Z",
+  "summary": "Ripple's US dollar-backed stablecoin, RLUSD , has climbed to third place among fiat-backed dollar stablecoins by circulating market capitalization, reaching approximately $2.81 billion as of November 30, 2026. According to data from DefiLlama, RLUSD now ranks behind only…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/06/RLUSD-Ripple-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "186222467f48",
+  "title": "FinanceAsia Achievement Awards 2026: Apac's best deals revealed",
+  "link": "https://www.financeasia.com/article/financeasia-achievement-awards-2026-apacs-best-deals-revealed/508798",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-01T08:16:00Z",
+  "summary": "Read on to the find out the winners of FAAA 2026's Deal Awards.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFAAA+2026+logo+.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "deals",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "0f0e1b2a5b10",
+  "title": "Social Security Benefits: New Law Renames 62, 67 and 70,…",
+  "link": "https://financefeeds.com/social-security-benefits-claiming-age-clarity-act/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T08:14:40Z",
+  "summary": "Social Security just changed the words it uses for the three ages that decide how big your check will be. A law President Trump signed on 20 November, the Claiming Age Clarity Act, tells the Social Security Administration (SSA) to retire \"early eligibility age\", \"full retirement…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/social-security-card-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "ef3fdec45702",
+  "title": "Robinhood reportedly plans weekend US stock and ETF trading from January 2027",
+  "link": "https://www.leaprate.com/retail-fx-cfd/robinhood-reportedly-plans-weekend-us-stock-and-etf-trading-from-january-2027/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-01T08:12:59Z",
+  "summary": "Robinhood reportedly plans weekend trading of US stocks and ETFs from January 2027, a seven-day offer that rival brokers with US equity clients may weigh. The post Robinhood reportedly plans weekend US stock and ETF trading from January 2027 first appeared on LeapRate .",
+  "image": "",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "1082af888e3e",
+  "title": "SST Awards 2026: Best sell-side data management product—Arcesium",
+  "link": "https://www.waterstechnology.com/awards-rankings/7953399/sst-awards-2026-best-sell-side-data-management-product-arcesium",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-01T07:57:25Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "bef6b6b1746b",
+  "title": "Crypto.com’s OG.com partners with Haruko to bring Prediction Markets to institutional traders",
+  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/crypto-coms-og-com-partners-with-haruko-to-bring-prediction-markets-to-institutional-traders/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T07:49:00Z",
+  "summary": "Haruko’s institutional clients will get access to OG.com’s CFTC-regulated prediction markets alongside Crypto.com spot market liquidity.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Crypto.com-OG.com-Haruko.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "5df3848c95ba",
+  "title": "Robinhood Plans January Debut for 24/7 US Stock Trading, WSJ Reports",
+  "link": "https://www.financemagnates.com/fintech/robinhood-plans-january-debut-for-247-us-stock-trading-wsj-reports/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Fintech",
+  "published": "2026-12-01T07:42:33Z",
+  "summary": "Robinhood is preparing to remove the final weekend pause from U.S. equity trading, targeting a January rollout that would keep select stocks and exchange-traded funds tradable around the clock, the Wall Street Journal reported. The California-based trading platform plans to run…",
+  "image": "https://images.financemagnates.com/images/Vlad%20Tenev%2C%20CEO%20and%20Co-Founder%20of%20Robinhood%3B%20Photo%3A%20Wikimedia%20Commons_id_35adc428-cc95-45f3-821f-3380eca94ad1_size900.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e8207addeba4",
+  "title": "Interactive Brokers enhances TWS API",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/interactive-brokers-enhances-tws-api-2/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T07:35:04Z",
+  "summary": "Electronic trading major Interactive Brokers has released version 10.53 of its Trader Workstation (TWS) API.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/03/tws_ibkr.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "29f8b50c2bc7",
+  "title": "MSTR Exits MSCI Indexes: Did the Forecast $2.8 Billion in…",
+  "link": "https://financefeeds.com/mstr-exits-msci-indexes-did-the-forecast-2-8-billion-in-passive-selling-materialize/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T07:29:07Z",
+  "summary": "Strategy (MSTR), the Bitcoin treasury company led by Michael Saylor, completed its removal from MSCI 's global equity indexes after the US market closed on November 30, 2026, ending weeks of speculation about potentially billions of dollars in forced institutional selling. The…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Why-Does-MicroStrategy-Keep-Buying-Bitcoin-760x428.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "6b3696427f97",
+  "title": "Bitcoin Starts December Below $60,000 After Losing Over…",
+  "link": "https://financefeeds.com/bitcoin-starts-december-below-60000-after-losing-over-350-billion-in-november/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T07:28:41Z",
+  "summary": "Bitcoin entered December 2026 below $60,000 after suffering its sharpest monthly decline in more than four years, wiping over $350 billion from its market capitalization during November. The world's largest cryptocurrency traded around $59,000–$60,000 as November ended…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Strategy-Buys-More-Bitcoin-as-Its-Holdings-Sink-14-Under-Cost-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8e3936294ddf",
+  "title": "Hyperliquid to Add Bitfinex as Spot Oracle Source and…",
+  "link": "https://financefeeds.com/hyperliquid-to-add-bitfinex-as-spot-oracle-source-and-update-pricing-mechanism/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T07:28:16Z",
+  "summary": "Hyperliquid is preparing to expand its price oracle infrastructure by adding cryptocurrency exchange Bitfinex as a new spot-price data source and introducing additional pricing inputs for markets with limited liquidity information. Hyperliquid co-founder Jeff Yan announced the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/06/Hyperliquid-Ignites-a-Frenzy-With-June-Rally-Bets-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "2075f2d5cd25",
+  "title": "Tradeweb launches Indian Government Bond trading on its platform",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/tradeweb-launches-indian-government-bond-trading-on-its-platform/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-01T07:14:59Z",
+  "summary": "Tradeweb Markets Inc. (NASDAQ:TW) today announced the launch of Indian Government Bond (IGB) trading on its platform.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/12/tradeweb.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "6985ac3709b8",
+  "title": "STARTRADER Becomes Official Sponsor of the EIEV Pulse for…",
+  "link": "https://financefeeds.com/startrader-becomes-official-sponsor-of-the-eiev-pulse-for-the-2026-2027-endurance-season-in-abu-dhabi/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T07:03:14Z",
+  "summary": "Abu Dhabi, United Arab Emirates, December 1st, 2026, FinanceWire The season-long sponsorship connects STARTRADER with the UAE’s equestrian heritage and community. STARTRADER is now the Official Sponsor of the EIEV Pulse, the endurance racing series hosted at Emirates…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/20261015-PR-BANNER-2400x1440-PAUL_1796104873eghM6QBDHs-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "64457fb751c2",
+  "title": "ETO Markets Outlines Safeguards for Client Funds and…",
+  "link": "https://financefeeds.com/eto-markets-outlines-safeguards-for-client-funds-and-trading-accounts/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T07:00:35Z",
+  "summary": "Sydney, Australia, December 1st, 2026, FinanceWire ETO Markets has announced an overview of its client fund protection, transaction monitoring and account security practices as the company marks 13 years in business. The overview outlines how ETO Markets safeguards client funds…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/1280_x_735_1_1796007179wNzzLOss74-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "c6784881b909",
+  "title": "Dow Jones 50,824: First December Session After a 1.8% Drop",
+  "link": "https://financefeeds.com/dow-jones-50824-tuesday-first-december-session-after-1-8-percent-november-drop-bull-51770-bear-50019/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T06:51:49Z",
+  "summary": "Updated 1 December 2026. The Dow Jones Industrial Average closed at 50,823.73 on Monday 30 November, up 48.79 points or 0.10 percent, after being up as much as 298 points during the session (Yahoo Finance). That close sealed a November loss of 1.8 percent. Early Tuesday, Dow…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-broad-street-facade-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "9632f810b1b2",
+  "title": "Sandisk Stock $89.83: 38% November Loss Before Its UBS Talk",
+  "link": "https://financefeeds.com/sandisk-sndk-stock-89-tuesday-38-percent-november-loss-ubs-talk-wednesday-bull-99-bear-85/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T06:51:36Z",
+  "summary": "Updated 1 December 2026. Sandisk (NASDAQ: SNDK) closed at $89.83 on Monday 30 November, up 5.24 percent, after touching $94.51 during the session, and last traded at $89.47 after hours at 7:59 p.m. ET (Yahoo Finance). November ended with a loss of 37.6 percent on a…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sandisk-milpitas-headquarters-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "95e89c1e7f5d",
+  "title": "Intel Stock $59.20: 10% November Loss, Marvell Up Tonight",
+  "link": "https://financefeeds.com/intel-intc-stock-59-tuesday-after-10-percent-november-loss-marvell-tonight-bull-62-bear-54/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T06:51:22Z",
+  "summary": "Updated 1 December 2026. Intel (NASDAQ: INTC) closed at $59.20 on Monday 30 November, up 3.14 percent, and last traded at $59.08 after hours at 7:59 p.m. ET (Yahoo Finance). Monday's gain still left November with a loss of 10.0 percent, from the 30 October close of $65.76…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-headquarters-santa-clara-2023-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a2a658398631",
+  "title": "MU Stock $690: Micron Speaks at UBS Before Marvell Results",
+  "link": "https://financefeeds.com/micron-mu-stock-690-tuesday-ubs-fireside-chat-marvell-results-tonight-bull-721-bear-647/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-01T06:51:07Z",
+  "summary": "Updated 1 December 2026. Micron Technology (NASDAQ: MU) closed at $690.46 on Monday 30 November, up 6.73 percent, and last traded at $697.01 in after-hours dealing at 7:59 p.m. ET (Yahoo Finance). Two scheduled events land on Tuesday: Micron management speaks at the UBS Global…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/micron-earnings-hiroshima-fab-0921-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "b40029e5db8e",
   "title": "ASIC disqualifies Adam Gillett from managing corporations for five years",
   "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-disqualifies-adam-gillett-from-managing-corporations-for-five-years/",
@@ -34,6 +985,25 @@
   "regions": [
    "Americas"
   ]
+ },
+ {
+  "id": "e939fbb36da3",
+  "title": "Long-Term Stock Exchange Files Proposed AI Safety Standards With The SEC",
+  "link": "https://www.tradersmagazine.com/am/long-term-stock-exchange-files-proposed-ai-safety-standards-with-the-sec/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-01T06:00:00Z",
+  "summary": "Proposals would require annual independent examination and public reporting on companies’ AI risk policies and safeguards.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/05/Screenshot-2026-05-05-at-15.56.46.png",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
  },
  {
   "id": "dff17d317fba",
@@ -87,6 +1057,38 @@
   ],
   "regions": [
    "Global"
+  ]
+ },
+ {
+  "id": "ebedf584ecb7",
+  "title": "FinanceAsia Achievement Awards 2026: Dealmaker Poll winners",
+  "link": "https://www.financeasia.com/article/financeasia-achievement-awards-2026-dealmaker-poll-winners/508801",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-01T04:12:00Z",
+  "summary": "Read on to find out the winners of FA's Dealmaker Poll 2026.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2f20261201041652_FAAA+2026.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "markets",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "9893b449f298",
+  "title": "FinanceAsia Achievement Awards 2026: Apac's best finance houses revealed",
+  "link": "https://www.financeasia.com/article/financeasia-achievement-awards-2026-apacs-best-finance-houses-revealed/508800",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-01T03:00:00Z",
+  "summary": "Read on to find out the winners of FAAA's House Awards - Asia Pacific.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2f20261201035151_FAAA+2026.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "markets",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
   ]
  },
  {
