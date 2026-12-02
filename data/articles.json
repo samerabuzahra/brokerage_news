@@ -1,5 +1,678 @@
 [
  {
+  "id": "15c8c5e3df9e",
+  "title": "Michael Saylor Says Strategy Added 180,000 Bitcoin in 2026,…",
+  "link": "https://financefeeds.com/michael-saylor-says-strategy-added-180000-bitcoin-in-2026-exceeding-new-btc-mining-supply/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T08:54:36Z",
+  "summary": "Strategy executive chairman Michael Saylor has highlighted the company's accelerating Bitcoin accumulation, revealing that its holdings increased by 180,000 BTC during the first 11 months of 2026, exceeding the approximately 150,000 new bitcoins produced by miners over the same…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/06/Saylors-Strategy-Rattles-Crypto-With-Rare-BTC-Sale-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "187c1dced3b6",
+  "title": "State Street Completes First Transactions via FICC’s Collateral-in-Lieu Service",
+  "link": "https://www.marketsmedia.com/state-street-completes-first-transactions-via-ficcs-collateral-in-lieu-service/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-02T08:52:15Z",
+  "summary": "Buy-side firms have an additional way to access centrally cleared tri-party repo.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2014/09/buy-side-forced-review-collateral-arrangements-950-150x150.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "b21f6b12886f",
+  "title": "MFA Urges SEC to Protect Markets as Tokenized Trading Grows",
+  "link": "https://www.marketsmedia.com/mfa-urges-sec-to-protect-markets-as-tokenized-trading-develops/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-02T08:43:23Z",
+  "summary": "Trading the same stocks under different regulatory standards could lead to market manipulation.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2018/04/iStock-935705246-150x150.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6ca5203ea6bf",
+  "title": "Alpaca Opens London Stocks to Partner Apps a Day After Hong Kong",
+  "link": "https://www.financemagnates.com/forex/technology/alpaca-opens-london-stocks-to-partner-apps-a-day-after-hong-kong/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-02T08:41:54Z",
+  "summary": "Brokers and fintech apps built on Alpaca's system can now offer their customers shares and exchange-traded funds listed on the London Stock Exchange (LSE). The US brokerage infrastructure provider announced the addition today (Wednesday). London is the third market outside the…",
+  "image": "https://images.financemagnates.com/images/London%20Stock%20Exchange_id_0227100e-c0b7-4bdc-b40a-f389855aac14_size900.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "9bc968f4ad85",
+  "title": "Fidelity Registers Hyperliquid Fund in Delaware, Signaling…",
+  "link": "https://financefeeds.com/fidelity-registers-hyperliquid-fund-in-delaware-signaling-potential-hype-etf-launch/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T08:37:39Z",
+  "summary": "Fidelity Investments has registered a statutory trust named Fidelity Hyperliquid Fund in Delaware, marking a potential early step toward introducing an investment product linked to Hyperliquid's native HYPE cryptocurrency. The asset manager confirmed the registration on December…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/12/Hyperliquid-Governance-Vote-Seeks-to-Shut-Down-1B-Assistance-Fund-Permanently-760x428.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a40358c58469",
+  "title": "Fintertech Becomes Japan’s First Registered Lender to…",
+  "link": "https://financefeeds.com/fintertech-becomes-japans-first-registered-lender-to-offer-xrp-backed-yen-loans/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T08:36:50Z",
+  "summary": "Japanese financial technology company Fintertech has begun accepting XRP as collateral for yen-denominated loans, becoming what it describes as the country's first registered money lender to offer the service. The Tokyo-based company announced the expansion on December 1, 2026…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Japan-Reclassifies-Crypto-as-a-Financial-Instrument-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "2d7c4e6eb244",
+  "title": "OCC Plans Investigation Into Trump-Linked USD1…",
+  "link": "https://financefeeds.com/occ-plans-investigation-into-trump-linked-usd1-stablecoins-depeg-to-0-94/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T08:36:45Z",
+  "summary": "The Office of the Comptroller of the Currency (OCC) plans to investigate the recent depegging of USD1, the stablecoin associated with US President Donald Trump's family-backed cryptocurrency venture, World Liberty Financial. Comptroller of the Currency Jonathan Gould disclosed…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/Crude-Oil-Price-Trump-Says-Iran-Deal-Waits-for-Midterms-760x428.png",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "fc4596d55e8b",
+  "title": "How Recipient Choice Adds a Personal Touch to Modern Gifting",
+  "link": "https://financefeeds.com/how-recipient-choice-adds-a-personal-touch-to-modern-gifting/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T08:36:04Z",
+  "summary": "A present no longer has to arrive as a fully chosen object. Digital prepaid vouchers offer a bounded alternative: the giver selects a payment method and amount, while the recipient chooses an eligible purchase. For someone who values flexibility in online spending, Paysafecard…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/gift-shopping-online-prepaid-vouchers-760x428.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "7c1fe0a5816c",
+  "title": "StoneX buys Australian financial services firm MST Financial",
+  "link": "https://www.leaprate.com/institutional/stonex-buys-australian-financial-services-firm-mst-financial/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-02T08:35:26Z",
+  "summary": "StoneX's purchase of MST Financial, an Australian research-driven firm, gives it a local base for institutional execution, financing and foreign exchange. The price, structure and completion timing were not disclosed. The post StoneX buys Australian financial services firm MST…",
+  "image": "",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "41c7cde1e837",
+  "title": "Guirguis joins Citadel",
+  "link": "https://www.globaltrading.net/guirguis-joins-citadel/",
+  "source": "Global Trading",
+  "feed": "Global Trading",
+  "published": "2026-12-02T08:33:58Z",
+  "summary": "Dina Guirguis has joined Citadel as country manager and senior executive officer in Dubai. Citadel received approval to operate in the Dubai International Financial Centre earlier this year. Dubai’s status […]",
+  "image": "https://www.globaltrading.net/wp-content/uploads/2026/12/Citadel-e1796200431858.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f861c2db456b",
+  "title": "UK regulator PSR orders Mastercard and Visa to file audited UK accounts",
+  "link": "https://www.leaprate.com/regulation/uk-regulator-psr-orders-mastercard-and-visa-to-file-audited-uk-accounts/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-02T08:26:23Z",
+  "summary": "The Payment Systems Regulator has used a legally binding direction to make Mastercard and Visa produce audited UK-only profit accounts for the first time, with final figures due on 1 December 2027 and no fee change attached. The post UK regulator PSR orders Mastercard and Visa…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "88f925bea4fb",
+  "title": "A2X Markets Names Alasdair Haynes Non-Executive Chairman",
+  "link": "https://www.marketsmedia.com/a2x-markets-names-alasdair-haynes-non-executive-chairman/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-02T08:26:14Z",
+  "summary": "Haynes founded Aquis Exchange and was previously CEO of Chi-X Europe.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2019/02/iStock-871028496-150x150.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "158102db7e71",
+  "title": "Trading Technologies Opens LMAX's FX, Metals and Crypto Markets to Its Clients",
+  "link": "https://www.financemagnates.com/institutional-forex/technology/trading-technologies-opens-lmaxs-fx-metals-and-crypto-markets-to-its-clients/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Institutional",
+  "published": "2026-12-02T08:22:42Z",
+  "summary": "Institutional clients of Trading Technologies (TT) can now trade LMAX Group's spot FX, precious metals and digital asset markets on the TT platform. The two companies announced the link yesterday (Tuesday). Orders to LMAX run through the same execution tools, risk controls and…",
+  "image": "https://images.financemagnates.com/images/LMAX%20Group_id_9ad7d5c9-8bbb-49d0-b011-d54ff6ffdeb1_size900.jpeg",
+  "section": "deals",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "53c26a5837c2",
+  "title": "StoneX Acquires Australia’s MST Financial in APAC Institutional Push",
+  "link": "https://www.financemagnates.com/institutional-forex/stonex-acquires-australias-mst-financial-in-apac-institutional-push/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Institutional",
+  "published": "2026-12-02T08:16:10Z",
+  "summary": "StoneX Group’s Australian subsidiary has acquired Sydney-based institutional research and financial-services firm MST Financial for an undisclosed sum. The deal adds local capital-markets origination, research and trading capabilities to StoneX’s global execution and financing…",
+  "image": "https://images.financemagnates.com/images/StoneX_id_2398a340-df67-42fa-aa0c-bcde0bead68b_size900.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "602fd88e124e",
+  "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+  "link": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-02T08:14:35Z",
+  "summary": "Variational has opened registration for its upcoming VAR token airdrop amid growing interest in decentralized exchanges.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/c20ea4a368070b9a48613563086472d01b10b34f-6000x4000.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "1eb4616f2898",
+  "title": "SEC censures three Morgan Stanley swap dealers over reporting errors, no fine",
+  "link": "https://www.leaprate.com/regulation/sec-censures-three-morgan-stanley-swap-dealers-over-reporting-errors-no-fine/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-02T08:14:32Z",
+  "summary": "The Securities and Exchange Commission censured three Morgan Stanley security-based swap dealers over wrong prices and notional amounts in trade reports, but imposed no penalty because the firms cooperated and remediated. The post SEC censures three Morgan Stanley swap dealers…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a426c67c7f32",
+  "title": "Webull Plans Weekend Trading in US Stocks, Pending Regulatory Review",
+  "link": "https://www.leaprate.com/retail-fx-cfd/webull-plans-weekend-trading-in-us-stocks-pending-regulatory-review/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-02T08:04:59Z",
+  "summary": "Webull has outlined weekend trading in US shares, extending its round-the-clock weekday service. It has given no start date and the plan is under regulatory review, while Robinhood announced a similar plan in September. The post Webull Plans Weekend Trading in US Stocks, Pending…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a1a17eb86e02",
+  "title": "FM Academy Offers 20% Off On-Demand Courses to Support Corporate CPD Training",
+  "link": "https://www.financemagnates.com/thought-leadership/fm-academy-offers-20-off-on-demand-courses-to-support-corporate-cpd-training/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-02T08:02:40Z",
+  "summary": "The December campaign helps fintech and financial services companies address their teams' year-end CPD requirements and invest in employee development. Finance Magnates Academy (FM Academy) has launched its December 2026 corporate training campaign, offering a 20% discount on…",
+  "image": "https://images.financemagnates.com/images/FM%20Academy%202026%20Corporate%20CPD%20Training%20-%20Save%2020%25%20on%20On-Demand%20Courses_id_69aec387-32f3-42c2-a004-bfc2606732c3_size900.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "d2cade3ebc92",
+  "title": "Prediction Markets Present Challenges for Sell-Side Firms",
+  "link": "https://www.tradersmagazine.com/xtra/prediction-markets-present-challenges-for-sell-side-firms/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-02T08:00:00Z",
+  "summary": "Regulatory uncertainty, infrastructure requirements and surveillance challenges remain barriers.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Crystal-Ball-Market-Forecast-Dashboard-1024x683.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "6f255e120486",
+  "title": "Pepperstone Finance Chief Andrew Housden Takes Over UK Business",
+  "link": "https://www.leaprate.com/executives-moves/pepperstone-finance-chief-andrew-housden-takes-over-uk-business/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-02T07:56:59Z",
+  "summary": "Pepperstone's finance chief Andrew Housden has taken over its UK arm, reportedly ending 108 days with no approved chief executive on the FCA register. The post Pepperstone Finance Chief Andrew Housden Takes Over UK Business first appeared on LeapRate .",
+  "image": "",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "505874ac7143",
+  "title": "Pepperstone CFO Andrew Housden relocates to London, adds UK CEO role",
+  "link": "https://fxnewsgroup.com/forex-news/executives/pepperstone-cfo-andrew-housden-relocates-to-london-adds-uk-ceo-role/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-02T07:21:10Z",
+  "summary": "Pepperstone also recently added longtime XTB executive Reed Sayer as Head of UK, a role he will continue under Andrew Housden.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Andrew-Housden-Pepperstone-UK-CEO.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "ceff832e22ec",
+  "title": "Pepperstone Hands Its UK Business to Group CFO Andrew Housden",
+  "link": "https://www.financemagnates.com/executives/moves/pepperstone-hands-its-uk-business-to-group-cfo-andrew-housden/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Executives",
+  "published": "2026-12-02T07:10:42Z",
+  "summary": "Pepperstone has handed its UK business to Andrew Housden, its group chief financial officer, who has moved to London from Melbourne. Housden announced the change in a LinkedIn post yesterday (Tuesday). He keeps the finance job and adds oversight of Pepperstone 's global sales…",
+  "image": "https://images.financemagnates.com/images/housden_id_cd302b9e-6bc3-4db3-85ce-e992b3838b64_size900.jpeg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "d7cbb38580ad",
+  "title": "Exness feels the pulse of Latin America’s Bitcoin community at LABITCONF 2026",
+  "link": "https://www.financemagnates.com/thought-leadership/exness-feels-the-pulse-of-latin-americas-bitcoin-community-at-labitconf-2026/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-02T07:05:10Z",
+  "summary": "Exness continues to invest in shaping the future of finance in Latin America. From 30-31 October, the global multi-asset broker once again joined LABITCONF 2026 as a main sponsor, supporting the region’s longest-running Bitcoin and blockchain gathering in Buenos Aires…",
+  "image": "https://images.financemagnates.com/images/Exness%20feels%20the%20pulse%20of%20Latin%20America%E2%80%99s%20Bitcoin%20community%20at%20LABITCONF%202026_id_461f49c9-283c-495d-8707-a50b4787107f_size900.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "da08a578d45a",
+  "title": "Exness feels the pulse of Latin America’s Bitcoin community…",
+  "link": "https://financefeeds.com/exness-feels-the-pulse-of-latin-americas-bitcoin-community-at-labitconf-2026/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T07:00:02Z",
+  "summary": "The global multi-asset broker joined thousands of attendees at the world’s oldest Bitcoin and blockchain conference, reinforcing its commitment to Latin America Exness continues to invest in shaping the future of finance in Latin America. From 30-31 October, the global…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Labit-7-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "776670826670",
+  "title": "ETO Markets Delivers Full-Cycle Trading Infrastructure From…",
+  "link": "https://financefeeds.com/eto-markets-delivers-full-cycle-trading-infrastructure-from-strategy-validation-to-account-management/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T06:53:40Z",
+  "summary": "Sydney, Australia, December 2nd, 2026, FinanceWire To mark its 13th anniversary, ETO Markets is highlighting two developments in 2026. ETO CopyTrading now connects strategy providers and followers across MetaTrader 4 and MetaTrader 5, and clients can trade U.S. stock CFDs…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/20261202-140146_1796191455ZQqrrYDQOR-760x428.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "09de11ba324a",
+  "title": "Dow Jones 50,935: Wall Street’s First Session After…",
+  "link": "https://financefeeds.com/dow-jones-50935-wednesday-first-session-after-buffett-six-straight-gains-bull-51770-bear-50019/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T06:53:18Z",
+  "summary": "Updated 2 December 2026. The Dow Jones Industrial Average closed at 50,935.33 on Tuesday 1 December, up 111.60 points or 0.22 percent, its sixth straight gain (Yahoo Finance). After the close, Berkshire Hathaway announced that Warren Buffett had died at 96, so Wednesday is Wall…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-broad-street-facade-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e2b56acf425e",
+  "title": "Sandisk Stock $93.87: SNDK Speaks at UBS Today After 3 Gains",
+  "link": "https://financefeeds.com/sandisk-sndk-stock-93-wednesday-ubs-talk-today-after-three-gains-bull-99-bear-85/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T06:52:57Z",
+  "summary": "Updated 2 December 2026. Sandisk (NASDAQ: SNDK) closed at $93.87 on Tuesday 1 December, up 4.50 percent, its third straight gain, and finished just under the $94.40 level that equals its last pre-split close. In overnight trading the stock was at $89.34 at 1:44 a.m. ET, down…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/sandisk-sndk-stock-price-prediction-2520-bull-1240-bear-nand-0919-760x428.jpg",
+  "section": "wealth",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "35ca0585ee18",
+  "title": "Intel Stock $62.54: INTC Slips 3% Overnight After Marvell",
+  "link": "https://financefeeds.com/intel-intc-stock-62-wednesday-slips-overnight-after-marvell-bull-65-bear-59/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T06:52:35Z",
+  "summary": "Updated 2 December 2026. Intel (NASDAQ: INTC) closed at $62.54 on Tuesday 1 December, up 5.64 percent, its highest close since 30 October, as the Philadelphia Semiconductor Index jumped 4.71 percent. In overnight trading the stock was at $60.48 at 1:44 a.m. ET, down 3.29…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-santa-clara-cube-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "94b3d6d996d6",
+  "title": "MU Stock $731.58: Micron Deals Run Past 2031, Buyback 9 Dec",
+  "link": "https://financefeeds.com/micron-mu-stock-731-wednesday-deals-past-2031-buyback-9-december-bull-778-bear-690/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-02T06:52:12Z",
+  "summary": "Updated 2 December 2026. Micron Technology (NASDAQ: MU) closed at $731.58 on Tuesday 1 December, up 5.96 percent, after management told the UBS technology conference that some customer supply agreements now run to 2031 or later. In overnight trading the stock was at $713.40 at…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/micron-taichung-fab-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "25feb4b06c72",
+  "title": "StoneX acquires MST Financial",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/stonex-acquires-mst-financial/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-02T06:29:40Z",
+  "summary": "StoneX Financial Pty Ltd, a subsidiary of StoneX Group Inc. (NASDAQ:SNEX) has acquired MST Financial, an Australian research-driven financial services firm.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/02/StoneX-Nasdaq-listed.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "772cf85672b2",
+  "title": "MultiBank sponsors UAE Padel Association",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/multibank-sponsors-uae-padel-association/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-02T06:23:44Z",
+  "summary": "MultiBank Group will also serve as the Ellington Padel Tour’s Exclusive Official Financial Services Partner for 2027.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/MultiBank-sponsors-UAE-Padel-Association.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "06a2ac053e63",
+  "title": "Key to Markets integrates full Acuity Trading market intelligence suite",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/key-to-markets-integrates-full-acuity-trading-market-intelligence-suite/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-02T06:21:15Z",
+  "summary": "The phased rollout brings MarketCompanion, trading signals and market research into the Key to Markets client portal.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Acuity-x-Key-to-Markets.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "8a2350724ae2",
+  "title": "Mastercard BoD declares quarterly dividend, approves $16bn share repurchase program",
+  "link": "https://fxnewsgroup.com/forex-news/payments/mastercard-bod-declares-quarterly-dividend-approves-16bn-share-repurchase-program/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-02T06:18:52Z",
+  "summary": "Mastercard Incorporated (NYSE:MA) today announced that its Board of Directors has declared a quarterly cash dividend of $1 per share.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/mastercard-sydney-ferries-720x480-1.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "373625c8a0a4",
+  "title": "SEC charges Morgan Stanley entities with violations of Regulation SBSR’s transaction reporting requirements",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/sec-charges-morgan-stanley-entities-with-violations-of-regulation-sbsrs-transaction-reporting-requirements/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-02T06:12:11Z",
+  "summary": "The SEC has announced settled charges against registered security-based swap dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/glasses_computer_keyboard.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
   "id": "35c6fd25462c",
   "title": "Crypto and traditional finance are converging",
   "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/crypto-and-traditional-finance-are-converging/",
@@ -3752,7 +4425,7 @@
   "feed": "FinanceAsia",
   "published": "2026-12-01T08:16:00Z",
   "summary": "Read on to find out the winners of FAAA 2026's Deal Awards.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFAAA+2026+logo+.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFAAA+2026+Best+Deals+OP2.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "deals",
   "also": [],
   "assets": [],
@@ -4189,7 +4862,7 @@
   "feed": "FinanceAsia",
   "published": "2026-12-01T04:12:00Z",
   "summary": "Read on to find out the winners of FA's Dealmaker Poll 2026.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2f20261201041652_FAAA+2026.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFAAA+2026+Dealmaker+Poll+Winners+OP2.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "markets",
   "also": [],
   "assets": [],
@@ -4205,7 +4878,7 @@
   "feed": "FinanceAsia",
   "published": "2026-12-01T03:00:00Z",
   "summary": "Read on to find out the winners of FAAA's House Awards - Asia Pacific.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2f20261201035151_FAAA+2026.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFAAA+2026+Best+Finance+Houses+OP1.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "markets",
   "also": [],
   "assets": [],
