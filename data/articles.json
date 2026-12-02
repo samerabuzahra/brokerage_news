@@ -1,5 +1,39 @@
 [
  {
+  "id": "28415e75313f",
+  "title": "Citi wins string of patents to police AI agents",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953382/citi-wins-string-of-patents-to-police-ai-agents",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-02T00:08:24Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "516c314a5bd4",
+  "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
+  "link": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-02T00:01:00Z",
+  "summary": "Mastercard is working with Thai lender Krungthai to bring bank account payments into agentic commerce.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "0ee2cd272610",
   "title": "How AI can make sense of RIA 'Frankenstein' tech stacks: Envestnet",
   "link": "https://www.investmentnews.com/goria/technology/how-ai-can-make-sense-of-ria-frankenstein-tech-stacks-envestnet/269253",
@@ -3367,6 +3401,24 @@
   ]
  },
  {
+  "id": "71207c99e9be",
+  "title": "HKEX adds seven-day repo rate to Swap Connect",
+  "link": "https://www.financeasia.com/article/hkex-adds-seven-day-repo-rate-to-swap-connect/508804",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-01T09:00:00Z",
+  "summary": "The reference rate option will give overseas investors another tool for hedging RMB interest rate exposure, with RMB5bn of swaps completed on the first trading day.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=asian-investor%2fcontent%2f20110811080946_hkex+(afp).jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "9e6189112240",
   "title": "Tradeweb Launches Indian Government Bond Trading",
   "link": "https://www.marketsmedia.com/tradeweb-launches-indian-government-bond-trading/",
@@ -3568,7 +3620,7 @@
   "source": "FinanceAsia",
   "feed": "FinanceAsia",
   "published": "2026-12-01T08:16:00Z",
-  "summary": "Read on to the find out the winners of FAAA 2026's Deal Awards.",
+  "summary": "Read on to find out the winners of FAAA 2026's Deal Awards.",
   "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFAAA+2026+logo+.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "deals",
   "also": [],
