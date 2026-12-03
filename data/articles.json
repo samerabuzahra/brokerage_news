@@ -1,5 +1,802 @@
 [
  {
+  "id": "d382ce23f4d0",
+  "title": "Blue Owl Sees Wealth Investors Coming Back to Private Credit",
+  "link": "https://www.wealthmanagement.com/alternative-investments/blue-owl-sees-wealth-investors-coming-back-to-private-credit",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-03T17:39:41Z",
+  "summary": "The rising trend of global interest rates is forming a tailwind for private credit investors, according to Blue Owl CEO Sean Connor.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte9ac1a81f7f05ed7/699cc4aa2052540008bd1a23/blue-owl-signage.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8da045ee2701",
+  "title": "Sky Co-Founder Rune Christensen Resigns After $103 Million…",
+  "link": "https://financefeeds.com/sky-co-founder-rune-christensen-resigns-after-103-million-deal-eases-liquidity-crisis/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T17:34:05Z",
+  "summary": "Sky Protocol co-founder Rune Christensen stepped down as a director of the Sky Frontier Foundation on December 3, 2026, following a liquidity crisis at the decentralized finance protocol’s stUSDS lending pool. His departure comes three days after a Galaxy Digital-led investor…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/08/SP-Global-Assigns-Sky-Protocol-First-Stablecoin-System-Credit-Rating.png",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "ff6a4017d530",
+  "title": "Nine Ways U.S. Retirees Are Experiencing Retirement",
+  "link": "https://www.wealthmanagement.com/retirement/nine-ways-u-s-retirees-are-experiencing-retirement",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-03T17:30:55Z",
+  "summary": "From AI to private markets in retirement plans, retirees (and pre-retirees) are facing new concerns and opportunities.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt57730bf9a55946df/6b118d6242ff31b6d05273e7/retirees-pool.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "803e0ba2ca44",
+  "title": "Ex-Morgan Stanley Advisors' Risk Officer Sues Over 'Hostile Workplace'",
+  "link": "https://www.wealthmanagement.com/wirehouse-news/ex-morgan-stanley-risk-officer-sues-over-hostile-workplace",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-03T17:19:43Z",
+  "summary": "A former Morgan Stanley risk compliance officer claims he endured years of anti-gay harassment and age discrimination and was denied medical accommodations before his termination this year.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt2943188f9490cfec/6734c862957b3d6dfe1648e5/morgan-stanley-sign.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a1df7657c08d",
+  "title": "Kathy Lien replaces Martin Jensen as CEO of Prop Firm Match",
+  "link": "https://fxnewsgroup.com/forex-news/executives/kathy-lien-replaces-martin-jensen-as-ceo-of-prop-firm-match/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-03T17:11:21Z",
+  "summary": "Kathy Lien is a former JPMorgan Chase trader, who later founded DailyFX, BKForex, BK Asset Management, and Prop Trader Edge.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Kathy-Lien-Prop-Firm-Match.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "f4cd46e75177",
+  "title": "CrowdStrike Stock Surges 13% as NSA Encryption Warning…",
+  "link": "https://financefeeds.com/crowdstrike-stock-surges-13-as-nsa-encryption-warning-lifts-cloudflare-palo-alto/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T16:52:03Z",
+  "summary": "CrowdStrike stock (NASDAQ: CRWD) surged approximately 13% in late-morning trading on Thursday, December 3, 2026, as an urgent US government warning about encryption vulnerabilities triggered a broad rally in cybersecurity shares. Cloudflare (NYSE: NET) and Palo Alto Networks…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/crowdstrike-crwd-network-security-operations-760x428.jpg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "59aebc7152a0",
+  "title": "T. Rowe Debuts First Ever PE Fund with Bets on OpenAI, Anduril",
+  "link": "https://www.advisorhub.com/t-rowe-debuts-first-ever-pe-fund-with-bets-on-openai-anduril/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-03T16:44:53Z",
+  "summary": "",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2026/12/477496382-scaled.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "41b6e4ae4714",
+  "title": "Prop Firm Match Appoints Kathy Lien as CEO After Affiliate Tracking Fallout",
+  "link": "https://www.financemagnates.com/executives/prop-firm-match-appoints-kathy-lien-as-ceo-after-affiliate-tracking-fallout/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Executives",
+  "published": "2026-12-03T16:39:27Z",
+  "summary": "Prop Firm Match has appointed Kathy Lien as its Chief Executive Officer, effective 3 December 2026. She replaces Martin Jensen, who is stepping down. The appointment follows a difficult period for the platform. Last month, Finance Magnates reported that around 21 prop trading…",
+  "image": "https://images.financemagnates.com/images/kathy%20Lien_id_26fec94e-8600-4875-860e-ee2da322f824_size900.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "66ffe5c33526",
+  "title": "Banks fall behind in the hiring race",
+  "link": "https://www.globaltrading.net/banks-fall-behind-in-the-hiring-race/",
+  "source": "Global Trading",
+  "feed": "Global Trading",
+  "published": "2026-12-03T16:38:26Z",
+  "summary": "As the year comes to an end, Global Trading data reveals that banks have seen the most equity team departures since January. As in October, banks led the way in […]",
+  "image": "https://www.globaltrading.net/wp-content/uploads/2026/12/Untitled-Image-13.png",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "867adc37e3a1",
+  "title": "LPL adds teams overseeing $1.1B from Guardian unit, Ameriprise",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/lpl-adds-teams-overseeing-11b-from-guardian-unit-ameriprise/269312",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-03T16:35:36Z",
+  "summary": "Edgewood Advisors and Nolan Wealth Management cite advisor independence and lower platform costs in broker-dealer moves",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_639319155575761973.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "37f182f26d8d",
+  "title": "“Do Not Ignore This”: AI Security Warnings Rattle Bitcoin as It Falls Below $51,000",
+  "link": "https://www.financemagnates.com/trending/do-not-ignore-this-ai-security-warnings-rattle-bitcoin-as-it-falls-below-51000/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-03T16:31:00Z",
+  "summary": "Bitcoin lost over 12% in a single day and briefly fell below $51,000 for the first time since August 2024 after NSA and CISA called for an urgent shift to post-quantum encryption due to AI-related security threats. US tech giants, including Anthropic, Microsoft , and OpenAI…",
+  "image": "https://images.financemagnates.com/images/Quantum%20computing_id_886f626c-ae02-4ee0-8560-34644c3f1316_size900.jpg",
+  "section": "tech",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "700b6c3754b2",
+  "title": "Vanguard Names Devereux as New CIO, Replacing Veteran Davis",
+  "link": "https://www.advisorhub.com/vanguard-names-devereux-as-new-cio-replacing-veteran-davis/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-03T15:58:44Z",
+  "summary": "",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2026/12/477495422-1-scaled.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3d109f2f08a8",
+  "title": "The cautious bet that could leave advisors missing out on young female investors",
+  "link": "https://www.financial-planning.com/news/the-cautious-bet-that-could-leave-advisors-missing-out-on-young-female-investors",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-03T15:46:30Z",
+  "summary": "As younger women get more comfortable with financial risk, advisors say the biggest danger is exposure many never choose, from piled-up equity compensation to the lure of quick bets.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/flourish-visualisation-31139270-98c407c0ccec39ba.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "d3fdf4473be2",
+  "title": "Dunamu Co-Founder Kim Hyung-nyon Resigns Amid Naver Merger…",
+  "link": "https://financefeeds.com/dunamu-co-founder-kim-hyung-nyon-resigns-amid-naver-merger-delays/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:44:54Z",
+  "summary": "Kim Hyung-nyon, vice chairman and co-founder of South Korean cryptocurrency exchange operator Dunamu , submitted his resignation on December 3, 2026, citing mounting regulatory pressure, prolonged antitrust scrutiny of the company's proposed merger with Naver Financial and…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Upbit-Freezes-0G-Deposits-Over-Token-Supply-Red-Flags-760x428.webp",
+  "section": "deals",
+  "also": [
+   "people"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "6bef00c093bb",
+  "title": "Finra Bars Ex-Morgan Stanley Broker Who Borrowed $400K From Client With Dementia",
+  "link": "https://www.advisorhub.com/finra-bars-ex-morgan-stanley-broker-who-borrowed-400k-from-client-with-dementia/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-03T15:44:25Z",
+  "summary": "",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2025/01/COURT-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "c7de0f0a45b8",
+  "title": "Cboe Global Markets announces opening of its new customer experience center at Cboe Trading Floor in Chicago",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/cboe-global-markets-announces-opening-of-its-new-customer-experience-center-at-cboe-trading-floor-in-chicago/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-03T15:31:23Z",
+  "summary": "Cboe Global Markets, Inc today announced the opening of its new customer experience center at the Cboe Trading Floor in Chicago.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/cboe_bell.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "0fb3349e0ebc",
+  "title": "ETO Markets Expands Trader Education Resources to Support…",
+  "link": "https://financefeeds.com/eto-markets-expands-trader-education-resources-to-support-traders-at-every-experience-level/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:31:06Z",
+  "summary": "Sydney, Australia, December 3rd, 2026, FinanceWire ETO Markets is marking its 13th anniversary by outlining how its investor education programme helps traders interpret market events, recognise emotional trading decisions and practise managing risk with virtual funds. The…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/1200x628_1796298474pdnD5oPbWm-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "93b629db6e8a",
+  "title": "Nocera Moves Into Japan’s AI Data Center Market With 142 MW…",
+  "link": "https://financefeeds.com/nocera-moves-into-japans-ai-data-center-market-with-142-mw-of-power-receiving-capacity-across-two-sites-and-a-proposed-25-preferred-annual-return/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:29:42Z",
+  "summary": "TAIPEI, Taiwan, December 3rd, 2026, FinanceWire Binding Agreement With Tokyo-Based Archi Home Covers a 110 MW Port-Side Site in Ehime and a 32 MW Site in Shizuoka, With Nocera to Fund and Own the Assets Nocera, Inc. (Nasdaq: NCRA) (“Nocera” or the “Company”) today announced that…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Nocera_1200x720_1796280852VeWWLwjBZc-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f3b239711986",
+  "title": "Cboe Enhances Trading Floor Visitor Experience with Opening of New Customer Experience Center",
+  "link": "https://www.tradersmagazine.com/news/cboe-enhances-trading-floor-visitor-experience-with-opening-of-new-customer-experience-center/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-03T15:26:00Z",
+  "summary": "New center turns Cboe’s bell-ringing ceremony into a first-class experience rooted in more than 50 years of innovation.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Megan-Goett.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "59055b91e4be",
+  "title": "Stripe launches managed stablecoin card programme",
+  "link": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T15:25:00Z",
+  "summary": "Stripe has introduced a managed stablecoin card programme designed to give businesses a faster, simpler way to offer branded virtual cards linked to their customers’ balance.",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "8dd58611360e",
+  "title": "AI Research Firm AlphaSense Secures $700m Credit Facility",
+  "link": "https://www.leaprate.com/platforms-technology/ai-research-firm-alphasense-secures-700m-credit-facility/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-03T15:24:21Z",
+  "summary": "AlphaSense, the AI research platform that says most large investment banks are customers, has closed a $700m credit facility that includes a $200m accordion tied to an IPO. The post AI Research Firm AlphaSense Secures $700m Credit Facility first appeared on LeapRate .",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "09a3066bb364",
+  "title": "Lumin Digital adds AI agent detection capabilities",
+  "link": "https://www.finextra.com/pressarticle/111860/lumin-digital-adds-ai-agent-detection-capabilities?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T15:23:00Z",
+  "summary": "Lumin Digital, the Compounding Growth Platform for banks and credit unions, today announced that BioCatch AiRE (Agentic AI Risk Essentials) is live for every financial institution using BioCatch on the Lumin platform.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fef96839390e",
+  "title": "Revolut moves 9 million French customers to local bank in six hours",
+  "link": "https://www.leaprate.com/payments-fintech/revolut-moves-9-million-french-customers-to-local-bank-in-six-hours/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-03T15:22:46Z",
+  "summary": "Revolut says it moved 9 million French customers to its French-licensed bank in six hours, the first of six markets to leave its Lithuanian licence. The post Revolut moves 9 million French customers to local bank in six hours first appeared on LeapRate .",
+  "image": "https://www.leaprate.com/wp-content/uploads/2022/08/Revolut-02.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "94b2fec7b2ba",
+  "title": "What Are Transactions Envelopes? How Blockchains Package…",
+  "link": "https://financefeeds.com/what-are-transactions-envelopes-and-how-it-work/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:20:26Z",
+  "summary": "Transaction envelopes are structured formats that package the information a blockchain network needs to identify, process and validate transactions. They organize transaction instructions and supporting data into a format that network nodes can interpret before executing the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gemini_Generated_Image_2dcwo12dcwo12dcw-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "73589ed0d5ff",
+  "title": "Capital Group Private Client Services: boutique care, global reach",
+  "link": "https://www.investmentnews.com/ria-news/capital-group-private-client-services-boutique-care-global-reach/269307",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-03T15:19:17Z",
+  "summary": "Bespoke service for high-net-worth families, backed by one of the world’s largest and most experienced active investment managers",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639318992657777500.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "484122bc55b9",
+  "title": "Google Patches Two Zero-Click Flaws in Android Update",
+  "link": "https://financefeeds.com/google-patches-two-zero-click-flaws-in-android/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:16:47Z",
+  "summary": "Google has disclosed 85 security flaws in its December Android 17 QPR2 update, including two remote code execution (RCE) vulnerabilities that require no user interaction to exploit. The Cybersecurity and Infrastructure Security Agency (CISA) scored one of the flaws at 9.8 out of…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Google-Patches-Two-Zero-Click-Flaws-in-Android-Update-760x428.webp",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "9288f0e62501",
+  "title": "Mercer Advisors buys Pennsylvania tax firm Foresight in Northeast push",
+  "link": "https://www.investmentnews.com/ria-news/mercer-advisors-buys-pennsylvania-tax-firm-foresight-in-northeast-push/269309",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-03T15:13:00Z",
+  "summary": "The $114 billion mega-RIA brings 14 tax and accounting professionals in-house as demand for integrated tax planning shifts wealth management M&A",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639123873785403593.png",
+  "section": "wealth",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "765d0a614566",
+  "title": "White House Ex-Adviser Keeps CLARITY Act Hopes Alive",
+  "link": "https://financefeeds.com/white-house-ex-adviser-keeps-clarity-act-hopes/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:11:13Z",
+  "summary": "Patrick Witt, the former executive director of the White House crypto council, said chances of advancing parts of the stalled Digital Asset Market Clarity Act are “less likely than not,” adding: “It's certainly under fifty percent, but it's not zero.” Witt made the comments in…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Patrick-Witt-the-former-executive-director-of-the-White-House-crypto-council-760x428.webp",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "f9238d125f6f",
+  "title": "Legitimate vs. Malicious Token Mining Software and Their…",
+  "link": "https://financefeeds.com/legitimate-vs-malicious-token-mining-software/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T15:10:06Z",
+  "summary": "KEY TAKEAWAYS Cryptojacking incidents rose 659% in 2023, according to the 2024 SonicWall Cyber Threat Report, with attackers hijacking computing resources to mine cryptocurrency while victims pay electricity and hardware costs. Legitimate mining software operates transparently…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Legitimate-vs.-Malicious-Token-Mining-Software-760x428.webp",
+  "section": "tech",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f8f69eb99b2f",
+  "title": "France's AMF Brings Crypto Perpetual Futures Under Retail CFD Rules",
+  "link": "https://www.financemagnates.com/forex/frances-amf-brings-crypto-perpetual-futures-under-retail-cfd-rules/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-03T15:06:13Z",
+  "summary": "France's financial markets regulator, the Autorité des marchés financiers, has amended its restrictions on contracts for difference to clarify their application to perpetual contracts on crypto-assets offered to retail clients. The change follows a growing supply of leveraged…",
+  "image": "",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "03860f70d09f",
+  "title": "Market Brief: U.S. Unemployment Claims Fall to Lowest Level Since 1969",
+  "link": "https://www.advisorhub.com/morning-bell-wrapup-12-3-2026/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-03T15:02:25Z",
+  "summary": "Active managers who briefly looked like they might finally have their moment earlier this year are once again confronting a familiar problem",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2026/04/MarketBrief.gif",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6b02160f13d6",
+  "title": "On-Demand – An industry in motion: Why real-time becomes the foundation for everything in 2027",
+  "link": "https://www.finextra.com/event-info/649/on-demand--an-industry-in-motion-why-real-time-becomes-the-foundation-for-everything-in-2027?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T15:00:00Z",
+  "summary": "How can financial institutions unlock real-time intelligence?",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7b9337258f38",
+  "title": "Blanket Bans vs. Regulated Frameworks for Token Trading…",
+  "link": "https://financefeeds.com/blanket-bans-vs-regulated-frameworks-for-token/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T14:53:20Z",
+  "summary": "KEY TAKEAWAYS Ten countries maintain general cryptocurrency bans covering all trading activity while 45 nations have fully legalized token trading according to the Atlantic Council's Cryptocurrency Regulation Tracker data. Twenty countries operate under partial bans where some…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Blanket-Bans-vs.-Regulated-Frameworks-for-Token-760x428.webp",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "6a126db074e9",
+  "title": "Synechron expands AI capabilities with Mantel acquisition",
+  "link": "https://www.finextra.com/pressarticle/111859/synechron-expands-ai-capabilities-with-mantel-acquisition?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T14:53:00Z",
+  "summary": "Synechron, a global technology consulting firm, today announced it has agreed to acquire Mantel, the largest independent AI, data, cloud, and cyber transformation consultancy in Australia and New Zealand.",
+  "image": "",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "8d459e7611ad",
+  "title": "Top Crypto-Backed Mortgage and Real Estate Financing…",
+  "link": "https://financefeeds.com/crypto-backed-mortgage/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T14:51:13Z",
+  "summary": "Holding substantial cryptocurrency wealth while trying to buy a home or refinance a property can create a difficult situation, as selling your digital assets may trigger a taxable capital gains event, while keeping them could mean missing out on property opportunities. A…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Golden-Keys-House-Charm-and-Bitcoin-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "c34583fbeeca",
+  "title": "Monex Canada relocates Toronto HQ",
+  "link": "https://www.finextra.com/pressarticle/111858/monex-canada-relocates-toronto-hq?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T14:51:00Z",
+  "summary": "Monex Canada Inc. (\"Monex Canada\"), a subsidiary of the wider financial services group Monex S.A.P.I. de C.V. (\"Monex\"), an investment-grade global financial institution and a leader in commercial foreign exchange, today announced the relocation of its Toronto headquarters to a…",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7ad185969c1e",
+  "title": "RealQ boosts buy-side connectivity through TransFICC partnership",
+  "link": "https://www.finextra.com/pressarticle/111857/realq-boosts-buy-side-connectivity-through-transficc-partnership?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T14:50:00Z",
+  "summary": "RealQ, the credit trading and data platform formed from the combination of Liquidnet Fixed Income and Neptune Networks, today announced a partnership with TransFICC, the specialist provider of fixed income connectivity.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fd43bd798b50",
+  "title": "Non-Taxable Token Transactions: Wallet Transfers and Events…",
+  "link": "https://financefeeds.com/non-taxable-token-transactions/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T14:34:47Z",
+  "summary": "KEY TAKEAWAYS Transferring cryptocurrency between wallets owned by the same person is not a taxable event under IRS rules, with cost basis carrying over to the receiving wallet automatically. The annual gift tax exclusion for 2025 and 2026 is $19,000 per recipient, allowing…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Non-Taxable-Token-Transactions-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "106152941545",
+  "title": "In Tokenized Finance, Code Is Not Law",
+  "link": "https://www.tradersmagazine.com/am/in-tokenized-finance-code-is-not-law/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-03T14:33:00Z",
+  "summary": "By Rico van der Veen, Co-Founder and CEO, Lombard Systems.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Rico-van-der-Veen.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "dea532cfa0d4",
+  "title": "Market Volatility and Rates Rising Puts Regular Payouts in…",
+  "link": "https://financefeeds.com/ovallo-fixed-savings-regular-payouts-market-volatility-rates/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-03T14:32:39Z",
+  "summary": "The US 10-year Treasury yield climbed to 5.06% on December 1, 2026, after US job openings came in above expectations. Crypto had a volatile start to the month, too. Bitcoin rebounded above $61,000 after losing roughly 23% in November, according to CoinDesk. Reuters For people…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/ovallo-fixed-savings-banner-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "df9d7a16614b",
+  "title": "The Diamond Podcast for Financial Advisors: Why a $6B Wirehouse Team Chose Wells Fargo Over Independence",
+  "link": "https://www.wealthmanagement.com/growth-strategies/the-diamond-podcast-for-financial-advisors-why-a-6b-wirehouse-team-chose-wells-fargo-over-independence",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-03T14:30:17Z",
+  "summary": "Pete Landry shares how Hingham Street Partners built a $6B RIA-like business, why the team left UBS for Wells Fargo, and how they weighed independence.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltde0d923d0285fabf/6b117dd234895583ceb4b670/EP387_Landry_featured.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "d0477433aac7",
   "title": "LMAX and HashKey on the Future of Prediction Markets:…",
   "link": "https://financefeeds.com/lmax-and-hashkey-on-the-future-of-prediction-markets-beyond-speculation-and-hype/",
@@ -20,6 +817,24 @@
   "regions": [
    "Americas",
    "UK & Europe"
+  ]
+ },
+ {
+  "id": "8fe2e5abef2c",
+  "title": "Cboe Hires Geoff Bernard in Senior U.S. Equities Role",
+  "link": "https://www.tradersmagazine.com/news/cboe-hires-geoff-bernard-in-senior-u-s-equities-role/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-03T14:24:59Z",
+  "summary": "The former KeyBanc Capital Markets Head of Electronic Trading joins Cboe ahead of the launch of 23x5 equities trading.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/geoff.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
   ]
  },
  {
@@ -99,6 +914,25 @@
   ]
  },
  {
+  "id": "70735b152479",
+  "title": "US government's cryptography warning sends bitcoin crashing",
+  "link": "https://www.finextra.com/newsarticle/48850/us-governments-cryptography-warning-sends-bitcoin-crashing?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T14:06:00Z",
+  "summary": "Bitcoin's price tumbled by more than 10% to a two-year low on Wednesday after US authorities and tech giants warned that frontier-AI model advances pose a threat to current cryptography.",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "0e0443f38265",
   "title": "Vanguard teases target=date fund solution with Blackstone, Wellington",
   "link": "https://www.investmentnews.com/retirement-planning/vanguard-teases-targetdate-fund-solution-with-blackstone-wellington/269308",
@@ -158,7 +992,7 @@
  },
  {
   "id": "2173375fb933",
-  "title": "Sequoia backs new crypto trading platform Twilight",
+  "title": "Sequoia backs new crypto trading tech platform Twilight",
   "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
   "source": "CoinDesk",
   "feed": "CoinDesk",
@@ -166,7 +1000,9 @@
   "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million.",
   "image": "https://cdn.sanity.io/images/s3y3vcno/production/e8f3a7be9c2d460a42743a741a671ec19b8ac9fa-1600x1067.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
   "section": "digital",
-  "also": [],
+  "also": [
+   "tech"
+  ],
   "assets": [
    "Crypto"
   ],
@@ -190,6 +1026,22 @@
   ],
   "regions": [
    "UK & Europe"
+  ]
+ },
+ {
+  "id": "3e8b9ceb2c45",
+  "title": "CFTC Seeks Public Comment on Notice of Proposed Rulemaking Designed to Better Protect Retail Market Participants",
+  "link": "https://www.cftc.gov/PressRoom/PressReleases/9333-26",
+  "source": "CFTC",
+  "feed": "CFTC",
+  "published": "2026-12-03T13:57:18Z",
+  "summary": "",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Americas"
   ]
  },
  {
@@ -1363,7 +2215,7 @@
  },
  {
   "id": "340d07be819c",
-  "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
+  "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
   "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
   "source": "CoinDesk",
   "feed": "CoinDesk",
@@ -1371,14 +2223,12 @@
   "summary": "More than $1.4 billion in leveraged bets were wiped out after an NSA warning about AI-found cryptography flaws and moves from Satoshi-era wallets rattled traders.",
   "image": "https://cdn.sanity.io/images/s3y3vcno/production/7eadb20499330ccb64b6eca785d5b05a2b430e2d-1506x846.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
   "section": "digital",
-  "also": [
-   "regulation"
-  ],
+  "also": [],
   "assets": [
    "Crypto"
   ],
   "regions": [
-   "Americas"
+   "Global"
   ]
  },
  {
