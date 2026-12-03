@@ -1,5 +1,138 @@
 [
  {
+  "id": "b88537d93cfb",
+  "title": "Dukascopy Skips the Demo: Swiss Bank Launches Instant Funding Prop Service on Live Accounts",
+  "link": "https://www.financemagnates.com/forex/dukascopy-skips-the-demo-swiss-bank-launches-instant-funding-prop-service-on-live-accounts/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-03T06:28:24Z",
+  "summary": "Dukascopy Bank has launched the FX Challenge, an instant funding prop service that runs on live trading accounts instead of simulated ones. Participants pay no entry fee and deposit from $100 into a JForex Live account. Dukascopy adds up to 900% in extra trading capital from the…",
+  "image": "",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fe4d6149d3cd",
+  "title": "Cboe U.S. Options Exchanges to enhance capacity-based risk controls",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/cboe-u-s-options-exchanges-to-enhance-capacity-based-risk-controls/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-03T06:27:40Z",
+  "summary": "Effective January 11, 2027, all Cboe-affiliated U.S. Options Exchanges will allow firms to set contra-capacity fractions on individual risk rules.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/10/cboe_floor.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "b6727ec48560",
+  "title": "ASIC permanently bans former adviser Colin Kruger from providing financial services",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-permanently-bans-former-adviser-colin-kruger-from-providing-financial-services/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-03T06:19:38Z",
+  "summary": "ASIC has permanently banned Queensland-based former financial adviser Colin Kruger from providing financial services.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/ASIC-office.jpg",
+  "section": "regulation",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "822797485a6d",
+  "title": "Shaw and Partners fined $2M for leaking client deals to media",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/shaw-and-partners-fined-2m-for-leaking-client-deals-to-media/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-03T06:13:45Z",
+  "summary": "Shaw and Partners Limited has paid the first ever Australian fine imposed against a corporate advisory firm for leaking client information to the media.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/glasses_desk_computer.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "bd0de8f99289",
+  "title": "Sponsored: Onyx Bridge Wealth Group selects Mili as its AI Platform for Tax-Aware Wealth Management",
+  "link": "https://www.privatebankerinternational.com/news/onyx-bridge-wealth-group-selects-mili-as-its-ai-platform-for-tax-aware-wealth-management/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-03T04:52:58Z",
+  "summary": "The Tarrytown, N.Y. firm advises on $1.6bn+ in client assets and uses Mili's agents for portfolio and retirement analysis, client documents and firm operations.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/Group-2147239131.jpg",
+  "section": "tech",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "158dfeece7b1",
+  "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+  "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-03T04:32:15Z",
+  "summary": "Tim Teter's closed-door testimony clashed with the CEO's on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/ade19978cc441c7713e77ac5772f01d8d72b30e0-1200x675.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "ec28fafbb9eb",
+  "title": "Cash is getting tight again and the Dollar Index is rallying",
+  "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-03T03:30:30Z",
+  "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/0469313dfda8d51565fcec0eeb87746d4b45ae47-2400x1350.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "860cd61e18e0",
   "title": "Equity exchanges prepare for 23/5 trading on Sunday",
   "link": "https://www.waterstechnology.com/trading-tech/7953389/equity-exchanges-prepare-for-235-trading-on-sunday",
