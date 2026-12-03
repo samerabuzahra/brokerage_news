@@ -1,5 +1,98 @@
 [
  {
+  "id": "f425552a6ac2",
+  "title": "Scotland launches project to accelerate quantum innovation in financial services",
+  "link": "https://www.finextra.com/newsarticle/48848/scotland-launches-project-to-accelerate-quantum-innovation-in-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T00:01:00Z",
+  "summary": "FinTech Scotland is backing a new project to accelerate readiness for, and innovation in, quantum technologies in the financial services sector.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e59d68b6d250",
+  "title": "Narrative raises $30 Million for AI-powered compliance judgement",
+  "link": "https://www.finextra.com/newsarticle/48849/narrative-raises-30-million-for-ai-powered-compliance-judgement?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-03T00:01:00Z",
+  "summary": "Narrative, a New York-based AI platform that provides a \"judgment layer\" for compliance and risk across regulated businesses such as banks and fintechs, has emerged from stealth with $30 million in funding led by Threshold Ventures and Slow Ventures.",
+  "image": "",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e6e737b803a4",
+  "title": "Schwab, Fidelity restrictions open door for long-short rivals",
+  "link": "https://www.financial-planning.com/news/schwab-fidelity-restrictions-open-door-for-long-short-rivals",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-02T23:00:40Z",
+  "summary": "Investment company founders say recent restrictions at Charles Schwab, Fidelity and other large firms are making opportunities for smaller competitors to offer tax-saving strategies to more investors.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/adobestock-289978985-editorial-use-only.jpeg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "611ddc976060",
+  "title": "Advisors who raise fees unprompted lose second meetings, data shows",
+  "link": "https://www.investmentnews.com/transformation/advisors-who-raise-fees-unprompted-lose-second-meetings-data-shows/269299",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-02T22:53:30Z",
+  "summary": "Eric Ludwig, professor at the American College of Financial Services, cites meeting data from AI notetakers showing a roughly 10-point drop when advisors bring up pricing before being asked by prospects.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639318448033530544.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "83d1b21b7ed3",
+  "title": "Raymond James workplace AI platform targets 401(k) advice gap",
+  "link": "https://www.investmentnews.com/retirement-planning/raymond-james-workplace-ai-platform-targets-401k-advice-gap/269300",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-02T22:51:15Z",
+  "summary": "Tifin @Work-built tool offers employees AI financial guidance and steers retirement plan participants toward Raymond James advisors",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2023/09/Retirement-income-saving-1.jpg",
+  "section": "wealth",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "5ad19d10c68d",
   "title": "Foundation for Financial Planning names Hammer CEO to scale pro bono",
   "link": "https://www.investmentnews.com/practice-management/foundation-for-financial-planning-names-hammer-ceo-to-scale-pro-bono/269298",
