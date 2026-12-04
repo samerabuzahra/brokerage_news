@@ -1,5 +1,391 @@
 [
  {
+  "id": "acf9c82a8ce6",
+  "title": "Are Brokers Built for the New Trading Mix?",
+  "link": "https://www.financemagnates.com/thought-leadership/are-brokers-built-for-the-new-trading-mix/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-04T11:06:34Z",
+  "summary": "Adding an instrument to a broker's offering can take a matter of days. The harder job is supporting it properly over both quiet and volatile sessions, and that is the part that gets less attention when a symbol goes live. Client interest no longer stays within a familiar mix of…",
+  "image": "https://images.financemagnates.com/images/The%20New%20Trading%20Mix%3A%20Can%20Brokers%20Keep%20Pace%3F_id_bb0989e3-e64f-4fe6-a515-0c7b7a1af367_size900.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "c647f91ecf08",
+  "title": "Vanguard names Sara Devereux next chief investment officer",
+  "link": "https://www.privatebankerinternational.com/news/vanguard-chief-investment-officer-sara-devereux/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-04T11:06:10Z",
+  "summary": "Devereux, who currently serves as global head of fixed income, will succeed Gregory Davis under an established succession plan.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/vanguard-shutterstock_2798077031.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "85c77dabee49",
+  "title": "Eight UK CFD Brokers Filed to Give Up FCA Licenses in 2026. Half Are Leaving Retail",
+  "link": "https://www.financemagnates.com/forex/regulation/eight-uk-cfd-brokers-filed-to-give-up-fca-licenses-in-2026-half-are-leaving-retail/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-04T11:05:00Z",
+  "summary": "Eight UK brokers offering contracts for difference (CFDs) have asked the Financial Conduct Authority (FCA) to cancel their authorization. Only four of them are ending a UK retail business, according to FM Intelligence analysis published today (Thursday). All eight applications…",
+  "image": "https://images.financemagnates.com/images/UK%20CFD%20firms%20applying%20to%20cancel%20FCA%20authorization%202026_id_b3c4b945-4a05-4392-9c6c-8b4a65f9608b_size900.jpeg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "4fe6745b1df4",
+  "title": "Goldman Sachs Wealth Management Expands Secondaries Capabilities for Private Wealth Clients",
+  "link": "https://www.wealthmanagement.com/alternative-investments/goldman-sachs-wealth-management-expands-secondaries-capabilities-for-private-wealth-clients",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-04T11:00:00Z",
+  "summary": "The firm is working with Templum to enhance and streamline its quarterly secondary platform.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt51e6030cdf680978/673488fe15503f8bb8fc6f27/goldman-sachs-gold.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e20e6f6fdf58",
+  "title": "US watchdog to review OCC charter approvals after UBS penalty",
+  "link": "https://www.privatebankerinternational.com/news/us-review-ubs-charter-approvals/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-04T10:59:22Z",
+  "summary": "The inquiry stems from intervention by Senator Chuck Grassley directed to Treasury Secretary Scott Bessent.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/ubs-shutterstock_2710777233.jpg",
+  "section": "regulation",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fa2627226945",
+  "title": "Webull Adds Nasdaq Liquidity Overnight, With One Hour When…",
+  "link": "https://financefeeds.com/webull-adds-nasdaq-liquidity-overnight-with-one-hour-when-the-exchange-is-closed/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T10:58:43Z",
+  "summary": "Webull expects Nasdaq’s move to a 23-hour weekday schedule to give its retail customers another source of overnight liquidity through the broker’s existing providers. The December 3 announcement concerns the places available to fill an order during hours Webull already offers…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Webull-Buying-Power-vs.-Crypto-Buying-Power-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "7c90021b9951",
+  "title": "BingX EU Picks Solidus for Surveillance After Austria…",
+  "link": "https://financefeeds.com/bingx-eu-picks-solidus-for-surveillance-after-austria-authorises-four-crypto-services/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T10:58:29Z",
+  "summary": "BingX EU has selected Solidus Labs’ HALO platform to monitor transactions and trading activity as the Vienna-based business prepares to launch European services. The Austrian Financial Market Authority’s authorisation , granted to MEGE zweite GmbH on October 13, covers four…",
+  "image": "https://financefeeds.com/wp-content/uploads/2018/05/glass_computer-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "9737a5f5676d",
+  "title": "BlackRock and Goldman Execute Tradeweb’s First Electronic…",
+  "link": "https://financefeeds.com/blackrock-and-goldman-execute-tradewebs-first-electronic-all-or-none-agency-mortgage-basket/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T10:58:16Z",
+  "summary": "BlackRock and Goldman Sachs have completed what Tradeweb describes as the first fully electronic portfolio trade in US agency TBA mortgage-backed securities using an all-or-none list protocol . BlackRock executed with Goldman Sachs as liquidity provider. The distinction is the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/07/BlackRock-Seeks-to-Add-Staking-to-7.9B-Ethereum-ETF.avif",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "fb816601c8d6",
+  "title": "M&G appoints Duncan Russell as next CFO",
+  "link": "https://www.privatebankerinternational.com/news/mg-next-cfo-duncan-russell/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-04T10:54:37Z",
+  "summary": "Russell will replace Kathryn McLeland, who has informed the company of her intention to leave the CFO and executive director roles.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/MG-shutterstock_2459899929.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5a067e4fe5f3",
+  "title": "Exclusive: XTB Institutional Lists Filip Kaczmarzyk as CEO…",
+  "link": "https://financefeeds.com/exclusive-xtb-institutional-lists-filip-kaczmarzyk-as-ceo-following-copiuks-departure/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T10:43:12Z",
+  "summary": "XTB Institutional, the wholesale liquidity and execution business of Warsaw-listed brokerage group XTB, has appointed Filip Kaczmarzyk as its CEO, following Michał Copiuk’s departure to Match-Trade Technologies on December 1, 2026.A review by FinanceFeeds on December 4 confirmed…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Untitled-760x385.png",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "5099926b438b",
+  "title": "Cardano Founder Charles Hoskinson Warns Satoshi…",
+  "link": "https://financefeeds.com/cardano-founder-charles-hoskinson-warns-satoshi-nakamotos-bitcoin-could-be-stolen-by-quantum-hackers/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T10:32:33Z",
+  "summary": "Cardano founder Charles Hoskinson has warned that Bitcoin attributed to its pseudonymous creator, Satoshi Nakamoto, could eventually be stolen if advances in quantum computing make it possible to compromise the cryptographic keys protecting early cryptocurrency holdings. In…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/10-Things-You-Should-Know-About-Cardanos-New-Programmable-Tokens-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "4989b670e377",
+  "title": "Bitcoin Developers Target January 2027 for Post-Quantum…",
+  "link": "https://financefeeds.com/bitcoin-developers-target-january-2027-for-post-quantum-signature-proposals/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T10:32:29Z",
+  "summary": "Nine prominent Bitcoin developers have announced plans to prepare proposals for quantum-resistant digital signatures by the end of January 2027, accelerating efforts to protect the cryptocurrency network against future advances in quantum computing. In a joint statement…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/ionq-superion-256-trapped-ion-chip-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "735a41916504",
+  "title": "etoro to make additional US stocks available to trade 24/5",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/etoro-to-make-additional-us-stocks-available-to-trade-24-5/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-04T10:19:09Z",
+  "summary": "As Nasdaq, NYSE and other US exchanges are moving to 24/5 trading, thousands more US stocks will join those already available 24/5 on etoro.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/07/etoro_new_logo.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dfbe839eeaed",
+  "title": "Globacap Limited enters liquidation",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/globacap-limited-enters-liquidation/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-04T10:09:29Z",
+  "summary": "Globacap Limited entered Creditors’ Voluntary Liquidation on 3 December 2026.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/london_street.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "f6bc5696614d",
+  "title": "Euro faces near-term downside as US strength widens rate gap, says GlobalData.TS Lombard economist",
+  "link": "https://www.privatebankerinternational.com/news/euro-near-term-downside/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-04T09:54:04Z",
+  "summary": "Near-term catalysts remain “strongly USD positive,” creating downside risks for EUR/USD.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/tslombard-shutterstock_2496630217-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "651342d46a7d",
+  "title": "Metaplanet Opens Door to Selling 15% of Bitcoin Holdings,…",
+  "link": "https://financefeeds.com/metaplanet-opens-door-to-selling-15-of-bitcoin-holdings-drops-2026-accumulation-target/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T09:48:35Z",
+  "summary": "Japanese Bitcoin treasury company Metaplanet has revised its capital allocation policy to permit the sale of approximately 15% of its Bitcoin holdings, marking a significant change in how the company manages its cryptocurrency reserves. In a December 4, 2026 disclosure, the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/06/Metaplanet-Eyes-Emergency-Moves-After-mNAV-Sinks-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "1fa2445a7782",
+  "title": "Anthropic Stock futures to be listed for trading on CME Globex",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/anthropic-stock-futures-to-be-listed-for-trading-on-cme-globex/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-04T09:32:09Z",
+  "summary": "Anthropic Stock futures will be listed for trading on CME Globex and for submission for clearing via CME ClearPort.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/10/CME-Group-HQ-Fall-2025-Long-View.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6d75a6f69b02",
+  "title": "Cantor Fitzgerald Ireland fined €1.27m by Central Bank of Ireland",
+  "link": "https://www.leaprate.com/regulation/cantor-fitzgerald-ireland-fined-e1-27m-by-central-bank-of-ireland/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-04T09:29:57Z",
+  "summary": "The Central Bank of Ireland fined Cantor Fitzgerald Ireland Limited after it paid brokers variable pay above legal caps for five and a half years and raised fixed salaries so the ratios appeared to comply. The post Cantor Fitzgerald Ireland fined €1.27m by Central Bank of…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "c0adca2cc8f6",
+  "title": "Justin Sun Says He Is Still Willing to Buy FTX Four Years…",
+  "link": "https://financefeeds.com/justin-sun-says-he-is-still-willing-to-buy-ftx-four-years-after-its-collapse/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T09:29:19Z",
+  "summary": "Tron founder Justin Sun has reiterated his willingness to acquire bankrupt cryptocurrency exchange FTX, more than four years after its collapse triggered one of the largest financial scandals in the digital asset industry. Speaking during Binance Blockchain Week in Bangkok on…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Justin-Sun-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "b9df628dd85f",
+  "title": "US Crypto ETFs Lose $871 Million as BlackRock and Fidelity…",
+  "link": "https://financefeeds.com/us-crypto-etfs-lose-871-million-as-blackrock-and-fidelity-lead-bitcoin-withdrawals/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T09:28:27Z",
+  "summary": "US-listed spot cryptocurrency exchange-traded funds recorded approximately $870.9 million in net outflows on Thursday, December 3, as institutional selling intensified across Bitcoin and Ethereum investment products. According to Farside Investors, Bitcoin ETFs registered $715.6…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Bitcoin-ETFs-Streak-Four-Inflow-Days-Into-the-Binance-Hack.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "9a4788cf8565",
   "title": "Direct-access broker Cobra Trading fined $100,000 by FINRA",
   "link": "https://www.leaprate.com/regulation/direct-access-broker-cobra-trading-fined-100000-by-finra/",
@@ -34,6 +420,25 @@
   ],
   "regions": [
    "Global"
+  ]
+ },
+ {
+  "id": "83c4530f7a62",
+  "title": "SEC’s Tokenization Exemption Raises Questions Over Equity Market Structure",
+  "link": "https://www.tradersmagazine.com/featured_articles/secs-tokenization-exemption-raises-questions-over-equity-market-structure/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-04T09:00:00Z",
+  "summary": "Tokenized equities challenge traditional trading and execution models.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/SEC-Building-and-Digital-Market-Tokens-1024x683.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
   ]
  },
  {
