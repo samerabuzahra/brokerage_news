@@ -1,5 +1,22 @@
 [
  {
+  "id": "29fc7d027f24",
+  "title": "Fed finalises rule for FedNow cross-border payments",
+  "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-04T00:01:00Z",
+  "summary": "The US Federal Reserve has finalised a rule that will enable participants in its FedNow real-time payments system to make cross-border transfers.",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "c1df16722e3c",
   "title": "Advisor Growth in 2027: Your Marketing Roadmap",
   "link": "https://www.wealthmanagement.com/business-planning/advisor-growth-in-2027-your-marketing-roadmap",
@@ -64711,22 +64728,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "2e5befd77130",
-  "title": "The great migration: Firms work to integrate ISO 20022",
-  "link": "https://www.waterstechnology.com/data-management/7953258/the-great-migration-firms-work-to-integrate-iso-20022",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-10-05T01:52:22Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
  }
 ]
