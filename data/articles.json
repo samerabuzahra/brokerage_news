@@ -1,5 +1,349 @@
 [
  {
+  "id": "6dbd4c6fa3ee",
+  "title": "XRP News: Ripple Fast-Tracks Quantum Plan as XRP Price…",
+  "link": "https://financefeeds.com/xrp-news-ripple-fast-tracks-quantum-plan-as-xrp-price-falls-below-0-80/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T19:06:08Z",
+  "summary": "XRP fell below $0.80 on December 4 even as Ripple accelerated plans to protect XRP Ledger accounts against future quantum computing threats, following a December 2 cybersecurity advisory from the US National Security Agency (NSA). Ayo Akinyele, RippleX's head of engineering…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Ripple-Unlocks-Its-Final-1-Billion-XRP-of-2026-760x428.webp",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "929cc3c457a3",
+  "title": "Interactive Brokers Clients Cut Margin Loans by $15 Billion in November",
+  "link": "https://www.financemagnates.com/forex/brokers/interactive-brokers-clients-cut-margin-loans-by-15-billion-in-november/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-04T18:41:00Z",
+  "summary": "Interactive Brokers clients cut their margin loans by $15 billion in November, the largest monthly drop in dollars in the broker's published history. They traded more at the same time, according to FM Intelligence analysis published today (Friday). The two moves pull the…",
+  "image": "https://images.financemagnates.com/images/Interactive%20Brokers%20client%20margin%20loans%20November%202026_id_3899fdc5-4d5b-4d7b-93da-79ca45d6228d_size900.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a672478ecf59",
+  "title": "Bullish Trading Volume Rebounds 41% in November, Still Down about 34% Year on Year",
+  "link": "https://www.financemagnates.com/fintech/bullish-trading-volume-rebounds-41-in-november-still-down-about-34-year-on-year/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Fintech",
+  "published": "2026-12-04T18:37:56Z",
+  "summary": "Bullish reported $53.1 billion in trading volume in November, up from $37.7 billion in October as BTC and ETH price swings picked up. It was the exchange’s busiest month since March, though turnover was still 34% below the $80.8 billion it recorded a year earlier. Spot Trading…",
+  "image": "https://images.financemagnates.com/images/Bullish%20IPO_id_5adc74f0-6f7b-4088-a510-bf2bf6ce7036_size900.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "25a7b539a2d2",
+  "title": "IPsec PMTU-Aging Settings for Blockchain Mining Over VPN…",
+  "link": "https://financefeeds.com/ipsec-pmtu-aging-settings-for-blockchain-mining/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T18:36:22Z",
+  "summary": "KEY TAKEAWAYS IPsec Encapsulating Security Payload with UDP encapsulation adds approximately 73 bytes of overhead, reducing a standard 1500-byte Ethernet MTU to approximately 1400 bytes for tunnel traffic. Path MTU aging resets the discovered MTU of an IPsec security…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/IPsec-PMTU-Aging-Settings-for-Blockchain-Mining-Over-VPN-Tunnels-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "976131a2d4a2",
+  "title": "2,900 BTC Worth $150 Million Awakens From Dormant Wallets…",
+  "link": "https://financefeeds.com/2900-btc-worth-150-million-awakens-from-dormant/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T18:20:06Z",
+  "summary": "At least 2,900 BTC worth roughly $150 million moved from wallets dormant for nearly 17 years within just over 24 hours, marking the largest shift of pre-2011 Bitcoin in at least two years, according to Chainalysis. The transfers began hours after the National Security Agency…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Bitcoin-wallet.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "58eae36c6e99",
+  "title": "Mark Cuban Says He Was Wrong About Crypto Apps, Still Holds…",
+  "link": "https://financefeeds.com/mark-cuban-says-he-was-wrong-about-crypto/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T18:16:58Z",
+  "summary": "Billionaire investor Mark Cuban said he was wrong to expect smart contracts to create an App Store-style wave of consumer applications for the crypto industry. “I thought smart contracts would create a foundation of new kinds of apps, like we saw with the App Store. I was wrong…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Mark-Cuban-Blasts-App-Store-Rules-Blocking-Crypto-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "534d99a739f6",
+  "title": "Brokers, Advisors Taking Slow Approach to Extended Trading Hours",
+  "link": "https://www.advisorhub.com/brokers-advisors-taking-slow-approach-to-extended-trading-hours/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-04T18:16:14Z",
+  "summary": "",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2023/03/Clock-Time-772x485-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2a2a29ac2058",
+  "title": "NKE Stock: Moody’s Cuts Nike to A3 and Projects…",
+  "link": "https://financefeeds.com/nke-stock-moodys-cuts-nike-to-a3-and-projects-negative-free-cash-flow-after-dividends-through-fiscal-2029/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T18:12:35Z",
+  "summary": "Moody's downgraded Nike's senior unsecured debt rating to A3 from A2 on Thursday, December 3, warning that the sportswear company's turnaround will take longer than expected and leave free cash flow after dividends negative by $800 million to $1.2 billion annually from fiscal…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/Nike-NKE-760x428.png",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "65fcec88152e",
+  "title": "Breaking Down the 2.99% Fee on Major Token Exchange…",
+  "link": "https://financefeeds.com/breaking-down-the-2-99-fee-on-major-token/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T18:06:19Z",
+  "summary": "KEY TAKEAWAYS Crypto.com charges up to 2.99% on debit and credit card token purchases, making card-funded transactions significantly more expensive than bank transfer or advanced trading platform order execution. A NerdWallet test trade on Coinbase showed a $5.82 fee on a $200…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Breaking-Down-the-2.99-Fee-on-Major-Token-Exchange-Platforms-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "b214891361bb",
+  "title": "Gold Rises 2.6% as Bitcoin Bleeds to a Two-Year Low",
+  "link": "https://financefeeds.com/gold-rises-2-6-as-bitcoin-bleeds/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T18:05:07Z",
+  "summary": "Gold rallied 2.6% on December 3, trading near $3,724 per ounce, as quantum-computing fears triggered a broad crypto sell-off and pushed traders toward precious metals, Coinotag reported. Bitcoin fell roughly 14% to about $50,800, its weakest level in two years, KuCoin reported…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gold-Surges-Past-3750-as-Bitcoin-Bleeds-to-a-Two-Year-Low-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "3d3921767311",
+  "title": "AI infrastructure investing hinges on power as new Congress arrives",
+  "link": "https://www.investmentnews.com/equities/infrastructure-investing-in-2027/269266",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T18:02:24Z",
+  "summary": "Advisors weigh grid, transmission and private infrastructure bets as energy permitting debates shape the data center buildout into 2027",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/greg_639317638155977066.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "0b984a2a995b",
+  "title": "Helping One-Person RIAs Keep Up With What Client Holdings Disclose",
+  "link": "https://www.wealthmanagement.com/regulation-compliance/helping-one-person-rias-keep-up-with-what-client-holdings-disclose",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-04T17:51:17Z",
+  "summary": "Lean advisory firms can’t read every 10-K. They can build an exception‑based routine around four filing triggers and document it.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte08d1d0d9af728a9/672b7e784aa89945322e4ce6/magnifying-glass-paperwork-bernie_photo.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dba8a27adf47",
+  "title": "Evergreen Funds Need a Higher Standard of Care",
+  "link": "https://www.wealthmanagement.com/alternative-investments/evergreen-funds-need-a-higher-standard-of-care",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-04T17:36:14Z",
+  "summary": "The industry lacks a consistent standard to ensure that practitioners uphold their responsibilities throughout the distribution process.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltff07b05cc0883e14/6734c8055c4bc85cc19b4cc2/investing-fund-chart.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "ae679b987b8f",
+  "title": "SEC Sues Freedom Holding and CEO Timur Turlov Over Alleged $4 Billion Stock Execution Scheme; Shares Plunge 45%",
+  "link": "https://www.financemagnates.com/forex/sec-sues-freedom-holding-and-ceo-timur-turlov-over-alleged-4-billion-stock-execution-scheme-shares-plunge-45/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-04T17:30:44Z",
+  "summary": "The US Securities and Exchange Commission charges Freedom Holding Corp. and its founder and CEO, Timur Turlov, with fraud. In an official announcement published Friday, December 4, the regulator said the company has misled investors for years about whether its overseas brokerage…",
+  "image": "https://images.financemagnates.com/images/freedom_id_9ae4445c-bb34-4b4c-b265-d05eb144f9f2_size900.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "942037b177f5",
+  "title": "Pro Bono Financial Planning Has Come of Age",
+  "link": "https://www.wealthmanagement.com/client-relations/pro-bono-financial-planning-has-come-of-age",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-04T17:29:28Z",
+  "summary": "It's time to make pro bono financial planning an enduring part of who we are.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt7187444b1a262288/672b98449a522f3e1f717d44/businessman-clock-DAJ-ThinkstockPhotos-79327741_1.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a4c4ec3070fc",
+  "title": "Anthropic Stock Storms Into the Nasdaq-100 Index",
+  "link": "https://financefeeds.com/anthropic-stock-storms-into-the-nasdaq-100-index/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T17:29:17Z",
+  "summary": "Nasdaq announced on December 3 that Anthropic (NASDAQ: ANT) will join the Nasdaq-100 Index before the market opens on December 21, roughly six weeks after the AI developer’s record IPO, which raised $81.3 billion before the underwriters' option. The addition falls under the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Anthropic-Stock-Storms-Into-the-Nasdaq-100-Index-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f2367bef8d5f",
+  "title": "CoreWeave Stock Drops 12% as $22.4 Billion OpenAI Exposure…",
+  "link": "https://financefeeds.com/coreweave-stock-drops-12-as-22-4-billion-openai-exposure-comes-into-focus/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T17:22:29Z",
+  "summary": "CoreWeave stock (NASDAQ: CRWV) fell 12.30% to $47.90 at 11:06 a.m. ET on Friday, December 4, as a Wall Street Journal report that OpenAI was falling behind its internal revenue targets raised concerns about the AI infrastructure provider's exposure to one of its largest…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/coreweave-wordmark-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "736ae96a5da2",
+  "title": "Cboe’s Fischer Prepares to Navigate U.S Market Structure Changes",
+  "link": "https://www.marketsmedia.com/cboes-fischer-prepares-to-navigate-u-s-market-structure-changes/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-04T17:19:29Z",
+  "summary": "She was persuaded to join as global head of equities and spot markets by a phone call from CEO Craig Donohue.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2014/05/hedge-funds-navigate-sefs-950-150x150.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "e2315a6c86b6",
   "title": "Can a Digital-First Bank Compete With Georgia’s…",
   "link": "https://financefeeds.com/hashbank-digital-first-bank-georgia-incumbents/",
