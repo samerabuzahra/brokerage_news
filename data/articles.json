@@ -1,5 +1,432 @@
 [
  {
+  "id": "bb61b346ec89",
+  "title": "Plumery and 3 Degrees Give Banks One API for Competing FX…",
+  "link": "https://financefeeds.com/plumery-and-3-degrees-give-banks-one-api-for-competing-fx-payment-providers/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T13:24:32Z",
+  "summary": "Banks and credit unions using Plumery will be able to connect to international payment and foreign exchange providers through a single integration with 3 Degrees. The partnership allows an institution to retain an existing payment partner while adding alternatives and comparing…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/5-DeSci-Tooling-Platforms-to-Watch.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "9137a747a020",
+  "title": "ECB Prepares 36 Payment Providers for a Digital Euro Pilot…",
+  "link": "https://financefeeds.com/ecb-prepares-36-payment-providers-for-a-digital-euro-pilot-across-20-central-banks/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T13:24:24Z",
+  "summary": "The European Central Bank plans to put a beta digital euro into the hands of Eurosystem staff in the second half of 2027, testing payments with 36 payment service providers and participating merchants. Its first progress report on the current project phase covers November 2025…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/ECB-Exposes-How-Few-European-Businesses-Accept-Crypto-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "4b0cfdb9b558",
+  "title": "SEC Chair Paul Atkins Eyes Broader Tokenized Securities…",
+  "link": "https://financefeeds.com/sec-chair-paul-atkins-eyes-broader-tokenized-securities-rulemaking-in-coming-months/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T13:22:46Z",
+  "summary": "US Securities and Exchange Commission (SEC) Chairman Paul Atkins said on December 3 that he expects the agency to advance formal rulemaking for tokenized securities and onchain finance in the coming months, building on a temporary regulatory exemption introduced in September…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/08/SEC-Chair-Paul-Atkins-760x428.webp",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "207be7850583",
+  "title": "Kraken launches single-stock perpetual futures",
+  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/kraken-launches-single-stock-perpetual-futures/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-04T13:08:10Z",
+  "summary": "Multi-asset trading platform Kraken today launched single-stock perpetual futures for select users on Kraken Pro.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/09/computer-scaled.jpeg",
+  "section": "markets",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "2ae74e84808c",
+  "title": "Hardware Wallet Implants Likely Trace to One Attacker,…",
+  "link": "https://financefeeds.com/hardware-wallet-implants-single-attacker-karpeles/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T12:41:49Z",
+  "summary": "Former Mt. Gox CEO Mark Karpelès says three variants of malicious implants found inside crypto hardware wallets share common elements that could tie them to a single attacker, a finding that reframes scattered thefts as a possible coordinated supply-chain threat to self-custody…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Crypto-Escrow-Wallets-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "247f985e29f9",
+  "title": "Full Hardware Infrastructure is Ideal for 24/7 Markets",
+  "link": "https://www.marketsmedia.com/full-hardware-infrastructure-is-ideal-approach-to-24-7-markets/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-04T12:41:30Z",
+  "summary": "Much of the infrastructure powering equity markets was designed for 6.5 hour sessions.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2016/07/sec-tightens-clock-sync-mandate-150x150.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "c08006899762",
+  "title": "Bitcoin Tests $50,000 as ETF Outflows Hit $716 Million and…",
+  "link": "https://financefeeds.com/bitcoin-tests-50000-as-etf-outflows-hit-716-million-and-quantum-fears-deepen/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T12:37:33Z",
+  "summary": "Bitcoin extended its decline on Friday, December 4, falling toward $50,000 and reaching its lowest level since August 2024 as cryptographic security concerns, institutional fund withdrawals and weakness in global technology stocks intensified selling pressure. Ether also…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Bitcoin.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "d373d348836b",
+  "title": "Wider Trading Mix Puts Broker Liquidity to the Test",
+  "link": "https://financefeeds.com/wider-trading-mix-broker-liquidity-test/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T12:12:52Z",
+  "summary": "Key Facts Client demand now runs beyond major FX pairs and core indices into equities, commodities and crypto-related products, sometimes outside standard hours. Average daily turnover in global OTC FX markets reached $9.6 trillion in April 2025, 28% above the 2022 survey…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/xtb-institutional-multi-asset-liquidity-brokers-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "7914c6ebb940",
+  "title": "Retirement plan advisors warned on 401(k) match drift in 2027",
+  "link": "https://www.investmentnews.com/retirement-planning/retirement-plan-advisors-warned-on-401k-match-drift-in-2027/269320",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T12:00:00Z",
+  "summary": "Betterment at Work's Edward Gottfried flags hardship distribution surge, rollover overhaul push, and long-horizon coaching as key issues.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/stev_639319392991111917.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f30e613ef024",
+  "title": "MAS issues statement on cybersecurity incidents at Azalea Investment Management and UOB Kay Hian",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/mas-issues-statement-on-cybersecurity-incidents-at-azalea-investment-management-and-uob-kay-hian/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-04T11:56:06Z",
+  "summary": "The Monetary Authority of Singapore (MAS) has issued a statement regarding the recent cyber incidents at Azalea Investment Management Pte Ltd and UOB Kay Hian.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/computer_code_hacker.jpg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "76bd0d2f0479",
+  "title": "Sanctuary Wealth pushes beyond portfolio management with health, elder care and estate planning resources",
+  "link": "https://www.investmentnews.com/ria-news/sanctuary-wealth-pushes-beyond-portfolio-management-with-health-elder-care-and-estate-planning-resources/269323",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T11:48:00Z",
+  "summary": "The hybrid RIA is rolling out longevity planning, elder care coordination and advanced estate services for its independent partner firms.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/emil_638760525926495499.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "9db9eafff63d",
+  "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+  "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+  "source": "SEC",
+  "feed": "SEC",
+  "published": "2026-12-04T11:47:02Z",
+  "summary": "The Securities and Exchange Commission today announced fraud charges against Freedom Holding Corp., a U.S. public company, and its CEO Timur Turlov for misleading investors about the company’s overseas brokerage business and financial condition and the…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "b4193e5cf15a",
+  "title": "OpenTrade Hires Anchorage Finance Executive as Stablecoin…",
+  "link": "https://financefeeds.com/opentrade-hires-anchorage-finance-executive-as-stablecoin-yield-balances-reach-300-million/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T11:45:39Z",
+  "summary": "OpenTrade has appointed Dan Appleton as chief financial officer after reporting more than $1 billion in transaction volume over 12 months and $300 million in total value locked. Appleton joins from Anchorage Digital, where he led global financial planning and analysis from 2021…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/06/Anchorage-Digital-760x428.webp",
+  "section": "people",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8ac387d6e7d4",
+  "title": "SGX FX Secures Two European MTF Licences, Adding Venue…",
+  "link": "https://financefeeds.com/sgx-fx-secures-two-european-mtf-licences-adding-venue-operation-to-bidfx-and-maxxtrader/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T11:44:20Z",
+  "summary": "SGX FX has secured approvals to operate multilateral trading facilities in the UK and the Netherlands, adding regulated venues to a business that already supplies trading technology to both sides of the institutional foreign exchange market. The Dutch regulator’s register lists…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/01/Eastspring-Taps-SGX-FX-for-FX-Execution-760x428.png",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "224a450bb52f",
+  "title": "Sumsub and CipherOwl Target 45 Minutes of Analyst Work per…",
+  "link": "https://financefeeds.com/sumsub-and-cipherowl-target-45-minutes-of-analyst-work-per-suspicious-activity-report/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T11:44:05Z",
+  "summary": "A compliance analyst investigating a suspicious crypto payment usually has to answer two questions before writing a report. What happened on the blockchain, and what did the institution know about its customer when the payment took place? A new integration between Sumsub and…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/05/sumsub-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "b519270cbc9a",
+  "title": "RIA deals: Wealthcare, Mather Group and Parkwoods announce fresh moves as consolidation rolls on",
+  "link": "https://www.investmentnews.com/ria-news/ria-deals-wealthcare-mather-group-and-parkwoods-announce-fresh-moves-as-consolidation-rolls-on/269322",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T11:42:00Z",
+  "summary": "Wealthcare adds $450M Florida practice, Mather Group expands in Portland and Parkwoods takes PE backing in a busy week for RIA consolidation.",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2022/08/deal-partner.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "7a5004d5493e",
+  "title": "Beyond Trading: How Vantage Is Connecting Its Trading Platform with Everyday Payment Solutions",
+  "link": "https://www.financemagnates.com/thought-leadership/beyond-trading-how-vantage-is-connecting-its-trading-platform-with-everyday-payment-solutions/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-04T11:37:57Z",
+  "summary": "Beyond Trading: How Vantage Is Connecting Trading Accounts with Everyday Payments As digital financial services become increasingly interconnected, CFD brokers are exploring new ways to enhance the client experience beyond market access and trade execution. Marc Despallieres…",
+  "image": "https://images.financemagnates.com/images/Beyond%20Trading%3A%20How%20Vantage%20Is%20Connecting%20Trading%20Accounts%20with%20Everyday%20Payments_id_c1719711-5ba8-4817-810f-31aedbd1496d_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "1593b1579d2a",
+  "title": "Advisor moves: Merrill lands $1.1B private wealth team as RBC, Wells Fargo add talent",
+  "link": "https://www.investmentnews.com/wirehouses/advisor-moves-merrill-lands-11b-private-wealth-team-as-rbc-wells-fargo-add-talent/269321",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T11:32:00Z",
+  "summary": "Three major wirehouses announce significant advisor recruits across California, Iowa and Texas, adding a combined $1.9 billion in client assets to their networks.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_639094267748721123.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "16dbc8164379",
+  "title": "Insurers are coming for wealth management - and RIAs should take note",
+  "link": "https://www.investmentnews.com/ria-news/insurers-are-coming-for-wealth-management-and-rias-should-take-note/269310",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T11:31:00Z",
+  "summary": "RIA dealmakers say insurers hold the M&A edge over wealth firms - and the client relationship is why.",
+  "image": "https://cdn-res.keymedia.com/cms/images/ca/155/0382_637438697446545467.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "969908de8b27",
+  "title": "99% of EU and EEA Banks Use AI. The EBA Sees a Growing…",
+  "link": "https://financefeeds.com/99-of-eu-and-eea-banks-use-ai-the-eba-sees-a-growing-dependence-on-suppliers/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T11:28:14Z",
+  "summary": "Artificial intelligence use among EU and EEA banks has reached 99%, up 26 percentage points from 2023, according to the European Banking Authority’s 2026 Innovation Trends Factsheet . General-purpose AI has spread even faster, reaching 92% after a 67-point increase. Cloud use…",
+  "image": "https://financefeeds.com/wp-content/uploads/2022/01/Europe-760x428.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "fe68b0637a7d",
+  "title": "ASIC Extends Eight Instruments, Preserving Financial…",
+  "link": "https://financefeeds.com/asic-extends-eight-instruments-preserving-financial-requirements-for-retail-otc-issuers/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-04T11:28:06Z",
+  "summary": "Australia’s securities regulator has extended eight legislative instruments scheduled to expire in 2027, including the financial requirements for issuers of retail over-the-counter derivatives and a class waiver under the futures market integrity rules. The amending instrument…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/04/ASIC.webp",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "905a51f11a84",
+  "title": "Euronext leads European retail price improvement",
+  "link": "https://www.globaltrading.net/euronext-leads-european-retail-price-improvement/",
+  "source": "Global Trading",
+  "feed": "Global Trading",
+  "published": "2026-12-04T11:25:11Z",
+  "summary": "In Europe the retail market is opaque – and many players are keen to keep their cards close to their chests. According to the most recent data available, however, Euronext […]",
+  "image": "https://www.globaltrading.net/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-15.00.34.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "acf9c82a8ce6",
   "title": "Are Brokers Built for the New Trading Mix?",
   "link": "https://www.financemagnates.com/thought-leadership/are-brokers-built-for-the-new-trading-mix/",
@@ -65800,23 +66227,5 @@
    "Global"
   ],
   "img_checked": true
- },
- {
-  "id": "535f8b037613",
-  "title": "SEC Coordinates with Global Financial Regulators to Raise Fraud Awareness During World Investor Week",
-  "link": "https://www.sec.gov/newsroom/press-releases/2026-101-sec-coordinates-global-financial-regulators-raise-fraud-awareness-during-world-investor-week",
-  "source": "SEC",
-  "feed": "SEC",
-  "published": "2026-10-05T12:47:36Z",
-  "summary": "The Securities and Exchange Commission, in coordination with other U.S. and global financial regulators, today issued a joint investor bulletin as part of World Investor Week (WIW). The bulletin encourages investors to be resilient in changing…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
  }
 ]
