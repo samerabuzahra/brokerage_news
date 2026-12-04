@@ -1,5 +1,80 @@
 [
  {
+  "id": "da0b9b6a05d5",
+  "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+  "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-04T04:53:55Z",
+  "summary": "CEO Brad Garlinghouse has moved quantum security to the top of Ripple's 2027 agenda as developers speed up tests of new signatures and ways to protect XRP wallets, following fresh U.S. warnings about cryptography.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/e967c0a6b3495d0572d5a7ca83e35490a1e10f74-2048x1365.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e3ad78e8dc31",
+  "title": "Overnight trading arrives, Broadridge links with crypto venues, and more",
+  "link": "https://www.waterstechnology.com/trading-tech/7953408/overnight-trading-arrives-broadridge-links-with-crypto-venues-and-more",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-04T03:40:44Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "57bf53bbc456",
+  "title": "Nasdaq cuts index analysis burden using AI",
+  "link": "https://www.waterstechnology.com/data-management/7953391/nasdaq-cuts-index-analysis-burden-using-ai",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-04T03:32:02Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "4d115b19a907",
+  "title": "Waters Wavelength Ep. 362: A preview of overnight trading",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953409/waters-wavelength-ep-362-a-preview-of-overnight-trading",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-04T03:26:51Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "29fc7d027f24",
   "title": "Fed finalises rule for FedNow cross-border payments",
   "link": "https://www.finextra.com/newsarticle/48853/fed-finalises-rule-for-fednow-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
