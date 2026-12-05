@@ -1,5 +1,25 @@
 [
  {
+  "id": "4506ad6f31d5",
+  "title": "Kraken to Offer Federally Chartered Crypto Custody Through…",
+  "link": "https://financefeeds.com/kraken-to-offer-federally-chartered-crypto-custody-through-new-payward-bank/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T20:48:10Z",
+  "summary": "Kraken Parent Payward Wins Conditional OCC Approval for National Trust Bank Kraken parent Payward announced on December 4 that it had received conditional approval from the US Office of the Comptroller of the Currency (OCC) to establish a national trust bank focused on digital…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Kraken-Goes-Dark-for-an-Hour-Amid-Market-Turmoil-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "771ad0939ff1",
   "title": "Binance to Migrate Cold Wallets and Commit $10 Million to…",
   "link": "https://financefeeds.com/binance-to-migrate-cold-wallets-and-commit-10-million-to-post-quantum-security/",
@@ -68242,24 +68262,5 @@
    "Global"
   ],
   "img_checked": true
- },
- {
-  "id": "9f4b4633fbb9",
-  "title": "SEC Seeks Final Judgment Against Former Western Asset Co-CIO Ken Leech in Cherry Picking Case",
-  "link": "https://www.sec.gov/newsroom/press-releases/2026-103-sec-seeks-final-judgment-against-former-western-asset-co-cio-ken-leech-cherry-picking-case",
-  "source": "SEC",
-  "feed": "SEC",
-  "published": "2026-10-06T20:30:24Z",
-  "summary": "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Company LLC, whom the SEC…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
  }
 ]
