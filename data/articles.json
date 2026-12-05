@@ -1,5 +1,24 @@
 [
  {
+  "id": "290271174292",
+  "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+  "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-05T02:11:09Z",
+  "summary": "The Fear & Greed index hit an 8 — extreme fear — as vague cryptography scares and dropping tech stocks pulled down crypto prices.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/401f3288d4da5ba4969642bce206930be5682d7e-6447x4434.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "0ae24d7f17b6",
   "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
   "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
@@ -103,6 +122,24 @@
   "summary": "Perigon Capital Partners is seeking to raise almost $200 million for investments in technology, energy and military companies.",
   "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltb0c0fdd4af18f1aa/6734bfe1969501df00420df2/eric-donald-trump-jr.jpg?width=720&quality=80&disable=upscale",
   "section": "deals",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "1762d2ab0cb6",
+  "title": "Modern Wealth's AI score could open advisor jobs to non-finance hires",
+  "link": "https://www.investmentnews.com/transformation/modern-wealths-ai-score-could-open-advisor-jobs-to-non-finance-hires/269327",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-04T21:09:47Z",
+  "summary": "The $17B RIA uses OpenAI to score clients on tax, estate and insurance gaps, then routes low scores to in-house specialists.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639320105889913178.jpg",
+  "section": "wealth",
   "also": [],
   "assets": [
    "Wealth"
