@@ -1,5 +1,80 @@
 [
  {
+  "id": "0ae24d7f17b6",
+  "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+  "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-05T01:33:03Z",
+  "summary": "The crypto asset manager says its institutional borrowers have all been responsive so far.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/aba72e0cd7bb2ff2891420a299173a62128c9a2c-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "08dc1f7b0b84",
+  "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+  "link": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-04T23:59:34Z",
+  "summary": "Trump Media twice announced that Anchorage would safeguard its bitcoin. The crypto bank says it never provided custody services to the company.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/6f58b6261551554863203082a7ca8c1c163f58cd-5680x3787.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "53b3c20a26cb",
+  "title": "Does the $6.4T family office market reflect client demand — or clever marketing?",
+  "link": "https://www.financial-planning.com/news/does-the-6-4t-family-office-market-reflect-client-demand-or-clever-marketing",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-04T23:10:26Z",
+  "summary": "Cerulli Associates finds that family offices now manage trillions of HNW and UHNW households’ wealth. Have more firms become family offices through the addition of services, or have many simply adopted the label?",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/flourish-visualisation-31152852-d6f6ece59fe6049c.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "3f593d2d92ce",
+  "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+  "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-04T23:08:22Z",
+  "summary": "The proposed trust bank would offer federally regulated crypto custody to institutions and individuals.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/60eaa4392d735a85d254d5ac89ec08baf0b7a62e-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "614fe91b874e",
   "title": "CFTC Calls Sports Event Contracts “Gaming” but Rejects Blanket Ban",
   "link": "https://www.financemagnates.com/fintech/cftc-calls-sports-event-contracts-gaming-but-rejects-blanket-ban/",
@@ -35,6 +110,23 @@
   "regions": [
    "Americas"
   ]
+ },
+ {
+  "id": "8b0c2b22a1c4",
+  "title": "What the NSA's Post-Quantum Warning Means for Payments",
+  "link": "https://www.finextra.com/blogposting/33665/what-the-nsas-post-quantum-warning-means-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-04T21:04:01Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
  },
  {
   "id": "a599e3a3f377",
@@ -1340,6 +1432,23 @@
   "regions": [
    "Americas"
   ]
+ },
+ {
+  "id": "1d52ca5ab02c",
+  "title": "Financial Crime Compliance Needs a Better Measure of AI Progress",
+  "link": "https://www.finextra.com/blogposting/33661/financial-crime-compliance-needs-a-better-measure-of-ai-progress?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-04T13:37:27Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
  },
  {
   "id": "bb61b346ec89",
@@ -67690,22 +67799,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "aec5f783034b",
-  "title": "How long will AI tokenomics matter?",
-  "link": "https://www.waterstechnology.com/emerging-technologies/7953299/how-long-will-ai-tokenomics-matter",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-10-05T23:49:47Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
  }
 ]
