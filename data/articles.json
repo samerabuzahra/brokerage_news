@@ -1,5 +1,142 @@
 [
  {
+  "id": "1d871a4fce9b",
+  "title": "Dow Jones 50,760: Fed Hike Week After Payrolls Fell 6,000",
+  "link": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T13:17:47Z",
+  "summary": "Updated 5 December 2026. The Dow Jones Industrial Average closed at 50,760.79 on Friday 4 December, down 396.08 points or 0.77 percent, after the Labor Department said the US lost 6,000 jobs in November and Nvidia and Microsoft led an AI sell-off (Yahoo Finance; BNN Bloomberg)…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-trading-floor-us500-cfd-spreads-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "201409b18e97",
+  "title": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally",
+  "link": "https://financefeeds.com/intel-intc-stock-58-saturday-week-ahead-7-percent-drop-erases-tesla-talks-rally-bull-63-bear-57/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T13:17:28Z",
+  "summary": "Updated 5 December 2026. Intel (NASDAQ: INTC) closed at $58.51 on Friday 4 December, down $4.55 or 7.22 percent, as a report on OpenAI's revenue hit chip stocks (Yahoo Finance). Friday's drop wiped out Thursday's 4.2 percent gain on a report that Tesla had discussed chip…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-santa-clara-cube-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6e8ba2646f7f",
+  "title": "Sandisk Stock $102.46: Up 20% in a Week Despite Goldman Cut",
+  "link": "https://financefeeds.com/sandisk-sndk-stock-102-saturday-week-ahead-up-20-percent-despite-goldman-cut-bull-111-bear-94/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T13:17:08Z",
+  "summary": "Updated 5 December 2026. Sandisk (NASDAQ: SNDK) closed at $102.46 on Friday 4 December, up 1.33 percent, on a day the Nasdaq Composite fell 2.37 percent and Goldman Sachs cut its price target to $180 from $250 (Yahoo Finance; Motley Fool). The stock gained about 20 percent over…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sandisk-milpitas-headquarters-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "10015ef002e8",
+  "title": "GOOG Stock $281.75: Waymo $140B Talks Before Fed Week",
+  "link": "https://financefeeds.com/alphabet-goog-stock-281-saturday-week-ahead-waymo-140-billion-talks-bull-297-bear-272/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T13:16:47Z",
+  "summary": "Updated 5 December 2026. Alphabet's Class C shares (NASDAQ: GOOG) closed at $281.75 on Friday 4 December, down $5.99 or 2.08 percent, as a report on OpenAI's revenue pulled AI stocks lower (Yahoo Finance). The Class A shares (GOOGL) closed at $285.39, down 2.17 percent…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/google-campus-mountain-view-austin-mckinley-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f23cb435bfad",
+  "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+  "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-05T13:00:00Z",
+  "summary": "The dollar gained about 0.3% against a broad basket of currencies, reflecting a pattern consistent with foreign demand for U.S. assets.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/1f36f4b6075554c7a225b5bdef6b7d0bb9142a62-1920x1280.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "fe775adc214c",
+  "title": "Binance Warns Android Users to Update Chrome After…",
+  "link": "https://financefeeds.com/binance-warns-android-users-to-update-chrome-after-webpage-based-credential-risk/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T12:49:25Z",
+  "summary": "Binance has issued a security advisory warning Android users that outdated versions of Google Chrome could expose saved logins and passwords simply by opening a malicious webpage, without requiring any download or manual installation. The exchange said the issue is unrelated to…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Google-Patches-Two-Zero-Click-Flaws-in-Android-Update-760x428.webp",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "ac8ec1871087",
+  "title": "Trump Media Pays $25 Million Margin Call as Bitcoin Loans…",
+  "link": "https://financefeeds.com/trump-media-pays-25-million-margin-call-as-bitcoin-loans-come-under-pressure/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T11:56:11Z",
+  "summary": "Trump Media & Technology Group (NASDAQ: DJT) reportedly transferred $25 million to cryptocurrency lender Blockchain.com on December 4 to satisfy a margin call, less than a week after securing $450 million in Bitcoin-backed financing to retire its outstanding convertible debt…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/10/Dogecoin-Miner-DogeHash-Receives-2.5M-Investment-From-Trump-Linked-Thumzup-Media-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "7a02481daa0f",
   "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
   "link": "https://www.financemagnates.com/forex/weekly-recap-european-regulators-want-to-oversee-ai-agents-dukascopy-enters-prop-trading/",
