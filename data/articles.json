@@ -1,5 +1,84 @@
 [
  {
+  "id": "e21b213e3511",
+  "title": "Bitcoin Falls Below $42,000 as Liquidations and Treasury…",
+  "link": "https://financefeeds.com/bitcoin-falls-below-42000-as-liquidations-and-treasury-risks-intensify/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T14:30:54Z",
+  "summary": "Bitcoin extended its losses on Saturday, December 5, falling to approximately $40,833 before trading near $41,770, according to CoinGlass data. The decline followed a temporary recovery toward $45,000 after Friday's selloff, as cryptocurrency markets struggled with concerns over…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gold-Surges-Past-3750-as-Bitcoin-Bleeds-to-a-Two-Year-Low-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "5626d5695ed5",
+  "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+  "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+  "source": "CoinDesk",
+  "feed": "CoinDesk",
+  "published": "2026-12-05T14:28:51Z",
+  "summary": "The Treasury alleges MEXC facilitated at least $16 billion in illicit transactions over five years.",
+  "image": "https://cdn.sanity.io/images/s3y3vcno/production/6610272760e0e819f8da10134cb9e123b5d4b75a-1500x796.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "d5f252f4032a",
+  "title": "Hong Kong’s SFC adds prop firm FundedNext to unlicensed-entity warning list",
+  "link": "https://www.leaprate.com/regulation/hong-kongs-sfc-adds-prop-firm-fundednext-to-unlicensed-entity-warning-list/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-05T13:47:56Z",
+  "summary": "Hong Kong's Securities and Futures Commission has listed prop firm FundedNext Limited as an unlicensed entity. The entry is a public warning, not a penalty, but firms with Hong Kong-facing marketing or FundedNext exposure may want to review it. The post Hong Kong’s SFC adds prop…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "24b16433f752",
+  "title": "US Charges 21-Year-Old Over $6 Million Coinbase Customer…",
+  "link": "https://financefeeds.com/us-charges-21-year-old-over-6-million-coinbase-customer-impersonation-scheme/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T13:36:05Z",
+  "summary": "US federal prosecutors have charged Christian Nieves, a 21-year-old Bronx resident, with allegedly stealing more than $6 million in cryptocurrency from over 50 Coinbase customers through an impersonation and social engineering scheme. Nieves was arrested in Allentown…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/07/How-Coinbase-Supports-New-Token-Listings-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "1d871a4fce9b",
   "title": "Dow Jones 50,760: Fed Hike Week After Payrolls Fell 6,000",
   "link": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/",
@@ -68049,25 +68128,6 @@
   "feed": "SEC",
   "published": "2026-10-06T20:30:24Z",
   "summary": "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Company LLC, whom the SEC…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "694b408b0e82",
-  "title": "SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers",
-  "link": "https://www.sec.gov/newsroom/press-releases/2026-102-sec-host-virtual-national-compliance-outreach-seminar-investment-companies-investment-advisers",
-  "source": "SEC",
-  "feed": "SEC",
-  "published": "2026-10-06T14:37:55Z",
-  "summary": "The Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and investment advisers on November 19, 2026. The purpose of the event is to help chief compliance…",
   "image": "",
   "section": "regulation",
   "also": [],
