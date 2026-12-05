@@ -1,5 +1,110 @@
 [
  {
+  "id": "7a02481daa0f",
+  "title": "Weekly Recap: European Regulators Want to Oversee AI Agents; Dukascopy Enters Prop Trading",
+  "link": "https://www.financemagnates.com/forex/weekly-recap-european-regulators-want-to-oversee-ai-agents-dukascopy-enters-prop-trading/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-05T07:00:00Z",
+  "summary": "Artificial intelligence, regulatory oversight and changes across the retail trading industry featured prominently this week. UK and European regulators outlined plans to examine how AI systems interact with investors, while brokers and technology providers continued exploring…",
+  "image": "https://images.financemagnates.com/images/Inside%20ESMA%20headquarters_id_74f2f752-b5e7-48b5-914c-52488593ff95_size900.jpg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "886ccd957ec3",
+  "title": "Nvidia Stock $138.81: First Late 10-Q Since 2006, Due Dec 9",
+  "link": "https://financefeeds.com/nvidia-nvda-stock-138-saturday-after-late-10-q-filing-material-weakness-bull-151-bear-125/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T06:51:02Z",
+  "summary": "Updated 5 December 2026. Nvidia (NASDAQ: NVDA) closed at $138.81 on Friday 4 December, down 7.81 percent, as reports spread that it would miss the deadline for its quarterly 10-Q (Yahoo Finance). After the close Nvidia confirmed it: a late-filing notice disclosed material…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/nvidia-headquarters-santa-clara-voyager-sign-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "d4843854b3d8",
+  "title": "MU Stock $727: Micron Falls as Solidigm Scraps NY Plant",
+  "link": "https://financefeeds.com/micron-mu-stock-727-saturday-week-ahead-after-solidigm-ny-plant-scrapped-bull-761-bear-690/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T06:50:42Z",
+  "summary": "Updated 5 December 2026. Micron Technology (NASDAQ: MU) closed at $727.08 on Friday 4 December, down 4.47 percent, giving back most of Thursday's Goldman Sachs upgrade rally (Yahoo Finance; Finviz). The drop came as AI stocks sold off on a report about OpenAI's revenue and as SK…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/micron-earnings-hiroshima-fab-0921-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "93b8e5eca3fc",
+  "title": "SPCX Stock $132: SpaceX Slides 4.9% Before Tuesday Lock-Up",
+  "link": "https://financefeeds.com/spacex-spcx-stock-132-saturday-week-ahead-lock-up-expires-tuesday-bull-139-bear-126/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T06:50:22Z",
+  "summary": "Updated 5 December 2026. SpaceX (NASDAQ: SPCX) closed at $132.01 on Friday 4 December, down 4.85 percent, as a sell-off in AI-linked stocks met Tesla's statement that the two companies have no merger agreement yet (Yahoo Finance; The Motley Fool). The main 180-day IPO lock-up…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/SpaceX-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4e1acf35279e",
+  "title": "Oracle Stock $97.52: 3-Year Low, Results Date Still Pending",
+  "link": "https://financefeeds.com/oracle-orcl-stock-97-saturday-week-ahead-three-year-low-results-date-pending-bull-108-bear-91/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-05T06:50:01Z",
+  "summary": "Updated 5 December 2026. Oracle (NYSE: ORCL) closed at $97.52 on Friday 4 December, down 9.44 percent, after a Wall Street Journal report that OpenAI, its largest cloud customer, ended November about 20 percent short of its internal revenue outlook (Yahoo Finance; The Motley…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/oracle-san-jose-wordmark-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "290271174292",
   "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
   "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
