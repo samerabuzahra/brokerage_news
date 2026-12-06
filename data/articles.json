@@ -1,5 +1,121 @@
 [
  {
+  "id": "0c71731d8471",
+  "title": "Intel Stock $58.51: Can It Hold $57.68 Before the Fed?",
+  "link": "https://financefeeds.com/intel-intc-stock-58-sunday-can-it-hold-57-68-before-fed-bull-63-bear-57/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T13:13:34Z",
+  "summary": "Updated 6 December 2026. Intel (NASDAQ: INTC) last closed at $58.51 on Friday 4 December, down 7.22 percent, after trading as low as $57.68 (Yahoo Finance). The drop erased Thursday's gain on reports of Tesla chip talks and left Intel up only about 1.9 percent on the week…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-santa-clara-cube-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "38372e2d3061",
+  "title": "GOOG Stock $281.75: YouTube Ad Sales Talks Before Fed Week",
+  "link": "https://financefeeds.com/alphabet-goog-stock-281-sunday-youtube-ad-sales-talks-before-fed-week-bull-297-bear-272/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T13:13:13Z",
+  "summary": "Updated 6 December 2026. Alphabet's Class C shares (NASDAQ: GOOG) last closed at $281.75 on Friday 4 December, down 2.08 percent in an AI sell-off, but still about 3.4 percent higher on the week (Yahoo Finance). The Information reported on Friday that YouTube is in talks to let…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/google-campus-mountain-view-austin-mckinley-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "571347235d04",
+  "title": "Sandisk Stock $102: Solidigm Scraps $45B NAND Plant",
+  "link": "https://financefeeds.com/sandisk-sndk-stock-102-sunday-after-solidigm-scraps-45-billion-nand-plant-bull-111-bear-94/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T13:12:52Z",
+  "summary": "Updated 6 December 2026. Sandisk (NASDAQ: SNDK) last closed at $102.46 on Friday 4 December, up 1.33 percent, and gained about 20 percent over the week (Yahoo Finance). The same day, Reuters reported that SK hynix's US unit Solidigm had dropped a plan of about $45 billion for…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sandisk-milpitas-headquarters-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "2d0869a4cc7d",
+  "title": "Dow Jones 50,760: Futures Reopen Into Fed Hike Week",
+  "link": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T13:12:30Z",
+  "summary": "Updated 6 December 2026. The Dow Jones Industrial Average last closed at 50,760.79 on Friday 4 December, down 396.08 points or 0.77 percent, and was flat on the week (Yahoo Finance). Dow futures reopen on Sunday evening, US Eastern time, three sessions before the Federal…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-trading-floor-us500-cfd-spreads-760x428.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "688ba954602a",
+  "title": "Iran’s Central Bank Imposes Four-Day Withdrawal Curbs…",
+  "link": "https://financefeeds.com/irans-central-bank-imposes-four-day-withdrawal-curbs-on-crypto-exchanges/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T12:49:42Z",
+  "summary": "The Central Bank of Iran has imposed temporary restrictions on online bank withdrawals at eight domestic cryptocurrency exchanges as the Iranian rial trades near three million per US dollar. The measures, which took effect at noon on December 5, 2026, are scheduled to remain in…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Polymarket-Prices-an-Iran-Blockade-760x428.webp",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a0e904e42ab9",
+  "title": "Why brokers are invisible in ChatGPT and AI agents, and how to fix it",
+  "link": "https://www.leaprate.com/press-releases/brokers-invisible-chatgpt-ai-overviews/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-06T12:49:04Z",
+  "summary": "Most brokers never appear when traders ask ChatGPT, Perplexity, Gemini or Google AI Overviews for a recommendation. Here is why, and five steps to fix it. The post Why brokers are invisible in ChatGPT and AI agents, and how to fix it first appeared on LeapRate .",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "77d1397809f0",
   "title": "FX week in review: FCA license cancellations, Pepperstone UK CEO, Dukascopy sale rumors",
   "link": "https://fxnewsgroup.com/forex-news/retail-forex/fx-week-in-review-fca-license-cancellations-pepperstone-uk-ceo-dukascopy-sale-rumors/",
