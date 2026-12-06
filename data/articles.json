@@ -1,5 +1,84 @@
 [
  {
+  "id": "69c1d9b3aa38",
+  "title": "Bitcoin Price $43,728: Down 26% in a Week on Quantum Fears",
+  "link": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T06:52:03Z",
+  "summary": "Updated 6 December 2026. Bitcoin traded at $43,728 at 06:43 UTC on Sunday 6 December, down about 1.9 percent in 24 hours and 26.6 percent over seven days (CoinGecko). On Saturday it fell to $40,833 on Binance, its lowest price since January 2024 (Cryptonews), as fears over…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/bitcoin-btc-price-prediction-98000-bull-60000-bear-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "3a071719e355",
+  "title": "MU Stock $727.08: Fed and Broadcom Both on Wednesday",
+  "link": "https://financefeeds.com/micron-mu-stock-727-sunday-fed-and-broadcom-results-wednesday-bull-761-bear-690/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T06:51:43Z",
+  "summary": "Updated 6 December 2026. Micron Technology (NASDAQ: MU) last closed at $727.08 on Friday 4 December, down 4.47 percent on the day but up about 12.4 percent on the week (StockAnalysis). Wednesday 9 December brings both the Federal Reserve's rate decision and Broadcom's…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/micron-taichung-fab-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "2339fc4463bd",
+  "title": "SPCX Stock $132.01: Lock-Up Ends Tuesday, No Tesla Deal",
+  "link": "https://financefeeds.com/spacex-spcx-stock-132-sunday-lock-up-ends-tuesday-no-tesla-deal-bull-140-bear-126/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T06:51:22Z",
+  "summary": "Updated 6 December 2026. SpaceX (NASDAQ: SPCX) last closed at $132.01 on Friday 4 December, down 4.85 percent on the day and 1.2 percent on the week, about 2 percent below its $135 IPO price (StockAnalysis). The main IPO lock-up ends on Tuesday 8 December, and Tesla's chair said…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/SpaceX-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f21f39f55221",
+  "title": "Oracle Stock $97.52: Fed Week After a Three-Year Low",
+  "link": "https://financefeeds.com/oracle-orcl-stock-97-sunday-fed-week-after-three-year-low-bull-108-bear-88/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-06T06:51:00Z",
+  "summary": "Updated 6 December 2026. Oracle (NYSE: ORCL) last closed at $97.52 on Friday 4 December, down 9.44 percent on the day and about 9 percent on the week, its lowest close in more than three years (StockAnalysis; Yahoo Finance). US markets reopen on Monday 7 December. Verdict…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/oracle-redwood-shores-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "f8bedc81f059",
   "title": "OpenAI and Anthropic Confirm Cryptographic Weaknesses as…",
   "link": "https://financefeeds.com/openai-and-anthropic-confirm-cryptographic-weaknesses-as-crypto-firms-accelerate-security-upgrades/",
