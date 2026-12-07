@@ -1,5 +1,23 @@
 [
  {
+  "id": "2fb46af7e7f6",
+  "title": "iSAM Securities launches RKGCNH expanding Gold liquidity offering for Asian markets",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/isam-securities-launches-rkgcnh-expanding-gold-liquidity-offering-for-asian-markets/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T02:00:27Z",
+  "summary": "With the introduction of RKGCNH, brokers can offer gold products tailored to regional trading preferences.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/01/Gold-futures-trading.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "c69087428e92",
   "title": "Clifford Chance hires private equity partner in Hong Kong",
   "link": "https://www.financeasia.com/article/clifford-chance-hires-private-equity-partner-in-hong-kong/508827",
@@ -68772,23 +68790,6 @@
   "source": "WatersTechnology",
   "feed": "WatersTechnology",
   "published": "2026-10-08T07:20:56Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "3a30eca40726",
-  "title": "When trading systems disagree: a deterministic architecture for event sequencing",
-  "link": "https://www.waterstechnology.com/trading-tech/7953303/when-trading-systems-disagree-a-deterministic-architecture-for-event-sequencing",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-10-08T01:51:06Z",
   "summary": "",
   "image": "",
   "section": "tech",
