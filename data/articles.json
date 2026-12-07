@@ -1,5 +1,765 @@
 [
  {
+  "id": "e528d08cadef",
+  "title": "Gleif and LSEG collaborate on global entity data interoperability",
+  "link": "https://www.finextra.com/pressarticle/111876/gleif-and-lseg-collaborate-on-global-entity-data-interoperability?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:28:00Z",
+  "summary": "The Global Legal Entity Identifier Foundation (GLEIF) and LSEG have today completed a certified mapping between two widely used entity identifiers.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "526730138566",
+  "title": "GTCFX adds Saxo Bank / Bybit alum Tara Tyan as CMO",
+  "link": "https://fxnewsgroup.com/forex-news/executives/gtcfx-adds-saxo-bank-bybit-alum-tara-tyan-as-cmo/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T13:27:07Z",
+  "summary": "Tara Tyan spent nine years (over two stints) with Copenhagen based online broker Saxo Bank, serving as Regional Head of Marketing for MENA.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Tara-Tyan-GTCFX.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "4a680b444da6",
+  "title": "TreasurUp and Hercle bring stablecoin payments into European business banking",
+  "link": "https://www.finextra.com/pressarticle/111875/treasurup-and-hercle-bring-stablecoin-payments-into-european-business-banking?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:25:00Z",
+  "summary": "TreasurUp, the Dutch fintech that builds and manages the digital engagement and orchestration layer for business banking, and Hercle, the regulated cross-border payments and treasury infrastructure provider, today announced a strategic partnership.",
+  "image": "",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5b5a41ce760e",
+  "title": "Wise launches multi-currency account in the UAE",
+  "link": "https://www.finextra.com/pressarticle/111874/wise-launches-multi-currency-account-in-the-uae?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:24:00Z",
+  "summary": "Wise, the global technology company building the best way to move and manage the world's money, has launched its multi-currency account in the UAE, giving residents a faster, more cost effective way to move and manage their money at home and abroad through a single app.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "45a776b11856",
+  "title": "Redberry launches insurance for payments AI agents",
+  "link": "https://www.finextra.com/pressarticle/111873/redberry-launches-insurance-for-payments-ai-agents?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:23:00Z",
+  "summary": "Redberry, the AI risk specialist insuring AI agents, is launching a liability policy for businesses that let agents act on their behalf, often without human oversight. Each policy is priced on the risk level of the individual agent.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2426bd53ae10",
+  "title": "Intel Stock $56: Premarket Drop Breaks Friday’s…",
+  "link": "https://financefeeds.com/intel-intc-stock-56-monday-premarket-drop-breaks-friday-low-bull-60-bear-54/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T13:16:07Z",
+  "summary": "Updated 7 December 2026, 8:15 a.m. ET. Intel (NASDAQ: INTC) traded at about $56.19 before the bell on Monday, down 4.0 percent from Friday's $58.51 close (Yahoo Finance, 8:10 a.m. ET). That is below both Friday's $57.68 low and the 27 November close of $57.40, the two levels…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-santa-clara-cube-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6b541ca9ff19",
+  "title": "GOOG Stock $284: Rises Premarket as Nasdaq Futures Drop",
+  "link": "https://financefeeds.com/alphabet-goog-stock-284-monday-premarket-gain-as-nasdaq-futures-drop-bull-297-bear-272/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T13:15:49Z",
+  "summary": "Updated 7 December 2026, 8:15 a.m. ET. Alphabet's Class C shares (NASDAQ: GOOG) traded at about $284.61 before the bell on Monday, up 1.0 percent from Friday's $281.75 close, while Nasdaq-100 futures fell about 1 percent (Yahoo Finance, 8:10 a.m. ET). Monday is also the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/google-campus-mountain-view-austin-mckinley-760x428.jpg",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "56d7550db331",
+  "title": "SpaceX Stock $132: Tesla Merger Talks End Before Lock-Up",
+  "link": "https://financefeeds.com/spacex-spcx-stock-132-monday-tesla-merger-talks-end-before-lock-up-bull-140-bear-126/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T13:15:32Z",
+  "summary": "Updated 7 December 2026, 8:15 a.m. ET. SpaceX (NASDAQ: SPCX) traded at about $132.48 before the bell on Monday, up 0.4 percent from Friday's $132.01 close (Yahoo Finance, 8:11 a.m. ET), after Tesla and SpaceX said in SEC filings that they had ended merger talks. The main IPO…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/SpaceX-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "be5e03b06f15",
+  "title": "Dow Jones 50,760: Futures Flat as Nasdaq Drops 1% Into Fed",
+  "link": "https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T13:15:13Z",
+  "summary": "Updated 7 December 2026, 8:15 a.m. ET. The Dow Jones Industrial Average last closed at 50,760.79 on Friday 4 December, down 0.77 percent. Dow futures were little changed at about 50,821 at 8 a.m. ET on Monday, while Nasdaq-100 futures fell about 1 percent and S&P 500 futures 0.4…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-trading-floor-us500-cfd-spreads-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "27af02ab7efd",
+  "title": "Continuum partners Velocity for 24/7 stablecoin settlement",
+  "link": "https://www.finextra.com/pressarticle/111872/continuum-partners-velocity-for-247-stablecoin-settlement?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:15:00Z",
+  "summary": "Continuum, a global leader in multi-currency payment services specialising in cross-border eCommerce, has announced a strategic partnership with Velocity, the stablecoin payments and treasury platform, to bring stablecoin settlement into its suite of cross-border payment…",
+  "image": "",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6a6e32c1ea62",
+  "title": "DTCC, Broadridge collaborate to enable on-chain asset servicing and governance capabilities for tokenized securities",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/dtcc-broadridge-collaborate-to-enable-on-chain-asset-servicing-and-governance-capabilities-for-tokenized-securities/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T13:14:34Z",
+  "summary": "The Depository Trust & Clearing Corporation (DTCC) and Broadridge Financial Solutions, Inc (NYSE:BR) today announced a collaboration.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/dtcc_broadridge.jpg",
+  "section": "tech",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "2f19cb76876b",
+  "title": "Shift4 signs Host Hotel Systems",
+  "link": "https://www.finextra.com/pressarticle/111871/shift4-signs-host-hotel-systems?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:14:00Z",
+  "summary": "Host Hotel Systems, a hospitality technology provider supporting more than 2,000 clients across 15 countries, has partnered with Shift4, the global commerce technology provider powering the experience economy, to embed payment capabilities directly into the Host platform.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "887caf405de4",
+  "title": "Apex Group and Bank Frick join forces to streamline traditional and digital asset fund services",
+  "link": "https://www.finextra.com/pressarticle/111870/apex-group-and-bank-frick-join-forces-to-streamline-traditional-and-digital-asset-fund-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:11:00Z",
+  "summary": "Apex Group Ltd. (“Apex Group”), a global financial services provider with more than $3.5 trillion in assets serviced, and Bank Frick, a pioneer of regulated blockchain banking, have signed a Memorandum of Understanding to build a more connected service model for the investment…",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "86e03ee7178a",
+  "title": "NYSE launches extended trading hours for U.S. equities",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/nyse-launches-extended-trading-hours-for-u-s-equities/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T13:06:44Z",
+  "summary": "The New York Stock Exchange, part of Intercontinental Exchange, Inc. (NYSE:ICE), today announced that it has successfully launched extended trading hours for U.S. equities.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/new_york.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "ac99c5f7f712",
+  "title": "HKEX plans to launch RMB gold futures in partnership with Shanghai Gold Exchange",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/hkex-plans-to-launch-rmb-gold-futures-in-partnership-with-shanghai-gold-exchange/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T13:02:54Z",
+  "summary": "HKEX announced today that it plans to launch RMB-denominated, physically settled gold futures in partnership with the Shanghai Gold Exchange.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/01/HKEX.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "ddea1c04c177",
+  "title": "National Bank of Canada taps Wise Platform for international payments",
+  "link": "https://www.finextra.com/newsarticle/48859/national-bank-of-canada-taps-wise-platform-for-international-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T13:00:00Z",
+  "summary": "National Bank of Canada is bringing Wise Platform's international payments technology directly into its digital banking offering for retail customers.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "43e893f14ad8",
+  "title": "$5B GCG Secures Ares Credit Facility to Fund Acquisitions",
+  "link": "https://www.wealthmanagement.com/ria-news/gcg-secures-ares-credit-facility-to-fund-acquisitions",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-07T13:00:00Z",
+  "summary": "The Osaic affiliate with employee ownership secured a new line of credit from Ares to accelerate its advisor partnership pipeline, building on last year’s investment from BharCap Partners.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt62afee0591373f1a/6b13249a76782342e9f8fba1/joel-burris-gcg.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6765716c81ab",
+  "title": "Junior advisors need hard cases, not busywork, as AI takes over ops",
+  "link": "https://www.investmentnews.com/practice-management/junior-advisors/269313",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T12:56:46Z",
+  "summary": "Wealth leaders say AI can handle account opening, but advisor training still depends on complex cases and supervised time with clients",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/greg_639319153446774412.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dbe6daddc073",
+  "title": "Lloyds Launches Blockchain Wallet for Tokenized Deposits…",
+  "link": "https://financefeeds.com/lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T12:54:01Z",
+  "summary": "Lloyds Banking Group launched a digital asset wallet on December 7, 2026, enabling corporate and institutional clients to convert commercial bank deposits into blockchain-based money and trade tokenized money market funds. The lender described the initiative as the first launch…",
+  "image": "https://financefeeds.com/wp-content/uploads/Lloyds-Banking-Group.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "f2e3a50a1f77",
+  "title": "Standard Chartered issues update on recent disruption to mobile and online banking",
+  "link": "https://fxnewsgroup.com/forex-news/payments/standard-chartered-issues-update-on-recent-disruption-to-mobile-and-online-banking/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T12:51:55Z",
+  "summary": "Standard Chartered today issued an update on a recent disruption to mobile and online banking.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/07/Standard-Chartered.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "4884ed2e6c00",
+  "title": "Bob Iger’s $12.5 Billion Lakers Deal: The Buss Family…",
+  "link": "https://financefeeds.com/bob-iger-lakers-deal-buss-family-disney-exit/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T12:44:00Z",
+  "summary": "Bob Iger has three weeks left on the board of the Walt Disney Company. On 31 December he leaves the company he ran for close to two decades, across two stints as chief executive. His next job is already lined up: controlling owner of the Los Angeles Lakers, bought with Thrive…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/bob-iger-lakers-disney-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "3fef9ccac9b5",
+  "title": "LCH advances tokenised collateral with new cash and non-cash pilots",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/lch-advances-tokenised-collateral-with-new-cash-and-non-cash-pilots/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T12:41:17Z",
+  "summary": "LCH today announced the successful completion of three digital pilots, demonstrating how tokenisation can be utilised to enable greater collateral velocity.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/london.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "71b6927bb50b",
+  "title": "HOOD Stock Falls for Two Days as Bitcoin Crash Tests…",
+  "link": "https://financefeeds.com/hood-stock-falls-for-two-days-as-bitcoin-crash-tests-robinhoods-crypto-exposure/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T12:36:23Z",
+  "summary": "Robinhood Markets (NASDAQ: HOOD) stock fell for a second consecutive session on Friday, December 4, closing at $69.06 as Bitcoin's selloff renewed concerns about the trading platform's cryptocurrency business. But Robinhood's latest financial results show that crypto accounted…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Robinhood-Tokenized-Stocks-Explained-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "fb7de43d46cb",
+  "title": "Soft November jobs report 'seals the deal' for December rate hike",
+  "link": "https://www.investmentnews.com/equities/soft-jobs-report-seals-the-deal-for-december-rate-hike/269339",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T12:32:20Z",
+  "summary": "“The tightening labor market seals the deal for another rate hike,” said Bill Adams, Chief U.S. Economist at Fifth Third Commercial Bank.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639322437092611771.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "674e1ee3bb45",
+  "title": "Brokers and comparison sites are losing ground to AI. Banks have four things to fix.",
+  "link": "https://www.finextra.com/blogposting/33682/brokers-and-comparison-sites-are-losing-ground-to-ai-banks-have-four-things-to-fix?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T12:31:49Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "0d3fbd011ca9",
+  "title": "Tesla Stock Falls 10% Premarket After Tesla Ends SpaceX…",
+  "link": "https://financefeeds.com/tesla-stock-spacex-merger-talks-end/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T12:31:24Z",
+  "summary": "Tesla stock fell more than 10% in premarket trading on Monday after Tesla said it had ended merger talks with SpaceX, then pared the loss to 8.29% at $376.62 by 7:19 a.m. ET, according to TradingView. The special committees of both companies could not agree on terms, \"including…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Tesla-SpaceX-Merger-1-760x428.png",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e3548dc4b162",
+  "title": "Coinbase and Bitcoin Suisse Join Abu Dhabi Hub as Licenses Top 14,600",
+  "link": "https://www.financemagnates.com/forex/regulation/coinbase-and-bitcoin-suisse-join-abu-dhabi-hub-as-licenses-top-14600/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-07T12:17:18Z",
+  "summary": "Coinbase and Bitcoin Suisse set up in Abu Dhabi Global Market (ADGM) in the third quarter, the financial free zone said today (Monday). Its count of active licenses reached 14,603. The total is 22.5% higher than a year earlier, and it puts ADGM ahead of Dubai's main financial…",
+  "image": "https://images.financemagnates.com/images/ADGM%20Active%20Licenses%20Q3%202026_id_7a1b4c1f-cf99-4f72-aa21-b24cc9396113_size900.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "99a5c449f53d",
+  "title": "Options Technology announces availability of 23×5 market data coverage across US equity markets",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/options-technology-announces-availability-of-23x5-market-data-coverage-across-us-equity-markets/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T12:16:49Z",
+  "summary": "Options Technology today announced the availability of 23x5 market data coverage across the US equity markets.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/data_globe.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "fcca4d91f704",
+  "title": "Early Bitcoin Miner Sweeps 15,400 BTC Worth $714 Million,…",
+  "link": "https://financefeeds.com/early-bitcoin-miner-15400-btc-galaxy-research/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T12:10:29Z",
+  "summary": "An early Bitcoin miner has moved 15,400 BTC worth about $714 million from 308 block rewards mined in December 2009 and January 2010, Galaxy Research said on Monday. None of those coins had moved before the sweep began on December 2, and Galaxy expects the total to reach about…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/12/Bhutan-Commits-10000-Bitcoin-to-Fund-Development-of-Planned-Mindfulness-City-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "13ebc8262755",
+  "title": "Euroclear, Clearstream to Develop Digital Assets Network",
+  "link": "https://www.marketsmedia.com/euroclear-clearstream-to-develop-european-network-for-digital-assets/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-07T11:55:46Z",
+  "summary": "They plan to establish digitally native and tokenized Eurobonds as the initial use case.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2016/09/trading-across-the-pond-150x150.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "0a8a884a11c8",
+  "title": "Apex and Bank Frick Plan Digital Fund Pilot With 24/7…",
+  "link": "https://financefeeds.com/apex-and-bank-frick-plan-digital-fund-pilot-with-24-7-payments-inside-the-banks-network/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T11:51:04Z",
+  "summary": "A fund manager may be able to trade digital assets on a Sunday and still struggle to move cash to the counterparty quoting the best price. Apex Group and Bank Frick have signed a memorandum of understanding to bring fund administration, banking, trading and custody closer…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/07/Apex-Group-760x428.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "5bb9c0048770",
+  "title": "Clerent Launches in Dubai as AI Use Reaches 71% of Surveyed…",
+  "link": "https://financefeeds.com/clerent-launches-in-dubai-as-ai-use-reaches-71-of-surveyed-difc-financial-firms/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T11:50:38Z",
+  "summary": "Clerent, founded by former Coutts and Barclays private banker Raeman Banaik, has launched in Dubai under a DIFC Innovation Licence . The company is offering private banks, wealth managers and family offices a way to use AI for work ranging from meeting preparation to draft…",
+  "image": "https://financefeeds.com/wp-content/uploads/2024/12/UAE-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "e44a49da6d32",
+  "title": "The Bank of England is right to worry about rogue agents. Identity is where control starts",
+  "link": "https://www.finextra.com/blogposting/33681/the-bank-of-england-is-right-to-worry-about-rogue-agents-identity-is-where-control-starts?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T11:45:30Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "ed3e2f45f564",
+  "title": "Sergey Brin’s Google AI Return: Why He Un-Retired,…",
+  "link": "https://financefeeds.com/sergey-brin-google-ai-return-alphabet-stock/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-07T11:43:18Z",
+  "summary": "Sergey Brin was supposed to be retired. The Google co-founder stepped back from day-to-day work at the company in December 2019, when he and Larry Page gave up their executive roles at Alphabet, and planned, by his own account, to spend his days studying physics in cafés. Seven…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/sergey-brin-google-ai-return-760x428.jpg",
+  "section": "people",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "9bd9336fd7fa",
+  "title": "Fidelity survey finds investors more engaged despite market uncertainty",
+  "link": "https://www.investmentnews.com/equities/fidelity-survey-finds-investors-more-engaged-despite-market-uncertainty/269333",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T11:42:00Z",
+  "summary": "New Fidelity research reveals a surge in portfolio monitoring and rising optimism among US investors heading into 2026, even as inflation and recession fears persist.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/kris_638654503935504460.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "234a7c1ebe6d",
+  "title": "GTCFX Hires Saxo Bank's Former Middle East COO as Marketing Chief",
+  "link": "https://www.financemagnates.com/executives/moves/gtcfx-hires-saxo-banks-former-middle-east-coo-as-marketing-chief/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Executives",
+  "published": "2026-12-07T11:37:35Z",
+  "summary": "GTCFX hired Tara Tyan, a former Saxo Bank executive in the Middle East, as chief marketing officer, the Dubai-based broker said today (Monday). She joins from Bybit, where she worked on global partnerships. Tyan is the latest senior hire under Charbel Raffoul, the compliance…",
+  "image": "https://images.financemagnates.com/images/Executive%20Moves%20Tara%20Tyan%20GTCFX_id_803caf10-3fa2-425f-9906-93f0d5863cbf_size900.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f96f21e43780",
+  "title": "Retirees facing mounting financial pressures as emergency savings drop and fraud risks rise, EBRI finds",
+  "link": "https://www.investmentnews.com/retirement-planning/retirees-facing-mounting-financial-pressures-as-emergency-savings-drop-and-fraud-risks-rise-ebri-finds/269334",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T11:36:00Z",
+  "summary": "Emergency savings fall, fraud surges and advisor use drops among American retirees, new EBRI research finds",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_639004456592505569.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "b7c33a4db444",
+  "title": "Long-term care planning gap costs clients their retirement options",
+  "link": "https://www.investmentnews.com/practice-management/long-term-care-planning-gap-costs-clients-their-retirement-options/269324",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T11:33:00Z",
+  "summary": "Lincoln Financial’s Jared Nepa shares why only 20% of families have had in-depth long-term care discussions.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/stev_639319828736473186.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dad6a5861108",
+  "title": "Two RIAs cross major AUM milestones as wealth management sector shows resilience",
+  "link": "https://www.investmentnews.com/ria-news/two-rias-cross-major-aum-milestones-as-wealth-management-sector-shows-resilience/269332",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T11:30:00Z",
+  "summary": "Coldstream and GVA added more than $4 billion in new client assets this year without outside capital or compromising advisor independence.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_638989744931771079.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "295ef759f05e",
+  "title": "US exchanges launch 23/5 trading in significant shift for markets",
+  "link": "https://www.investmentnews.com/equities/us-exchanges-launch-235-trading-in-milestone-shift-for-markets/269338",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-07T11:30:00Z",
+  "summary": "Extended overnight sessions go live as FINRA expands oversight and advisors weigh new risks for clients.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_639093393151009610.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "e75d4e69469d",
   "title": "Tencent Backs UAE Trading App Sarwa in $40 Million Deal",
   "link": "https://www.financemagnates.com/fintech/tencent-backs-uae-trading-app-sarwa-in-40-million-deal/",
@@ -24,8 +784,26 @@
   "img_checked": true
  },
  {
+  "id": "e3b349f5bd7d",
+  "title": "Pepperstone adds Perpetual CFDs on TradingView",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/pepperstone-adds-perpetual-cfds-on-tradingview/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-07T11:13:18Z",
+  "summary": "Pepperstone, a long-standing TradingView broker partner, has expanded its offering with Perpetual CFDs.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/pepperstone-adds-perpetual-cfds_blogcover.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "6e1187c05736",
-  "title": "UK regulators map out path to permanent tokenisation regime",
+  "title": "UK regulators map out path to tokenisation regime",
   "link": "https://www.privatebankerinternational.com/news/uk-permanent-tokenisation-regime/",
   "source": "Private Banker International",
   "feed": "Private Banker International",
@@ -100,6 +878,23 @@
   ],
   "regions": [
    "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "bea3c019b41e",
+  "title": "How Digital Payment Rails Can Modernise Your Treasury Operations",
+  "link": "https://www.finextra.com/blogposting/33678/how-digital-payment-rails-can-modernise-your-treasury-operations?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T10:04:56Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Americas"
   ],
   "img_checked": true
  },
@@ -1141,6 +1936,24 @@
   "img_checked": true
  },
  {
+  "id": "57eeba7c239f",
+  "title": "Algorithms Under Scrutiny: Regulating AI in Finance Across the UK, USA, Austria, and EU",
+  "link": "https://www.finextra.com/blogposting/33677/algorithms-under-scrutiny-regulating-ai-in-finance-across-the-uk-usa-austria-and-eu?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-07T04:03:14Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "2fb46af7e7f6",
   "title": "iSAM Securities launches RKGCNH expanding Gold liquidity offering for Asian markets",
   "link": "https://fxnewsgroup.com/forex-news/institutional/isam-securities-launches-rkgcnh-expanding-gold-liquidity-offering-for-asian-markets/",
@@ -1175,6 +1988,25 @@
   "regions": [
    "Asia Pacific"
   ]
+ },
+ {
+  "id": "13a94975f18c",
+  "title": "Argentina shows why crypto users don't pay with crypto",
+  "link": "https://www.finextra.com/blogposting/33676/argentina-shows-why-crypto-users-dont-pay-with-crypto?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-06T21:03:52Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
  },
  {
   "id": "5e21d1be207d",
