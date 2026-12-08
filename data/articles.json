@@ -1,5 +1,325 @@
 [
  {
+  "id": "9c92f3b09e88",
+  "title": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations",
+  "link": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T20:50:00Z",
+  "summary": "LeapXpert, the leader in Governed Communication Intelligence, today announced LeapXpert Communications Platform 4.0, which allows firms to bring AI agents into live client conversations on consumer messaging channels.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "661f12566fcc",
+  "title": "Euroclear and LCH pilot out-of-hours collatoral mobility through tokenisation",
+  "link": "https://www.finextra.com/pressarticle/111903/euroclear-and-lch-pilot-out-of-hours-collatoral-mobility-through-tokenisation?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T20:49:00Z",
+  "summary": "Euroclear today announced the successful completion of a digital collateral pilot. Conducted in partnership with LCH, the pilot demonstrates how tokenisation can enable collateral to be mobilised outside traditional settlement windows while maintaining the highest level of asset…",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "142f7a58c160",
+  "title": "Buy Ten, Trade One: Tradeify Slashes Funded Account Limits Across 51 Countries",
+  "link": "https://www.financemagnates.com/forex/buy-ten-trade-one-tradeify-slashes-funded-account-limits-across-51-countries/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-08T20:45:02Z",
+  "summary": "Traders across 51 jurisdictions now have one way into the funded stage, while the shop selling tickets to it stays open. Futures prop firm Tradeify has cut the number of funded accounts these traders can hold at once to one. Five on the Pricing Page, One in the FAQ Tradeify's…",
+  "image": "https://images.financemagnates.com/images/Prop%20Trading_id_7de7a13b-5317-4202-a11f-547b17eaf976_size900.jpeg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "32cd7d69643c",
+  "title": "SEC Shut Down Inquiry Into Trump’s Crypto Firm After…",
+  "link": "https://financefeeds.com/sec-shut-down-inquiry-into-trumps-crypto-firm-after-he-took-office/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-08T20:40:16Z",
+  "summary": "The US Securities and Exchange Commission closed a previously undisclosed inquiry into World Liberty Financial, the cryptocurrency venture backed by President Donald Trump and his family, on February 18, 2025, less than a month after Trump returned to the White House, according…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Trump-Denies-Role-in-World-Liberty-Financial-760x428.webp",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "778d89f07281",
+  "title": "Wells Fargo Debuts RIA Custody Platform With $250M Minimum",
+  "link": "https://www.advisorhub.com/wells-fargo-debuts-ria-custody-platform-with-250m-minimum/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-08T20:23:04Z",
+  "summary": "Stelvio Private Wealth, a roughly $500 million practice affiliated with FiNet since 2021, is the first firm to join.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2025/11/WellsFargo.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e083777a9ae5",
+  "title": "Statistical Arbitrage: The Algorithmic Playbook Hedge Funds…",
+  "link": "https://financefeeds.com/statistical-arbitrage-the-algorithmic-playbook/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-08T20:20:16Z",
+  "summary": "KEY TAKEAWAYS Statistical arbitrage uses mathematical models to exploit temporary pricing gaps across correlated token pairs in digital asset markets. Pairs trading remains the core strategy, requiring cointegration tests and spread monitoring to identify profitable entry and…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Statistical-Arbitrage-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "2f727a471ec5",
+  "title": "SEC plan would let broker-dealers custody crypto alongside securities",
+  "link": "https://www.investmentnews.com/alternatives/sec-plan-would-let-broker-dealers-custody-crypto-alongside-securities/269371",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-08T20:19:43Z",
+  "summary": "Proposed net capital and customer protection changes would set stablecoin haircuts and add a custody rule for non-security crypto assets",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2019/12/FREE_191129991_AR_0_YAQQXHTAZIQW.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "992595c3ee81",
+  "title": "TradeTech Europe 2027: April 13-15, Amsterdam",
+  "link": "https://www.marketsmedia.com/tradetech-europe-2027-april-13-15-amsterdam/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-08T20:11:30Z",
+  "summary": "Discussion topics will include evolving liquidity, rebuilding the trading stack, and AI on the desk.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2026/12/amsterdam-netherlands-panorama-famous-dancing-Depositphotos_823145770_L-150x150.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "0176d5ac0687",
+  "title": "Chainalysis Acquires Gen Labs in Estimated $100 Million…",
+  "link": "https://financefeeds.com/chainalysis-acquires-gen-labs-in-estimated-100-million-deal-to-target-ai-payment-security/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-08T19:47:15Z",
+  "summary": "Blockchain intelligence firm Chainalysis announced on December 7 the acquisition of Gen Labs, an Israeli startup developing blockchain infrastructure for artificial intelligence-powered payments, in a transaction reportedly valued at approximately $100 million in Chainalysis…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/05/Chainalysis-Spots-A-Weak-Link-In-Crypto-Security-Walls-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "00e71846092a",
+  "title": "Self Labs introduces Agent Vault",
+  "link": "https://www.finextra.com/pressarticle/111902/self-labs-introduces-agent-vault?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T19:42:00Z",
+  "summary": "AI assistants and agents are finally capable of real work and day-to-day tasks, with new solutions enabling agentic credit card payments for humans.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "8480f478da3a",
+  "title": "Starlight receives resident services grant from Capital One",
+  "link": "https://www.finextra.com/pressarticle/111901/starlight-receives-resident-services-grant-from-capital-one?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T19:39:00Z",
+  "summary": "Starlight, the financial technology company building the infrastructure layer for financial resilience, today announced it has received a resident services grant from Capital One to support programs and on-site coordinators who connect families with public benefits, credit…",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "8275f4a0ef0f",
+  "title": "MoneyGram moves 100% to the cloud",
+  "link": "https://www.finextra.com/pressarticle/111900/moneygram-moves-100-to-the-cloud?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T19:34:00Z",
+  "summary": "MoneyGram, one of the world's leading global payments networks, today announced the completion of its move to fully cloud-based infrastructure, migrating its remaining mainframe applications and leaving behind its legacy technology architecture.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "8cc6c87bd1d6",
+  "title": "Finastra and nCino team on commercial lending",
+  "link": "https://www.finextra.com/pressarticle/111898/finastra-and-ncino-team-on-commercial-lending?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T19:33:00Z",
+  "summary": "Finastra today announced a strategic collaboration with nCino, creating a seamless connection between loan origination and servicing for commercial and syndicated lenders.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "b695210d6d74",
+  "title": "US Charges Extradited Russian National in $50 Million Scheme Using Real FINRA Broker-Dealer CRD Numbers",
+  "link": "https://www.financemagnates.com/forex/us-charges-extradited-russian-national-in-50-million-scheme-using-real-finra-broker-dealer-crd-numbers/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-08T19:29:00Z",
+  "summary": "An alleged investment fraud scheme used the names and Central Registration Depository (CRD) numbers of real FINRA-registered broker-dealers to make fake certificate-of-deposit websites appear legitimate, according to a US indictment. The case concerns Russian national Viacheslav…",
+  "image": "https://images.financemagnates.com/images/fraud%20scam%20trap_id_ec9ff6e7-e2e6-402e-8e75-b4233e006d2a_size900.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "06887ca8508e",
+  "title": "Uniswap Holds Below Broken 4.200 Support, 3.200 Next – 8…",
+  "link": "https://financefeeds.com/uniswap-holds-below-broken-4-200-support-3-200-next-8-december-2026/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-08T19:28:21Z",
+  "summary": "Uniswap cryptocurrency can be expected to fall further toward the next support level 3.200 (former resistance from June and July). Uniswap broke support level 4.200 Likely to fall to support level 3.200 Uniswap cryptocurrency recently broke the support level 4.200 (which stopped…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/11/TA-1000x750-3.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "863fc82b560b",
+  "title": "Coinbase Sees Inflows into ‘Post-Quantum’ Custody",
+  "link": "https://www.marketsmedia.com/coinbase-sees-inflows-into-post-quantum-custody/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-08T19:25:11Z",
+  "summary": "The majority of assets are stored in custody a post-quantum way.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2017/11/fractal-1240809_1280-150x150.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "fd3130cb3939",
+  "title": "Wells Fargo Goes Live With Revamped RIA Custody Platform",
+  "link": "https://www.wealthmanagement.com/ria-news/wells-fargo-launches-ria-solutions-custody-platform",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-08T19:16:35Z",
+  "summary": "Stelvio Private Wealth, a former Wells Fargo Advisors Financial Network firm, is the first to join Wells Fargo’s rebuilt RIA custody channel, which allows for multi-custody and third-party technology.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltafd3baf0c2bdefa1/6b185876b5d8862aa8aa9b71/wells-fargo-facade.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "7631dd343c8f",
   "title": "CME’s First Tungsten Futures Trade Gives Industrial Buyers…",
   "link": "https://financefeeds.com/cmes-first-tungsten-futures-trade-gives-industrial-buyers-a-hedge-with-an-88-5-unit-contract/",
@@ -36,6 +356,41 @@
    "Americas",
    "Asia Pacific"
   ]
+ },
+ {
+  "id": "f0d4a965cc31",
+  "title": "As it changes, Edward Jones sees a jump in advisor departures: report",
+  "link": "https://www.investmentnews.com/wirehouses/as-it-changes-edward-jones-sees-a-jump-in-advisor-departures-report/269370",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-08T18:38:42Z",
+  "summary": "Meanwhile, Edward Jones last week agreed to pay nearly $23 million to settle gender discrimination complaint.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jims_639323553591824889.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "08450b9a1a61",
+  "title": "Are We Designing Financial Systems to Prevent Failure or Just Recover From It?",
+  "link": "https://www.finextra.com/blogposting/33704/are-we-designing-financial-systems-to-prevent-failure-or-just-recover-from-it?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T18:38:13Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
  },
  {
   "id": "bcbd370ffc9e",
@@ -329,6 +684,26 @@
   ]
  },
  {
+  "id": "8f16d133b330",
+  "title": "Former NFL star alleges advisor helped push $500K 'prime bank' fraud",
+  "link": "https://www.investmentnews.com/regulation-legal-compliance/pro-athlete-alleges-advisor-helped-push-500k-prime-bank-fraud/269366",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-08T17:03:29Z",
+  "summary": "A registered advisor allegedly vouched for a program promising guaranteed 20% returns.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jims_639323582600128553.jpg",
+  "section": "wealth",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "b90311e38082",
   "title": "Stock Market Today: Nasdaq and S&P 500 Rise as Nvidia…",
   "link": "https://financefeeds.com/stock-market-today-nasdaq-and-sp-500-rise-as-nvidia-rebounds-ahead-of-fed-decision/",
@@ -364,6 +739,23 @@
   "regions": [
    "Americas"
   ]
+ },
+ {
+  "id": "3d30f3cc1c16",
+  "title": "Hiring abroad shouldn't mean rebuilding HR and payroll in every country",
+  "link": "https://www.finextra.com/blogposting/33703/hiring-abroad-shouldnt-mean-rebuilding-hr-and-payroll-in-every-country?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T16:47:17Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "people",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
  },
  {
   "id": "7c66b4f4e0a2",
@@ -425,6 +817,23 @@
   "regions": [
    "Americas"
   ]
+ },
+ {
+  "id": "1ff45bc42a15",
+  "title": "Can AI help corporate clients onboard to bank payment services?",
+  "link": "https://www.finextra.com/blogposting/33702/can-ai-help-corporate-clients-onboard-to-bank-payment-services?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T16:26:28Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
  },
  {
   "id": "2bea0f30fcee",
@@ -1363,6 +1772,23 @@
   "regions": [
    "Global"
   ]
+ },
+ {
+  "id": "af6bd79502dd",
+  "title": "Invest, Protect, Empower: Three Leadership commitments to Keep the Future of Work Unmistakably Human",
+  "link": "https://www.finextra.com/blogposting/33699/invest-protect-empower-three-leadership-commitments-to-keep-the-future-of-work-unmistakably-human?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-08T14:07:33Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
  },
  {
   "id": "eb73433af6ac",
