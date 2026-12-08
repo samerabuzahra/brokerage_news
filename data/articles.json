@@ -1,5 +1,156 @@
 [
  {
+  "id": "f7d51e24be36",
+  "title": "Wells Fargo unveils RIA custody option in bid to keep client assets in-house",
+  "link": "https://www.financial-planning.com/news/wells-fargo-unveils-ria-custody-option-in-bid-to-keep-client-assets-in-house",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-08T23:06:46Z",
+  "summary": "Aiming to retain advisors who might otherwise leave to start their own firms, Wells Fargo has established a custody unit for RIA assets. But could this new offering cannibalize the firm’s existing business channels?",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/Rev-Wells-Karanik.png?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f0a5430ffe73",
+  "title": "Exclusive: OneRoyal hires Tradu / Doo Group alum John Savva as Head of Operations",
+  "link": "https://fxnewsgroup.com/forex-news/executives/exclusive-oneroyal-hires-tradu-doo-group-alum-john-savva-as-head-of-operations/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-08T22:42:01Z",
+  "summary": "John Savva was Business Operations Manager - Cryptos for FXCM sister company Tradu, before leaving the company late last year.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/John-Savva-OneRoyal.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "b4c5dd945384",
+  "title": "U.S. Labor Department Finalizes Rule Allowing Crypto…",
+  "link": "https://financefeeds.com/u-s-labor-department-finalizes-rule-allowing-crypto-investments-in-401k-plans/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-08T21:39:57Z",
+  "summary": "The US Department of Labor issued its final rule on December 8, 2026, establishing a legal safe harbor for retirement plan fiduciaries considering digital assets, private equity, private credit and other alternative investments. The regulation could expand asset managers' access…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/12/What-Is-the-401k-to-Crypto-IRA-Strategy-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "ef69eae3ae8b",
+  "title": "People Moves: CFA Institute Names Former Morningstar Executive CEO",
+  "link": "https://www.wealthmanagement.com/career-moves/people-moves-cfa-institute-names-former-morningstar-exec-ceo",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-08T21:36:53Z",
+  "summary": "In other moves, RBC Asset Management hires six into sales and product roles, WSFS replaces a COO while opening search for a CFO, and Northern Trust Wealth hires a next-gen focus leader from Bessemer Trust.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt0828baf70168666f/6b18791b88818eac6f833c8b/cfa-tricia-rothschild.jpg?width=720&quality=80&disable=upscale",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "77527964492b",
+  "title": "Every advisor move tells a story — going independent in 2026",
+  "link": "https://www.financial-planning.com/news/every-advisor-move-tells-a-story-going-independent-in-2026",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-08T21:34:52Z",
+  "summary": "As registered investment advisory firms and other independent teams grow to record size and profitability, financial advisors are sharing lessons for the next wave of peers in their wake. The seven stories below share case studies of independent moves, RIA launches and the sheer…",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/flourish-visualisation-29181414-bc2eefc4ca2918e8.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "1ec0c146a52c",
+  "title": "RIA Dealmaking Rebounds to Tie Annual Record: DeVoe",
+  "link": "https://www.advisorhub.com/ria-dealmaking-rebounds-to-tie-annual-record-devoe/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-08T21:34:49Z",
+  "summary": "DeVoe counted 322 RIA transactions as of December 4, matching the full-year record set in 2025.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2026/12/finance.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2a5fd06b6f55",
+  "title": "Wealthspire to Buy $1.1B Cleveland-Area RIA",
+  "link": "https://www.advisorhub.com/wealthspire-to-buy-1-1b-cleveland-area-ria/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-08T21:19:54Z",
+  "summary": "The deal for St. Clair Advisors builds on a family office unit the Madison Dearborn-backed firm launched in March.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2026/12/merit-18-1024x644.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "590dbcc1d272",
+  "title": "SEC Claims International Fraudsters Fabricated Advisory Firm",
+  "link": "https://www.wealthmanagement.com/regulation-compliance/sec-accuses-fake-advisor-wealthinfra-of-fraud",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-08T21:09:49Z",
+  "summary": "Regulators say an overseas group posed as a Denver-based firm, fabricating SEC registration to lure victims into a bogus high-yield trading scheme.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltc388a1fa994e569b/672b37a1b7946788b34991ad/sec-building-news-pm-2021.jpg?width=720&quality=80&disable=upscale",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "9c92f3b09e88",
   "title": "LeapXpert brings governed AI agents into client WhatsApp and SMS conversations",
   "link": "https://www.finextra.com/pressarticle/111904/leapxpert-brings-governed-ai-agents-into-client-whatsapp-and-sms-conversations?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -605,6 +756,26 @@
   ]
  },
  {
+  "id": "483165e00b22",
+  "title": "SEC sues alleged architect of $40M fake CD scheme",
+  "link": "https://www.investmentnews.com/regulation-legal-compliance/sec-sues-alleged-architect-of-40m-fake-cd-scheme/269367",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-08T17:16:50Z",
+  "summary": "Spoofed websites, stolen identities, and retirement savings wired to China",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jims_639323607783066201.png",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "6c7812c6e003",
   "title": "Blockchain Courses Ranked: Which Programs Actually Lead to…",
   "link": "https://financefeeds.com/blockchain-courses-ranked/",
@@ -729,7 +900,7 @@
   "source": "InvestmentNews",
   "feed": "InvestmentNews",
   "published": "2026-12-08T16:49:39Z",
-  "summary": "Meanwhile, RedBird-backed Arax Investment Partners is forging a new unified identity for its independent advisor platform with nearly $50 billion in assets.",
+  "summary": "Meanwhile, RedBird-backed Arax Investment Partners is forging a new unified identity for its independent advisor platform with nearly $50 billion in assets",
   "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_638627849220229704.jpg",
   "section": "wealth",
   "also": [],
