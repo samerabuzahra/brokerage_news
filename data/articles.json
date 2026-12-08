@@ -1,5 +1,43 @@
 [
  {
+  "id": "3cc713517d9e",
+  "title": "How NatWest’s digital chief journeyed from tickets to tokens",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953413/how-natwests-digital-chief-journeyed-from-tickets-to-tokens",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-08T02:07:02Z",
+  "summary": "",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f3ad2c543835",
+  "title": "US exchanges to offer liquid-cooled co-location cabinets to clients",
+  "link": "https://www.waterstechnology.com/trading-tech/7953394/us-exchanges-to-offer-liquid-cooled-co-location-cabinets-to-clients",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-08T02:00:51Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "a91a8b085b67",
   "title": "UAE investment platform Sarwa raises $40m",
   "link": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -72401,40 +72439,6 @@
   "assets": [],
   "regions": [
    "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "ae88280e9449",
-  "title": "Tech and data fragmentation irks enterprise risk managers",
-  "link": "https://www.waterstechnology.com/trading-tech/7953313/tech-and-data-fragmentation-irks-enterprise-risk-managers",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-10-09T02:15:10Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "f27d85a4fa0a",
-  "title": "Cusip, MSCI make private markets identifiers; major banks back Osera; and more",
-  "link": "https://www.waterstechnology.com/emerging-technologies/7953311/cusip-msci-make-private-markets-identifiers-major-banks-back-osera-and-more",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-10-09T01:42:11Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
   ],
   "img_checked": true
  }
