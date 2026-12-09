@@ -3303,6 +3303,22 @@
   "img_checked": true
  },
  {
+  "id": "c6306cff5f1b",
+  "title": "Adani Ports acquires Karanja Terminal for INR6.82bn",
+  "link": "https://www.financeasia.com/article/adani-ports-acquires-karanja-terminal-for-inr6-82bn/508839",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-08T09:17:00Z",
+  "summary": "India’s largest private port operator plans to invest more than INR20bn to double the Maharashtra terminal’s capacity following an insolvency process.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2412978331.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "deals",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "0d5014613c0a",
   "title": "CME Launches CCP Ahead of Treasuries Clearing Mandate",
   "link": "https://www.marketsmedia.com/cme-launches-ccp-ahead-of-u-s-treasuries-central-clearing-mandate/",
@@ -3381,6 +3397,24 @@
   ]
  },
  {
+  "id": "0f82b0a2a053",
+  "title": "Public Bank completes HK unit privatisation; IDFC First Bank raises INR75bn",
+  "link": "https://www.financeasia.com/article/public-bank-completes-hk-unit-privatisation-idfc-first-bank-raises-inr75bn/508836",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-08T09:09:00Z",
+  "summary": "The Malaysian lender will delist Public Financial Holdings from Hong Kong, while India’s IDFC First Bank is issuing shares and warrants to ADIA, CPPIB, Warburg Pincus and several Indian institutions.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fbanks.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "007b44af9df3",
   "title": "OSTTRA, OpenGamma partner to reduce initial margin across power and gas markets",
   "link": "https://fxnewsgroup.com/forex-news/institutional/osttra-opengamma-partner-to-reduce-initial-margin-across-power-and-gas-markets/",
@@ -3415,6 +3449,25 @@
   ],
   "regions": [
    "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "912174fcb256",
+  "title": "Hong Kong advances RMB gold trading and offshore liquidity",
+  "link": "https://www.financeasia.com/article/hong-kong-advances-rmb-gold-trading-and-offshore-liquidity/508835",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-08T09:03:00Z",
+  "summary": "Bullion firms, asset managers and other market participants will be handed a new tool for managing gold and RMB exposure, while a weekly offshore RMB liquidity facility for banks will start this month.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fHKEX_HKMA.png&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
    "Asia Pacific"
   ]
  },
@@ -4129,6 +4182,26 @@
    "Global"
   ],
   "img_checked": true
+ },
+ {
+  "id": "de3aa6c30960",
+  "title": "Advisors can upgrade their cybersecurity. Human nature is another matter",
+  "link": "https://www.investmentnews.com/goria/technology/advisors-can-upgrade-their-cybersecurity-human-nature-is-another-matter/269355",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-08T05:00:00Z",
+  "summary": "The software may be sophisticated, but human nature remains remarkably easy to exploit. Axtella’s Rich Phillips examines the risks advisors tend to underestimate",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/kris_639322794643661005.png",
+  "section": "wealth",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
  },
  {
   "id": "c48289b97cca",
