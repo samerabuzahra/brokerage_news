@@ -1,5 +1,24 @@
 [
  {
+  "id": "9c67da7b556b",
+  "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
+  "link": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-09T00:01:00Z",
+  "summary": "With debate raging about the threat that AI is posing to cryptography, payments blockchain Tempo has brought together the likes of BitGo, Coinbase and Stripe to a post-quantum readiness group.",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "f7d51e24be36",
   "title": "Wells Fargo unveils RIA custody option in bid to keep client assets in-house",
   "link": "https://www.financial-planning.com/news/wells-fargo-unveils-ria-custody-option-in-bid-to-keep-client-assets-in-house",
@@ -12,6 +31,24 @@
   "also": [],
   "assets": [
    "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8cdf4251ea93",
+  "title": "Move Health pushes healthcare planning into the advisor tech stack",
+  "link": "https://www.investmentnews.com/goria/technology/move-health-pushes-healthcare-planning-into-the-advisor-tech-stack/269380",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-08T23:00:45Z",
+  "summary": "Merit Financial Advisors adds healthcare planning software Move Health as the startup gains traction from other RIAs including Corient, EP Wealth Advisors, and Mission Wealth.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639323671481121470.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
    "Wealth"
   ],
   "regions": [
