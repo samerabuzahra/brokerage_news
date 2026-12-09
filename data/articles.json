@@ -1,5 +1,166 @@
 [
  {
+  "id": "0f68eeaf24b0",
+  "title": "Finance-Learning App starc. Adds Real-Money Stock and ETF Trading With lemon.markets",
+  "link": "https://www.financemagnates.com/forex/finance-learning-app-starc-adds-real-money-stock-and-etf-trading-with-lemonmarkets/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-09T23:00:00Z",
+  "summary": "Berlin-based starc. will let users of its financial education app buy stocks and ETFs with real money through brokerage provider lemon.markets, the two companies said today (Thursday). A beta for existing members opens later in December. The full release follows in the first…",
+  "image": "https://images.financemagnates.com/images/lemon.markets%20team_id_4f33db46-2a0d-4969-bbd6-1ecb00488e74_size900.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "b2dc32d469c1",
+  "title": "Prediction Markets Offer Brokers New Growth, but Regulation…",
+  "link": "https://financefeeds.com/prediction-markets-offer-brokers-new-growth-but-regulation-and-retention-complicate-the-economics/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-09T22:29:46Z",
+  "summary": "Prediction markets are emerging as a potential growth opportunity for FX and CFD brokers, proprietary trading firms and financial technology providers. But while early commercial adoption is already taking place, industry executives remain divided over whether event contracts…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Untitled-1-760x428.jpg",
+  "section": "regulation",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "38a5108b068b",
+  "title": "Binance Vulnerability Exposed 63,000 Private Notifications…",
+  "link": "https://financefeeds.com/binance-vulnerability-exposed-63000-private-notifications-in-three-minutes/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-09T22:20:12Z",
+  "summary": "Binance confirmed on December 9 that it had fixed a critical security vulnerability that allowed unauthorized third parties to access private customer trading notifications in real time. Researchers at the Global Cybersecurity Alliance (GCSA) retrieved 63,485 notifications…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Binance-Copy-Trading-vs.-Trading-Bots-740x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "bf74b24ed14a",
+  "title": "LPL’s Steinmeier Acknowledges ‘Nicks and Cuts’ in Commonwealth Transition",
+  "link": "https://www.advisorhub.com/lpls-steinmeier-acknowledges-nicks-and-cuts-in-commonwealth-transition/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-09T22:10:29Z",
+  "summary": "The integration required more time and effort from LPL’s recruiting team, but the CEO said the process has been in line with other acquisitions.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2025/03/SteinMeir.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "4f51ed590195",
+  "title": "Why Cetera CEO Mike Durbin steers clear of big-splash RIA deals",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/why-cetera-ceo-mike-durbin-steers-clear-of-big-splash-ria-deals/269403",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-09T21:53:19Z",
+  "summary": "Buying a big RIA at 21 times EBITDA \"hasn't created a penny of value,\" Durbin says, so Cetera bets on succession deals.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639324467639838440.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4604aae6603f",
+  "title": "US Stock Perpetual Futures Reached $2.2 Million in Open Interest in Two Days",
+  "link": "https://www.financemagnates.com/forex/analysis/us-stock-perpetual-futures-reached-22-million-in-open-interest-in-two-days/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-09T21:42:57Z",
+  "summary": "Perpetual futures on 10 U.S. stocks built $2.2 million of open interest in two trading sessions, FM Intelligence analysis published today (Wednesday) shows. After the second session, that exceeded what every crypto perpetual on the same exchange held combined. The contracts…",
+  "image": "https://images.financemagnates.com/images/US%20stock%20perpetuals%20open%20interest%20Bitnomial_id_1f45729c-fcec-4c87-8968-18698c9e4315_size900.jpeg",
+  "section": "markets",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "1fdebb4235a6",
+  "title": "How IEQ and Savant took different paths to the top of fee-only RIAs",
+  "link": "https://www.financial-planning.com/news/how-ieq-and-savant-took-different-paths-to-the-top-of-fee-only-rias",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-09T21:32:51Z",
+  "summary": "IEQ and Savant display some common traits. But experts say the most important difference between the Nos. 1 and 2 fee-only RIAs reveals how firms' growth strategies are often a determining factor on the recruiting trail.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/261009_img_BrentBrodeski_RealReturn1.jpg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "aedf938c58eb",
+  "title": "Google Researchers Estimate Future Quantum Computers Could…",
+  "link": "https://financefeeds.com/google-researchers-estimate-future-quantum-computers-could-crack-bitcoin-keys-in-21-seconds/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-09T21:26:54Z",
+  "summary": "Researchers from Google Quantum AI and Sweden’s KTH Royal Institute of Technology have calculated that a network of sufficiently advanced quantum computers could recover a Bitcoin private key in approximately 21 seconds, increasing the theoretical risk of attacks against…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/How-to-Protect-Your-Crypto-from-Quantum-Computing-Threats-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
   "id": "1b8d356c852d",
   "title": "DOL 401(k) rule puts alts' fees, liquidity and valuations under scrutiny",
   "link": "https://www.investmentnews.com/retirement-planning/dol-401k-rule-pushes-advisors-to-prove-alts-fees-liquidity-valuation/269402",
@@ -77015,157 +77176,6 @@
   "also": [],
   "assets": [
    "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "3875a6160b8e",
-  "title": "Risks and Opportunities: Terminated Participants’ Plan Accounts",
-  "link": "https://www.wealthmanagement.com/rpa-news/advisors-can-help-plans-manage-terminated-participants",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-10T15:21:40Z",
-  "summary": "Leaving retirement accounts behind creates hidden costs and risks for plan sponsors. Advisors are well positioned to help employers build a smarter strategy for departing participants.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte17e3adaf07f4989/672b6619a8c9265578dfc7f6/money-401k-envelope.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "884976d10f46",
-  "title": "RIA moves: Beacon Pointe buys $905M firm, ASN lands Commonwealth team",
-  "link": "https://www.investmentnews.com/ria-news/ria-moves-beacon-pointe-buys-905m-firm-asn-lands-commonwealth-team/268964",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-10T15:10:37Z",
-  "summary": "Wealthspire’s Ground Control is also expanding in London, adding a business manager focused on music and global touring.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_638702168326120296.jpg",
-  "section": "wealth",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "47906b63f5cd",
-  "title": "RIAs Seek Advice on ‘Keeping Up’ in Growing Sector",
-  "link": "https://www.wealthmanagement.com/ria-news/rias-seek-advice-on-keeping-up-in-growing-sector",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-10T14:59:06Z",
-  "summary": "FP Transitions head Brad Bueermann says advisors are working through compensation structures, equity sharing, and even overall structure as they seek to stay competitive.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt5b8698f086114f93/6af3342df317a149c05736d9/brad-bueermann-fp-transitions.png?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "727bba531d2f",
-  "title": "eToro Clients Placed 62% Fewer Crypto Trades in October Despite 18% Account Growth",
-  "link": "https://www.financemagnates.com/fintech/etoro-clients-placed-62-fewer-crypto-trades-in-october-despite-18-account-growth/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-10T14:55:03Z",
-  "summary": "eToro said today (Tuesday) its clients placed 2.0 million crypto trades in October, 62% fewer than a year earlier. Funded accounts grew 18% over the same period to 4.42 million. The monthly data came with third-quarter results that showed net income down 74% year-over-year at…",
-  "image": "https://images.financemagnates.com/images/eToro_id_210eba2d-28c3-4589-b05d-dd0a82eb5237_size900.jpeg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "fab8eb80f4da",
-  "title": "Investor alleges Arbor Realty Trust misled market on $1.25B loan mess",
-  "link": "https://www.investmentnews.com/regulation-legal-compliance/investor-alleges-arbor-realty-trust-misled-market-on-125b-loan-mess/268963",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-10T14:44:19Z",
-  "summary": "The REIT allegedly promised investors a fix while the problem grew by $200M.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/kall_639299290385278957.png",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "a9f13c98892c",
-  "title": "CPI comes in hot, raising odds of a bigger-than-expected December rate hike",
-  "link": "https://www.investmentnews.com/equities/october-cpi-comes-in-hot-raising-odds-of-a-bigger-than-expected-rate-hike/268961",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-10T14:22:02Z",
-  "summary": "The odds of a half-point rate increase in December jumped on the hot CPI data.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639299175686566565.jpeg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "911d55f6a909",
-  "title": "Osaic CEO Sees AI-Boosted Assistants Easing Advisor Shortage",
-  "link": "https://www.wealthmanagement.com/ibd-news/osaic-ceo-sees-ai-boosted-assistants-easing-advisor-shortage",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-10T14:06:28Z",
-  "summary": "Osaic CEO Jamie Price says artificial intelligence could let registered assistants take on more client duties, potentially softening the industry's looming advisor shortfall.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt9b84f4d8ef9b6219/6af325ab1e561a193fa192ef/jamie-price-osaic-conference-2026.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "02fc1d8e6e1a",
-  "title": "When is one fund really a substitute for another?",
-  "link": "https://www.investmentnews.com/opinion/when-is-one-fund-really-a-substitute-for-another/268835",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-10T14:00:00Z",
-  "summary": "Fund categories are a useful starting point – but they can hide meaningful differences.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/gene_638750195923048408.png",
-  "section": "wealth",
-  "also": [],
-  "assets": [
    "Wealth"
   ],
   "regions": [
