@@ -1,5 +1,135 @@
 [
  {
+  "id": "af8d39e6b25f",
+  "title": "FINRA imposes $450k fine on TP ICAP Global Markets Americas for alleged rule violations",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/finra-imposes-450k-fine-on-tp-icap-global-markets-americas-for-alleged-rule-violations/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-09T05:50:31Z",
+  "summary": "TP ICAP Global Markets Americas LLC has agreed to pay a fine of $450,000 as part of a settlement with the Financial Industry Regulatory Authority (FINRA).",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/10/finra_logo.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a058cc0060ff",
+  "title": "Freedom Holding Corp. CEO Timur Turlov Reaffirms Commitment…",
+  "link": "https://financefeeds.com/freedom-holding-corp-ceo-timur-turlov-reaffirms-commitment-to-nasdaq-listing/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-09T05:47:56Z",
+  "summary": "New York, United States, December 8th, 2026, FinanceWire The company continues to operate normally Freedom Holding Corp. (NASDAQ: FRHC) continues to dispute the U.S. Security and Exchange Commission’s allegations and is prepared to defend its position in court. The company…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Nasdaq___FRHC_1796759470dV5I1GeWdG-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "0c5f12c4a408",
+  "title": "ASIC bans former Pulse Markets director Robert Fogarty for five years",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-bans-former-pulse-markets-director-robert-fogarty-for-five-years/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-09T05:40:23Z",
+  "summary": "ASIC has banned Robert Fogarty from providing financial services for five years after finding that he was involved in contraventions of financial services law.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/glasses_desk_computer.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "3e604a18da13",
+  "title": "ASIC suspends licence of Millinium Capital Managers Limited",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-suspends-licence-of-millinium-capital-managers-limited/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-09T05:33:13Z",
+  "summary": "ASIC has suspended the Australian financial services (AFS) licence of Millinium Capital Managers Limited until 31 May 2027.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/ASIC-office.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "c8eac3029e63",
+  "title": "Brokers Turn to DeFi for Weekend Gold Trading, but Can Liquidity Keep Up?",
+  "link": "https://www.financemagnates.com/forex/brokers-turn-to-defi-for-weekend-gold-trading-but-can-liquidity-keep-up/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-09T05:06:18Z",
+  "summary": "The financial markets are moving towards a world where trading never stops. We have already seen this with cryptocurrencies and, increasingly, with prediction markets and decentralised finance (DeFi). Now gold is becoming part of the 24/7 trading landscape, with a growing number…",
+  "image": "https://images.financemagnates.com/images/Gold%20Trading_id_227459e7-dcf2-4198-8518-a4dee0fb22b4_size900.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "9ece5fafffe2",
+  "title": "Carbon Arc Opens Wall Street’s Alternative Data Playbook to Retail Investors",
+  "link": "https://www.tradersmagazine.com/xtra/carbon-arc-opens-wall-streets-alternative-data-playbook-to-retail-investors/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-09T05:00:00Z",
+  "summary": "The company says the integration with Robinhood Agent Apps will democratize alternative data.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/images-2.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "0c44a87da695",
+  "title": "AI just brought Q-Day a whole lot closer",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953415/ai-just-brought-q-day-a-whole-lot-closer",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-09T04:06:31Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "9c67da7b556b",
   "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
   "link": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -3648,6 +3778,24 @@
   "feed": "FinanceAsia",
   "published": "2026-12-08T08:37:00Z",
   "summary": "The lawyer is replacing Thomas Kollar in the role, who is leaving the law firm on December 11.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_4253485637.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f487118e9099",
+  "title": "Mayer Brown names Hong Kong managing partner and hires two partners in Asia",
+  "link": "https://www.financeasia.com/article/mayer-brown-names-hong-kong-managing-partner-and-hires-two-partners-in-asia/508834",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-08T08:37:00Z",
+  "summary": "Richard Stock is replacing Thomas Kollar in the HK role, who is leaving the law firm on December 11. Mayer Brown has also hired two partners in its capital markets practice in Asia.",
   "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_4253485637.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "people",
   "also": [],
