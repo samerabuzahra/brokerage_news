@@ -7,7 +7,7 @@
  "WealthManagement.com": "ok (50 items, 50 with pictures)",
  "SEC": "ok (25 items, 0 with pictures)",
  "CFTC": "ok (10 items, 0 with pictures)",
- "FCA": "ok (20 items, 0 with pictures)",
+ "FCA": "error: HTTPError: HTTP Error 503: Service Unavailable",
  "CoinDesk": "error: HTTPError: HTTP Error 429: Too Many Requests",
  "FinanceAsia": "ok (10 items, 10 with pictures)",
  "FinanceFeeds": "ok (20 items, 20 with pictures)",
