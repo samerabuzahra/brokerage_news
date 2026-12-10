@@ -1,5 +1,1119 @@
 [
  {
+  "id": "bbcc06a497de",
+  "title": "LPL lands Wells Fargo teams managing $795M from New York and Texas",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/lpl-lands-wells-fargo-teams-managing-795m-from-new-york-and-texas/269413",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T13:55:49Z",
+  "summary": "A family-led Rochester practice and a Beaumont duo extend a string of Wells Fargo breakaway advisors moving to LPL's broker-dealer and RIA platforms",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2021/04/Team-hire-recruiting-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "aa5f8d4a3344",
+  "title": "Nasdaq to launch new trading venue for issuer-sponsored tokenized equities",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/nasdaq-to-launch-new-trading-venue-for-issuer-sponsored-tokenized-equities/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-10T13:37:55Z",
+  "summary": "Nasdaq, Inc. (NASDAQ:NDAQ) today announced plans to launch a new trading venue for issuer-sponsored tokenized equities.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2024/04/nasdaq.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4d4902025175",
+  "title": "Upbit Moves an Estimated $9 Billion in Bitcoin to New Cold…",
+  "link": "https://financefeeds.com/upbit-moves-an-estimated-9-billion-in-bitcoin-to-new-cold-wallets/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T13:37:19Z",
+  "summary": "South Korean cryptocurrency exchange Upbit completed an internal migration of its Bitcoin holdings to new cold-wallet addresses on December 10, taking preventive measures against emerging cryptographic threats. Separate blockchain analyses identified transfers involving up to…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Upbit-Freezes-0G-Deposits-Over-Token-Supply-Red-Flags-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "65175f3b6445",
+  "title": "EU Supervisors Map 354 Financial Education Initiatives as…",
+  "link": "https://financefeeds.com/eu-supervisors-map-354-financial-education-initiatives-as-finfluencers-compete-for-attention/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T13:33:37Z",
+  "summary": "European financial supervisors have published a searchable inventory of 354 financial education initiatives across 29 EU and European Economic Area countries. The European Banking Authority, the European Insurance and Occupational Pensions Authority and the European Securities…",
+  "image": "https://financefeeds.com/wp-content/uploads/2022/04/Europe.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "4ab9873c1f81",
+  "title": "Capitec and Mama Money team on cross-border payments",
+  "link": "https://www.finextra.com/pressarticle/111932/capitec-and-mama-money-team-on-cross-border-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:31:00Z",
+  "summary": "As the festive season gets under way, during peak season for cross-border payments, one of South Africa's largest banks by client volume and a specialist fintech are demonstrating what happens when industries work together to make sending money across borders more affordable.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "1bf158ee0e61",
+  "title": "ADX Reaches 30 ETFs as Grayscale Cross-Lists Bitcoin and…",
+  "link": "https://financefeeds.com/adx-reaches-30-etfs-as-grayscale-cross-lists-bitcoin-and-ether-staking-funds/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T13:29:31Z",
+  "summary": "The Abu Dhabi Securities Exchange has listed its first digital asset ETFs , adding the Grayscale Bitcoin Trust ETF and the Grayscale Ethereum Staking ETF to its Main Market during Abu Dhabi Finance Week. The funds, known as GBTC and ETHE, also trade on NYSE Arca. For brokers…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/adx-abu-dhabi.webp",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f06110d687ca",
+  "title": "Twenty7tec introduces AI-powered bank statement scannin",
+  "link": "https://www.finextra.com/pressarticle/111931/twenty7tec-introduces-ai-powered-bank-statement-scannin?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:29:00Z",
+  "summary": "Mortgage and wealth technology provider Twenty7tec announces the expansion of its AI-powered document scanning capabilities within Steppl, enabling mortgage advisers to scan, validate and extract information from bank statements alongside payslips.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "1bcd9902c7c3",
+  "title": "TradeStation Europe Adds Nine Hours of US Equity Trading to…",
+  "link": "https://financefeeds.com/tradestation-europe-adds-nine-hours-of-us-equity-trading-to-cover-the-european-morning/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T13:28:58Z",
+  "summary": "TradeStation Europe has extended trading in eligible US equities to 23 hours a day , moving the start of its weekday session from noon to 3 a.m. Central European Time. The change gives European clients nine additional hours each trading day, including the morning when European…",
+  "image": "https://financefeeds.com/wp-content/uploads/2022/03/TradeStation-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "bac2813d7a75",
+  "title": "Crypto exchange Luno gets Nigerian authorisation",
+  "link": "https://www.finextra.com/pressarticle/111930/crypto-exchange-luno-gets-nigerian-authorisation?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:28:00Z",
+  "summary": "Luno, the global cryptocurrency platform founded in Africa, has been formally registered and authorised by Nigeria’s Securities and Exchange Commission (SEC) to operate as a Digital Assets Exchange, effective 7 December 2026.",
+  "image": "",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "c9b9578eb109",
+  "title": "GB Private picks WealthAi for global AI rollout",
+  "link": "https://www.finextra.com/pressarticle/111929/gb-private-picks-wealthai-for-global-ai-rollout?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:26:00Z",
+  "summary": "WealthAi, the AI Operating System (OS) for wealth management, today announces that it has been selected by GSB Private to support the adoption of AI across its international business.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2f710158a7d7",
+  "title": "LHV Bank launches agentic payments and investing",
+  "link": "https://www.finextra.com/pressarticle/111928/lhv-bank-launches-agentic-payments-and-investing?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:25:00Z",
+  "summary": "Estonian bank LHV has now added payments and investment orders to LHV AI, its service connecting customers’ bank accounts to their AI agents. Customers can ask compatible assistants such as Claude, ChatGPT or Cursor to prepare a payment or an investment order.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a371100cbe12",
+  "title": "Mambu and Trustfull bring risk intelligence to digital banking",
+  "link": "https://www.finextra.com/pressarticle/111927/mambu-and-trustfull-bring-risk-intelligence-to-digital-banking?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:21:00Z",
+  "summary": "Mambu, a leading cloud banking platform, and Trustfull, a digital risk intelligence platform for fraud and financial crime prevention, today announced a strategic partnership to help financial institutions deliver more secure, trusted and frictionless digital banking experiences.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "a4429ba4ae81",
+  "title": "What Is a Blockspace Auction? How Users Compete for Limited…",
+  "link": "https://financefeeds.com/what-is-a-blockspace-auction-how-it-works/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T13:20:37Z",
+  "summary": "Blockchains have limited capacity to process transactions within each block. As network activity increases, users compete for the available space, creating a market in which transaction fees and economic incentives influence which transactions receive priority. This competitive…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gemini_Generated_Image_ma8v7yma8v7yma8v-760x428.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "e12ad542ce70",
+  "title": "Allica Bank integrates banking and payroll with Staffology Payroll By IRIS",
+  "link": "https://www.finextra.com/pressarticle/111926/allica-bank-integrates-banking-and-payroll-with-staffology-payroll-by-iris?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:19:00Z",
+  "summary": "Allica Bank today announces the launch of Easy Payroll, a new integration with Staffology Payroll By IRIS, IRIS Software Group’s cloud-based payroll solution, that removes the friction from payroll payment for established businesses and their accountants.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "1901cb1a8da3",
+  "title": "Startup uses agentic AI to simulate economies",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953412/startup-uses-agentic-ai-to-simulate-economies",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-10T13:18:23Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e877cc2c3449",
+  "title": "Broadridge and LSEG team on onchain capital markets",
+  "link": "https://www.finextra.com/pressarticle/111925/broadridge-and-lseg-team-on-onchain-capital-markets?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:18:00Z",
+  "summary": "Broadridge (NYSE: BR) and LSEG (London Stock Exchange Group) today announced a strategic collaboration to advance onchain capital markets, providing clients with greater flexibility to settle repo trades along with access to leading regulated digital settlement infrastructure.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6b18aeb45a13",
+  "title": "TrueLayer brings open banking to AI agents in Europe",
+  "link": "https://www.finextra.com/pressarticle/111924/truelayer-brings-open-banking-to-ai-agents-in-europe?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:17:00Z",
+  "summary": "TrueLayer, the Pay by Bank network with more than 30 million users, has today launched TrueLayer for Agents - an AI-enabled financial planning tool that uses real bank transactions.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7ca3fc56580f",
+  "title": "Quidax becomes Nigeria's first fully registered digital assets exchange",
+  "link": "https://www.finextra.com/pressarticle/111923/quidax-becomes-nigerias-first-fully-registered-digital-assets-exchange?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:15:00Z",
+  "summary": "Today, Quidax announced that it has received full approval from Nigeria's Securities and Exchange Commission (SEC). In 2024, Quidax was the first exchange to receive an Approval in Principle from the SEC.",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "744006c29f59",
+  "title": "Pave Bank receives in-principle approval to set up branch in UAE's ADGM",
+  "link": "https://www.finextra.com/pressarticle/111922/pave-bank-receives-in-principle-approval-to-set-up-branch-in-uaes-adgm?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:13:00Z",
+  "summary": "Pave Bank, an institutional and infrastructure bank built for programmable finance and frontier technology companies, has received In-Principle Approval (IPA) for establishing Pave Bank’s UAE branch from the Financial Services Regulatory Authority (FSRA) in ADGM, the…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "27123b73978c",
+  "title": "Aleta chooses Pismo to help businesses launch Visa card programmes in Singapore",
+  "link": "https://www.finextra.com/pressarticle/111921/aleta-chooses-pismo-to-help-businesses-launch-visa-card-programmes-in-singapore?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T13:12:00Z",
+  "summary": "Aleta, an award-winning global payments fintech, has selected Pismo's next-generation, cloud-native technology platform for cards and core banking, to support the next phase of growth for its card-issuing business in Singapore.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f86ff9cf3dab",
+  "title": "Clearstream Automates Currency Funding Ahead of Europe's One-Day Settlement",
+  "link": "https://www.financemagnates.com/institutional-forex/clearstream-automates-currency-funding-ahead-of-europes-one-day-settlement/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Institutional",
+  "published": "2026-12-10T13:10:00Z",
+  "summary": "Clearstream detailed today (Thursday) a service that buys foreign currency automatically when its clients settle securities trades in another currency. The Deutsche Börse unit is promoting it to institutional clients as the European Union and the UK prepare to cut settlement to…",
+  "image": "https://images.financemagnates.com/images/Clearstream%20Sees%20Upticks%20in%20Global%20Securities%20Financing%2C%20CSD%20Services%20in%20April_id_f6023a2d-5f18-4198-8614-1660ef0e69f6_size900.jpg",
+  "section": "regulation",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2d02e8fad5ed",
+  "title": "Broadridge and LSEG partner to bring digital cash settlement to onchain repo",
+  "link": "https://www.leaprate.com/press-releases/broadridge-lseg-onchain-repo-collaboration/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-10T13:07:51Z",
+  "summary": "Broadridge (NYSE: BR) and London Stock Exchange Group (LSEG) have agreed a strategic collaboration to link their digital market infrastructure for repo and collateral, the two firms announced in New York on 10 December 2026. The post Broadridge and LSEG partner to bring digital…",
+  "image": "",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "03d915fca921",
+  "title": "Financial advisors in 2027: 5 challenges to plan around now",
+  "link": "https://www.investmentnews.com/practice-management/financial-advisors-in-2027-5-challenges-to-plan-around-now/269411",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T13:06:51Z",
+  "summary": "From private credit liquidity to hidden family concentration risk, Investment News Advisory Committee members flag what could trip up advisors next year",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639325047744537353.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "bf6946b57695",
+  "title": "Kraken Sued Over Claims It Gave Belarus a Dissident's Account Data",
+  "link": "https://www.financemagnates.com/cryptocurrency/exchange/kraken-sued-over-claims-it-gave-belarus-a-dissidents-account-data/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Crypto",
+  "published": "2026-12-10T13:01:10Z",
+  "summary": "A Belarusian dissident sued the parent of crypto exchange Kraken in San Francisco federal court on Monday, alleging Kraken gave his records to Belarusian law enforcement. A court there sentenced him in absentia to 13 years in a penal colony, the complaint says. The suit against…",
+  "image": "https://images.financemagnates.com/images/Kraken%20%28shutterstock%29_id_76a436ed-c215-4675-98cf-9f73b721f795_size900.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "9c9cea21f309",
+  "title": "Binance Moves Funds to New Hot Wallet Following Security…",
+  "link": "https://financefeeds.com/binance-moves-funds-to-new-hot-wallet-following-security-breach/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T12:54:02Z",
+  "summary": "Binance said on December 10 that it is transferring digital assets from an incident-affected hot wallet to a newly established wallet after completing recovery procedures and implementing an initial round of security enhancements. The exchange also disclosed a destination…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Binance-Copy-Trading-vs.-Trading-Bots-740x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "1db0a553e61d",
+  "title": "605: Market makers’ big-order margins slipped ahead of November’s volatility spike",
+  "link": "https://www.globaltrading.net/605-market-makers-big-order-margins-slipped-ahead-of-novembers-volatility-spike/",
+  "source": "Global Trading",
+  "feed": "Global Trading",
+  "published": "2026-12-10T12:49:43Z",
+  "summary": "US retail market makers kept less of the spread on orders of $200,000 or more in a choppier October, and filled fewer of them at or outside the quote, Rule […]",
+  "image": "",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "63b3d0ea30ff",
+  "title": "New MT5 build features improvements to file handling, strings, and complex numbers",
+  "link": "https://fxnewsgroup.com/forex-news/platforms/new-mt5-build-features-improvements-to-file-handling-strings-and-complex-numbers/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-10T12:47:41Z",
+  "summary": "Fintech company MetaQuotes will release a new build (6410) of its MetaTrader 5 platform on Friday, December 11, 2026.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/build-6410-trader__4.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "755b8e8637b4",
+  "title": "Why Crypto Trading Fees Are More Than the Headline Rate: A…",
+  "link": "https://financefeeds.com/crypto-trading-fees-headline-rate-cost-breakdown/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T12:43:58Z",
+  "summary": "The headline fee is only the first line. Spreads, deposit charges and withdrawal costs pile up on a single crypto trade. Spot exchanges have spent years undercutting each other, and the result is a fee floor. On the major venues, the advertised trading rate now differs by a few…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/crypto-trading-fees-headline-rate-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e268247abfef",
+  "title": "What do business leaders really want from an MBA? 5-Star MBA Programs survey asks",
+  "link": "https://www.investmentnews.com/ria-news/what-do-business-leaders-really-want-from-an-mba-5-star-mba-programs-survey-asks/269410",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T12:19:56Z",
+  "summary": "Executives, schools and graduates have until 18 December to have their say",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639325019851553371.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "bfc3ba9fa724",
+  "title": "Strategy Stock Rises 8.9% to $70.10, but It Spent $293…",
+  "link": "https://financefeeds.com/strategy-stock-preferred-buybacks-bitcoin/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T12:19:26Z",
+  "summary": "Strategy stock closed 8.85% higher at $70.10 on Wednesday, according to TradingView, as Bitcoin climbed back above $50,000. The rally followed a week in which Strategy put $292.7 million into buying back its STRC preferred shares and $24.1 million into Bitcoin, its December 7…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Strategys-Latest-8-K-Tests-Whether-Bitcoin-Buying-Stalled-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "e4f53b7e39e3",
+  "title": "3iQ opens Abu Dhabi office and names Rachel Pether senior executive officer",
+  "link": "https://www.leaprate.com/executives-moves/3iq-abu-dhabi-office-rachel-pether/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-10T12:18:04Z",
+  "summary": "3iQ, the Canadian digital asset manager owned by Coincheck Group, has opened its first Middle East office in Abu Dhabi Global Market (ADGM) and appointed Rachel Pether as Senior Executive Officer of its regional entity, the firm announced on 9 December 2026. The post 3iQ opens…",
+  "image": "",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "0ffd081ac68a",
+  "title": "Long-term care for aging parents: the gap SNL's 'Sister' exposed",
+  "link": "https://www.investmentnews.com/practice-management/snl-sketch/269400",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T12:10:52Z",
+  "summary": "Advisors explain how to review a parent's policy and keep caregiving costs from derailing a client's own retirement plan",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/greg_639324428283336730.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "3697938e3cb4",
+  "title": "Offshore CFDs broker ThreeTrader adds Crypto.com/etoro alum Luciano Llorens as Growth head",
+  "link": "https://fxnewsgroup.com/forex-news/executives/offshore-cfds-broker-threetrader-adds-crypto-com-etoro-alum-luciano-llorens-as-growth-head/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-10T12:07:50Z",
+  "summary": "ThreeTrader is looking to expand beyond its traditional Japan client base, hiring experienced industry marketing executive Luciano Llorens.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Luciano-Llorens-ThreeTrader.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "42c65833cd9e",
+  "title": "XTB adds options on 20 German stocks for clients in seven European countries",
+  "link": "https://www.leaprate.com/press-releases/xtb-options-german-stocks/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-10T12:07:05Z",
+  "summary": "XTB has added over-the-counter (OTC) options on 20 German shares to its investment app, making them available to clients in Germany, Poland, Spain, France, Czechia, Slovakia and Portugal, the Warsaw-listed broker announced in Berlin on 10 December 2026. The post XTB adds options…",
+  "image": "",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3a99084d65e5",
+  "title": "Trade Republic Launches Stock, ETF and Crypto Trading in Croatia and Bulgaria",
+  "link": "https://www.financemagnates.com/forex/trade-republic-launches-stock-etf-and-crypto-trading-in-croatia-and-bulgaria/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-10T12:06:00Z",
+  "summary": "Trade Republic, the German investment platform, has launched its services in Croatia and Bulgaria, expanding its presence to 20 European markets.The expansion follows a series of market launches and product changes by the company. In October 2026, Trade Republic introduced…",
+  "image": "https://images.financemagnates.com/images/Brad%20Pitt%2C%20Trade%20Republic%27s%20global%20brand%20ambassador_id_7369ca63-7a21-492f-8b92-6c1837ead8b8_size900.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "358cb9b81b0f",
+  "title": "EU Reaches Digital Euro Deal, Clearing the Way for a 2027…",
+  "link": "https://financefeeds.com/eu-digital-euro-deal-clears-way-for-2027-pilot/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T12:02:46Z",
+  "summary": "The Council of the EU and the European Parliament reached a political agreement on 10 December 2026 to create a digital euro and protect access to cash, paving the way for a pilot expected in 2027. The package bundles three regulations covering the framework for issuing the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/09/ECB-Official-Digital-Euro-Unlikely-Before-2029.png",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "8adf7f0bbe83",
+  "title": "Before an AI Assistant Touches Your Dealing Desk, Ask It These Five Questions",
+  "link": "https://www.financemagnates.com/thought-leadership/before-an-ai-assistant-touches-your-dealing-desk-ask-it-these-five-questions/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-10T12:02:05Z",
+  "summary": "Every risk software pitch now has a slide about AI. Most of them tell you what the assistant can do: sum up exposure, find linked accounts, explain a setting, build a report in seconds. Several platform and bridge vendors have added assistants to their products this year alone…",
+  "image": "https://images.financemagnates.com/images/Ask%20five%20trust%20questions%20before%20letting%20AI%20touch%20your%20dealing%20desk._id_9dacab7b-5b61-46d0-8245-52b29193ca5a_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "fc0c3ce2b8df",
+  "title": "The Leverage Arms Race: How Far Will Retail Brokers Go?",
+  "link": "https://www.financemagnates.com/forex/the-leverage-arms-race-how-far-will-retail-brokers-go/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-10T12:00:00Z",
+  "summary": "Are brokers competing to give retail traders better access to markets, or simply enabling them to take bigger risks? There is a credible case to be made that retail trading platforms are engaging in a leverage arms race, although it is more pronounced in certain parts of the…",
+  "image": "https://images.financemagnates.com/images/The%20global%20race%20for%20higher%20leverage_id_a8cb4316-ec45-46ac-8cb1-a8a19b5b3231_size900.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "207d56961c58",
+  "title": "Marex’s Tina Lindstrom Highlights Opportunities Beyond Oil Derivatives",
+  "link": "https://www.marketsmedia.com/marexs-tina-lindstrom-highlights-opportunities-beyond-oil-derivatives/",
+  "source": "Markets Media",
+  "feed": "Markets Media",
+  "published": "2026-12-10T12:00:00Z",
+  "summary": "Excellence in Trading award winner reflects on her career journey and the importance of disciplined risk management.",
+  "image": "https://www.marketsmedia.com/wp-content/uploads/2024/05/Awards--150x150.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "c99508b445a2",
+  "title": "Raymond James, Ameriprise land advisor teams with $840M in assets",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/raymond-james-ameriprise-land-advisor-teams-with-840m-in-assets/269407",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T12:00:00Z",
+  "summary": "Three separate moves this week bring Raymond James and Ameriprise Financial a combined $840 million in client assets, with advisors departing Stifel, Wells Fargo, and Equitable Advisors.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_639094267748721123.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "85a464a0aa49",
+  "title": "FCA Flags Two Fake Websites Posing as CPT Markets UK in Two Days",
+  "link": "https://www.financemagnates.com/forex/regulation/fca-flags-two-fake-websites-posing-as-cpt-markets-uk-in-two-days/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-10T11:57:54Z",
+  "summary": "Fraudsters are using two websites to pose as London broker CPT Markets UK, the Financial Conduct Authority (FCA) said in warnings on Monday and Tuesday. Both sites were listed as clones of an authorized firm. The regulator added cptfxmarkets.uk, which gave a UK mobile number, to…",
+  "image": "https://images.financemagnates.com/images/Website%20of%20The%20Financial%20Conduct%20Authority%20or%20FCA%2C%20a%20financial%20regulatory%20body%20in%20the%20United%20Kingdom_id_7afe1029-3c89-401e-abd3-b9e364c080bb_size900.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "ec031863d0e6",
+  "title": "OneRoyal Hires Former Tradu Crypto Operations Manager John…",
+  "link": "https://financefeeds.com/oneroyal-hires-former-tradu-crypto-operations-manager-john-savva-to-oversee-broker-operations/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T11:55:13Z",
+  "summary": "OneRoyal has appointed John Savva as head of operations, adding a manager with experience in retail brokerage, payments and digital assets as the group marks 20 years in business. Savva previously managed crypto business operations at Tradu and held an operations management role…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/oneroyal-760x428.png",
+  "section": "people",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "ee43b144a15a",
+  "title": "Coinbase Launches Stock Rewards on Credit Card Purchases…",
+  "link": "https://financefeeds.com/coinbase-launches-stock-rewards-on-credit-card-purchases-with-up-to-4-back/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T11:51:01Z",
+  "summary": "Coinbase expanded its Coinbase One credit card rewards on December 9, allowing eligible US cardholders to receive stocks, exchange-traded funds (ETFs), cash or supported cryptocurrencies instead of Bitcoin. The company also introduced new membership benefits through partnerships…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/coinbase-ceo-brian-armstrong-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dfeefafc2ffa",
+  "title": "Italy’s CONSOB orders blocking of access to eight unauthorized investment websites",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/italys-consob-orders-blocking-of-access-to-eight-unauthorized-investment-websites-2/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-10T11:39:12Z",
+  "summary": "Italy’s Companies and Exchange Commission (CONSOB) announced today that it has ordered the blocking of access to eight unauthorized investment websites.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/05/CONSOB-Italy.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "65e3c1df3f3b",
+  "title": "VestGen adds tax, estate and benefits services for HNW clients",
+  "link": "https://www.investmentnews.com/ria-news/vestgen-adds-tax-estate-and-benefits-services-for-hnw-clients/269406",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T11:39:00Z",
+  "summary": "Chicago-based RIA platform partners with Sikich and Hargrove Firm while acquiring Danzig Group to broaden its advisor service lineup.",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2023/09/the-financiers-are-calculating-personal-taxes-for-their-customers.jpg-s1024x1024wisk20cDgiwesNyQ92WqYGEXmvPsj-gO_b3DIoXs-uCc_3PazA.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "ca2841ed3bd5",
+  "title": "Gen X retirement savings gap widens as rising costs bite hardest",
+  "link": "https://www.investmentnews.com/retirement-planning/gen-x-retirement-savings-gap-widens-as-rising-costs-bite-hardest/269408",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T11:38:00Z",
+  "summary": "New Schroders survey finds most Gen X investors expect to retire with nearly $350,000 less than they say they need for financial security.",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2019/10/WEALTH_311139999_AR_1_MYYHDHTPSLPE-2.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "344872243adb",
+  "title": "Carson Group adds $1.1B Sterling Investment Advisors in Pennsylvania deal",
+  "link": "https://www.investmentnews.com/ria-news/carson-group-adds-11b-sterling-investment-advisors-in-pennsylvania-deal/269405",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T11:34:00Z",
+  "summary": "Sterling Investment Advisors joins Carson's integrated channel as the sixth billion-dollar firm to affiliate with the wealth platform in 2026.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/stev_639324581041035840.png",
+  "section": "wealth",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "5e75d1a94464",
+  "title": "Gold Price Faces a Rangebound 2027 as the Fed’s New…",
+  "link": "https://financefeeds.com/gold-price-2027-wgc-outlook-fed-rangebound/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T11:15:33Z",
+  "summary": "The gold price traded at $3,774.70 an ounce on Thursday, a day after the Fed's new rate path landed inside the base case of the World Gold Council's Gold Outlook 2027 . That base case assumes a Fed funds rate of 4.5%-4.75% at the end of 2027 and leaves gold \"rangebound\" within…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/World-Gold-Council-760x428.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "f9c148d91b31",
+  "title": "Trading on the go: Travel security for crypto holders",
+  "link": "https://financefeeds.com/trading-on-the-go-travel-security-for-crypto-holders/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T10:56:47Z",
+  "summary": "How to manage your crypto holdings when you’re away from home The crypto market doesn’t close because you’re away. A delayed flight, a quiet morning in a hotel room or a few minutes waiting for a connecting train might be all the opportunity you need to check your portfolio or…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/crypto-travel-security-phone-laptop-hotel-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "a64531b90aee",
+  "title": "SK Hynix Stock Jumps Up to 6% as Micron’s 11% Buyback…",
+  "link": "https://financefeeds.com/sk-hynix-stock-micron-buyback-rally-seoul/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T10:56:32Z",
+  "summary": "SK Hynix stock climbed as much as 6.75% in Seoul on Thursday as Micron's 11% buyback rally reached Korea, then gave back more than half of the move to close up 3.17% at 1,268,000 won. Micron had jumped 11.11% to $739.08 on Wednesday, the first day its 10-K allowed repurchases…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sk-hynix-760x428.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "dd2288f9f10c",
+  "title": "Bruce ATS Sets 56-Hour Weekend Stock Session as Robinhood…",
+  "link": "https://financefeeds.com/bruce-ats-sets-56-hour-weekend-stock-session-as-robinhood-prepares-customer-rollout/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T10:51:50Z",
+  "summary": "Bruce Markets will open its US equities trading session at 8 p.m. Eastern Time on Friday, 11 December , bringing forward an opening that normally takes place on Sunday evening. The alternative trading system plans to remain open continuously until 4 a.m. on Monday. That creates…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/bruce-markets-760x428.webp",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "b610eb7e5290",
+  "title": "Fed Raises Rates to 4%–4.25% as deVere Challenges the Case…",
+  "link": "https://financefeeds.com/fed-raises-rates-to-4-4-25-as-devere-challenges-the-case-for-two-more-hikes/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T10:51:42Z",
+  "summary": "The Federal Reserve raised its target range by a quarter of a percentage point to 4%–4.25% on 9 December in a unanimous vote that defied President Donald Trump’s demand for lower rates. Nigel Green, chief executive of deVere Group, welcomed the decision to resist political…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/fed-chair-kevin-warsh-fomc-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "c10340f4bb2c",
+  "title": "Blueberry Splits Operations and Trading Leadership as Six…",
+  "link": "https://financefeeds.com/blueberry-splits-operations-and-trading-leadership-as-six-offices-face-a-platform-rebuild/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T10:51:35Z",
+  "summary": "Blueberry Markets has appointed David Curry chief operating officer and promoted Chris Nelson Smith to chief trading officer as the Sydney-founded forex and CFD broker begins rebuilding its platform and data infrastructure. Curry takes responsibility for coordinating technology…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/blueberry-markets-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "0e5f0fb3f261",
+  "title": "Nvidia's Jensen Huang pay slashed to $1 amid SEC investigation",
+  "link": "https://www.investmentnews.com/equities/nvidias-jensen-huang-pay-slashed-to-1-amid-sec-investigation/269409",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T10:49:13Z",
+  "summary": "In the latest chapter in the chipmaker’s saga, Nvidia files delayed 10-Q amid federal investigations.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_638997536608019163.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "657d578ad7be",
+  "title": "Belgium’s FSMA warns public against dealing with 35 fraudulent trading platforms",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/belgiums-fsma-warns-public-against-dealing-with-35-fraudulent-trading-platforms/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-10T10:38:19Z",
+  "summary": "The Financial Services and Markets Authority (FSMA) of Belgium is once again drawing the public’s attention to the dangers posed by fraudulent trading platforms.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/09/Belgium-FSMA.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "39b97a52e64e",
+  "title": "ATFX World Trading Cup: Global Champion Crowns after…",
+  "link": "https://financefeeds.com/atfx-world-trading-cup-global-champion/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T10:34:55Z",
+  "summary": "ATFX concluded the ATFX World Trading Cup with the World Finals in Hong Kong on December 4, bringing together 15 finalists from five regions to compete for the title of Global Champion and a share of the USD 160,000 individual prize pool. Launched in August, the ATFX World…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/atfx-world-trading-cup-global-champion-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "3b971e9c3411",
+  "title": "Hong Kong expands carried interest tax relief for fund managers",
+  "link": "https://www.privatebankerinternational.com/news/hong-kong-expands-carried-interest-tax-relief-for-fund-managers/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-10T10:18:44Z",
+  "summary": "The changes take retrospective effect from the tax year beginning 1 April 2025 and apply to funds with at least HK$240m ($30.6m) in assets.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/PBI-111111111111111111.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "6039d8a99ab9",
   "title": "IG Closes Underdog Deal With 24.1 Million New Shares as…",
   "link": "https://financefeeds.com/ig-closes-underdog-deal-with-24-1-million-new-shares-as-july-valuation-shifts/",
@@ -76058,1129 +77172,6 @@
    "Wealth"
   ],
   "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "2da3458311b4",
-  "title": "Cinven considers sale of wealth manager True Potential – report",
-  "link": "https://www.privatebankerinternational.com/news/cinven-considers-sale-of-wealth-manager-true-potential-report/",
-  "source": "Private Banker International",
-  "feed": "Private Banker International",
-  "published": "2026-11-12T11:09:37Z",
-  "summary": "The private equity firm has held preliminary discussions with possible advisers.",
-  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/11/shutterstock_2460677957-cinven-edited.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "fa2c337d8613",
-  "title": "HSBC names Neha Ghai director for global private bank",
-  "link": "https://www.privatebankerinternational.com/news/hsbc-global-private-bank-director/",
-  "source": "Private Banker International",
-  "feed": "Private Banker International",
-  "published": "2026-11-12T11:07:08Z",
-  "summary": "The internal promotion places Ghai in the division catering to high-net-worth clients.",
-  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/11/hsbc.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "2467684a2acb",
-  "title": "What Early Industrial Revolutions Can Teach Us About Inclusive AI Adoption",
-  "link": "https://www.finextra.com/videoarticle/3646/what-early-industrial-revolutions-can-teach-us-about-inclusive-ai-adoption?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-12T11:00:00Z",
-  "summary": "In this interview, Samantha Emery and Harrington Starr's Nadia Edwards-Dashti, describe findings from their recent report into the impact of AI on financial inclusion.",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "eb2c990cc1b1",
-  "title": "Pay Once, Get Billed Monthly: Can Futures Props Survive the CME Data Meter without Subscriptions?",
-  "link": "https://www.financemagnates.com/forex/pay-once-get-billed-monthly-can-futures-props-survive-the-cme-data-meter-without-subscriptions/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T11:00:00Z",
-  "summary": "Monthly subscriptions built the futures prop industry, but this year, several of its largest firms stopped selling them. Apex Trader Funding moved new purchases to one-time fees on 1 March, with older accounts grandfathered, and Tradeify followed in the spring. Bulenox stopped…",
-  "image": "https://images.financemagnates.com/images/A%20screenshot%20of%20Lucid%20Trading%27s%20one-time%20fee%20challenges_id_1215a94d-b09b-4524-8ea8-184ac5b52d90_size900.jpeg",
-  "section": "tech",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "45f1be1cd58f",
-  "title": "Financial Commission Third-Quarter Awards Reach $113K After Later Rulings",
-  "link": "https://www.financemagnates.com/forex/analysis/financial-commission-third-quarter-awards-reach-113k-after-later-rulings/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T10:49:58Z",
-  "summary": "Traders with complaints against Financial Commission members had been awarded $112,794 for the third quarter of 2026 by November 11. Rulings issued after the quarter closed added to the $75,585 the forum first reported, while complaints rose 9% from the first quarter. The…",
-  "image": "https://images.financemagnates.com/images/Financial%20Commission%20awards%20to%20traders%20by%20quarter%202026_id_03951f3c-f52e-4bfe-aa9e-0964de156ad6_size900.jpeg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "cef2fd3b37cc",
-  "title": "Nvidia stock slides as board weighs exit for CEO Jensen Huang",
-  "link": "https://www.investmentnews.com/equities/nvidia-stock-slides-as-board-weighs-exit-for-ceo-jensen-huang/268983",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-12T10:42:40Z",
-  "summary": "Analysts warn the AI chipmaker faces a 20% further drop if its co-founder departs with no succession plan in place.",
-  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2020/09/Nvidia-logo-on-bldg_opt.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "68d4e168c8a4",
-  "title": "GTC Secures UAE Licence to Broker OTC Derivatives and Currencies",
-  "link": "https://www.financemagnates.com/forex/gtc-secures-uae-licence-to-broker-otc-derivatives-and-currencies/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T10:34:25Z",
-  "summary": "GTC Financial Consultancy LLC has received a Category 1 licence from the UAE Capital Market Authority, authorising it to broker over-the-counter derivatives and currencies in the spot market. London's trading industry is coming home! The licence also permits the company to act…",
-  "image": "https://images.financemagnates.com/images/GTC_id_1e9caf93-23ce-435b-a056-10ed12e7a882_size900.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "1481c7635aaf",
-  "title": "FCA proposes greater pension investment flexibility to support long-term value for savers",
-  "link": "https://www.fca.org.uk/news/press-releases/fca-proposes-greater-pension-investment-flexibility-support-long-term-value-savers",
-  "source": "FCA",
-  "feed": "FCA",
-  "published": "2026-11-12T10:05:00Z",
-  "summary": "Workplace pension providers could have greater flexibility to invest for the long term under proposals from the FCA, helping them deliver better outcomes for savers while ensuring savers' interests remain protected. The FCA is consulting on excluding certain performance-linked…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "bcf213d29b9d",
-  "title": "BMLL Opens Its Options Archive to Vola Dynamics' Pricing Models",
-  "link": "https://www.financemagnates.com/institutional-forex/technology/bmll-opens-its-options-archive-to-vola-dynamics-pricing-models/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Institutional",
-  "published": "2026-11-12T09:58:30Z",
-  "summary": "BMLL will let clients run Vola Dynamics' options pricing software inside its cloud research platform, the London-based market data provider said today (Thursday). Quant teams can fit volatility surfaces, price options and test risk scenarios on its historical data in one place…",
-  "image": "https://images.financemagnates.com/images/BMLL_id_65982795-cb37-45aa-b574-c87df7cb7a96_size900.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "7aeef0966c8b",
-  "title": "OKXICE TSV to List 70+ Digital Assets",
-  "link": "https://www.marketsmedia.com/okxice-tsv-to-list-70-digital-assets/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-12T09:21:48Z",
-  "summary": "The venue will launch under the SEC’s Innovation Exemption on 23 November 2026.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2017/12/iStock-670953786-150x150.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d03798b76b4c",
-  "title": "Plaee Plugs Into Underdog, and Operators Skip the CFTC Queue",
-  "link": "https://www.financemagnates.com/fintech/plaee-plugs-into-underdog-and-operators-skip-the-cftc-queue/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-12T09:16:25Z",
-  "summary": "Underdog and Plaee announced a technology partnership that gives operators on Plaee’s white-label stack access to event contracts on Underdog’s CFTC-regulated exchange. The companies said operators can launch in weeks. London's trading industry is coming home! Underdog Exchange…",
-  "image": "https://images.financemagnates.com/images/A%20screenshot%20of%20Underdog%20website_id_256ec066-cb2c-40f1-8abd-dd5cf7d14c5f_size900.jpg",
-  "section": "regulation",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "5e7791b92cca",
-  "title": "NYSE Data Added to Pyth Data Marketplace",
-  "link": "https://www.marketsmedia.com/nyse-data-added-to-pyth-data-marketplace/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-12T09:16:13Z",
-  "summary": "NYSE BQT allows applications to access real-time quotes and trades from NYSE Group’s five equity exchanges.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2015/05/open-outcry-thrives-at-nyse-options-150x150.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "14b3ceb692ee",
-  "title": "MAS Markets Hires Swiss Finance Corporation's Gareth Palmer for FX Sales",
-  "link": "https://www.financemagnates.com/executives/moves/mas-markets-hires-swiss-finance-corporations-gareth-palmer-for-fx-sales/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Executives",
-  "published": "2026-11-12T09:08:33Z",
-  "summary": "MAS Markets has hired Gareth Palmer from Swiss Finance Corporation to sell electronic currency trading to institutions. The London-based liquidity provider announced the appointment today (Thursday). Palmer is the seventh senior appointment at MAS Markets that…",
-  "image": "https://images.financemagnates.com/images/Executive%20Moves%20Gareth%20Palmer%20MAS%20Markets_id_977991f0-cde7-4355-a725-03ae185c87e8_size900.jpeg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "fdb0d64a0133",
-  "title": "LMAX Benefits from Diversification",
-  "link": "https://www.tradersmagazine.com/featured_articles/lmax-benefits-from-diversification/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-12T09:00:00Z",
-  "summary": "The cross-asset marketplace has grown perpetual futures and aims to increase the utility of digital assets.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2020/02/Depositphotos_228017454_l-2015-1024x738.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "58970796a4c1",
-  "title": "Blackstone Opens Office In Dubai’s DIFC",
-  "link": "https://www.marketsmedia.com/blackstone-opens-office-in-dubais-difc/",
-  "source": "Markets Media",
-  "published": "2026-11-12T08:53:23Z",
-  "summary": "The Dubai office will serve as a hub for Blackstone’s Private Wealth business in the region.",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ],
-  "img_checked": true,
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2018/04/iStock-641888268.jpg"
- },
- {
-  "id": "ba22b7698544",
-  "title": "eToro Adds 65 Exchange-Traded Futures in Australia, Where It Holds 45% of CFD Traders",
-  "link": "https://www.financemagnates.com/forex/brokers/etoro-adds-65-exchange-traded-futures-in-australia-where-it-holds-45-of-cfd-traders/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T08:53:23Z",
-  "summary": "Australian clients of eToro can now trade 65 futures contracts listed by CME Group, the company said today (Thursday). The contracts cover metals, equity indices, energy, currencies, crops and interest rates, and come in smaller sizes that need less capital per position. The…",
-  "image": "",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "00058d8dcd74",
-  "title": "Equiti Clients Can Now Trade Directly From TradingView Charts",
-  "link": "https://www.financemagnates.com/forex/brokers/equiti-clients-can-now-trade-directly-from-tradingview-charts/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T08:49:00Z",
-  "summary": "Equiti Group clients can now place forex and CFD orders directly from TradingView charts. The UAE-based broker and TradingView announced the connection today (Thursday). TradingView's announcement names three of Equiti's regulators: the UAE's Capital Market Authority (CMA), the…",
-  "image": "https://images.financemagnates.com/images/Equiti_id_36a1b1b1-3584-47d1-82c8-0822a6883d03_size900.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "21995f10589a",
-  "title": "Prediction Markets Face Growing Surveillance Challenges",
-  "link": "https://www.tradersmagazine.com/xtra/prediction-markets-face-growing-surveillance-challenges/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-12T08:11:00Z",
-  "summary": "Eventus' Jay Biondo discusses insider trading risks, AI-driven trading and why surveillance needs to adapt.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-11-at-17.12.59-968x1024.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "9a8fe03fc847",
-  "title": "SEC Backs CFTC in Court Fight Over Perpetual Futures on US Stocks",
-  "link": "https://www.financemagnates.com/forex/regulation/sec-backs-cftc-in-court-fight-over-perpetual-futures-on-us-stocks/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T08:03:37Z",
-  "summary": "The top US securities regulator has sided with the Commodity Futures Trading Commission (CFTC) in a court fight over perpetual futures on US stocks. In a brief filed on Monday, the Securities and Exchange Commission (SEC) urged a judge not to block them. The challenge comes from…",
-  "image": "https://images.financemagnates.com/images/USA%20national%20flag%20waving%20in%20the%20wind%20in%20front%20of%20United%20States%20Court%20House%20in%20New%20York_id_483f2118-279e-4a57-88e9-b851689bcd76_size900.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "4d03d60116a5",
-  "title": "A Tokenized Dollar Should Be Worth a Dollar on Every Network",
-  "link": "https://www.tradersmagazine.com/am/a-tokenized-dollar-should-be-worth-a-dollar-on-every-network/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-12T07:00:00Z",
-  "summary": "By Georges Chouchani, founder and CEO of Euclid Protocol.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-13-at-09.26.20.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "c16ab5b91bf3",
-  "title": "India equity rally rests on “AI and oil sell off”: GlobalData.TS Lombard economist",
-  "link": "https://www.privatebankerinternational.com/news/india-equity-rally-rests-on-ai-and-oil-sell-off/",
-  "source": "Private Banker International",
-  "feed": "Private Banker International",
-  "published": "2026-11-12T06:27:44Z",
-  "summary": "\"Whether the stock surge sustains or fizzles out depends on the same external factors that are powering the inflows,\" Shumita Deveshwar wrote in an analysis note.",
-  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/11/shutterstock_2418305859.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "0843ec6b54f4",
-  "title": "AI Is Trading Your Clients’ Accounts. Can Your Dealing Desk Tell?",
-  "link": "https://www.financemagnates.com/forex/ai-is-trading-your-clients-accounts-can-your-dealing-desk-tell/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-12T05:44:43Z",
-  "summary": "Over the past year, the retail FX and CFD industry has seen a wave of AI integrations, and AI agent trading has become a built-in feature on the platforms brokers rely on. MetaQuotes introduced native support for the Model Context Protocol (MCP), the open standard that allows AI…",
-  "image": "https://images.financemagnates.com/images/Ai%20Agents_id_56a38b74-c83b-4921-a4b6-d22ef1b54712_size900.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "59b5b95f34a0",
-  "title": "DIP Holding gains 6.3% after $529m Dubai IPO",
-  "link": "https://www.financeasia.com/article/dip-holding-gains-6-3-after-529m-dubai-ipo/508699",
-  "source": "FinanceAsia",
-  "feed": "FinanceAsia",
-  "published": "2026-11-12T04:40:00Z",
-  "summary": "The owner of Dubai Investments Park has completed the UAE’s first IPO of 2026, offering investors a projected 7.5% dividend yield.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2517857541+(1).jpg&h=684&w=1216&q=100&v=09ba3de2c5&c=1",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "b2987ea0a440",
-  "title": "Data vendors are vagueposting about MCP prices",
-  "link": "https://www.waterstechnology.com/data-management/7953355/data-vendors-are-vagueposting-about-mcp-prices",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-11-12T02:46:20Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "5f9c65742bd5",
-  "title": "What the drop in SEC enforcement reveals about its priorities",
-  "link": "https://www.financial-planning.com/news/what-the-drop-in-sec-enforcemen-reveals-about-its-priorities",
-  "source": "Financial Planning",
-  "feed": "Financial Planning",
-  "published": "2026-11-12T01:15:20Z",
-  "summary": "A former top SEC counsel says the SEC's 2026 enforcement report shows regulators still care about the custody rule, Reg BI and other matters beyond investor harm.",
-  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/sec500.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8fda6147354d",
-  "title": "Institutional Trading Veteran Dies at 65",
-  "link": "https://www.tradersmagazine.com/news/james-muller-institutional-trading-veteran-dies-at-65/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-11T22:01:28Z",
-  "summary": "James Muller held senior roles across Wall Street’s institutional trading industry.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/james.jpeg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "561d86a28d89",
-  "title": "RIA Leaders: Top 10 firms by number of financial advisors for 2026",
-  "link": "https://www.financial-planning.com/list/ria-leaders-top-10-firms-by-number-of-financial-advisors-for-2026",
-  "source": "Financial Planning",
-  "feed": "Financial Planning",
-  "published": "2026-11-11T21:17:51Z",
-  "summary": "For the third year in a row, registered investment advisory firm Savant Wealth Management has more financial advisors than any other fee-only financial planning company.",
-  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/12_a70e88.png?resize=1200,675",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "356149e0f30c",
-  "title": "Nomura Weighs Laser Digital Sale Less Than Three Months after Japan Crypto Approval",
-  "link": "https://www.financemagnates.com/fintech/nomura-weighs-laser-digital-sale-less-than-three-months-after-japan-crypto-approval/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-11T21:08:00Z",
-  "summary": "Nomura is exploring a sale of Laser Digital after losses at the crypto subsidiary pushed Nomura’s European operations into the red. The talks come as Laser continues to expand, gaining registration in Japan and preliminary approval for a US trust bank while supporting new…",
-  "image": "https://images.financemagnates.com/images/Nomura_id_e04eb1b7-aac3-40f6-985b-f2de14b3ce17_size900.jpg",
-  "section": "digital",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "098cde491681",
-  "title": "BofA has 5 million wealthy customers outside Merrill. Can it win their assets?",
-  "link": "https://www.financial-planning.com/news/bofa-has-5-million-wealthy-customers-outside-merrill-can-it-win-their-assets",
-  "source": "Financial Planning",
-  "feed": "Financial Planning",
-  "published": "2026-11-11T20:43:20Z",
-  "summary": "Bank of America CEO Brian Moynihan sees plenty of progress in his firm's wealth management businesses, despite calling that arm its \"least efficient.\"",
-  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/brian-moynihan.jpg?resize=1200,675",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "158c2e96bab2",
-  "title": "Vanguard Says Tax-Loss Inflows to Muni ETFs Likely to Stick",
-  "link": "https://www.wealthmanagement.com/etfs/tax-loss-harvesting-fuels-muni-etf-growth-surge",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T20:41:05Z",
-  "summary": "Tax-loss harvesting drove $23 billion into municipal bond ETFs last quarter while open-end funds saw outflows, and Vanguard says much of that cash may never return.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt6cd41e1513fb7637/6734c4a2ec23a1ff79acbca0/vanguard-computer.jpg?width=720&quality=80&disable=upscale",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "616b88772143",
-  "title": "TaxStatus Launches Two New Tools for Advisors",
-  "link": "https://www.wealthmanagement.com/advisor-support-platforms/taxstatus-launches-irs-data-tools-for-advisors",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T20:17:46Z",
-  "summary": "The new Discovery and Client Connector tools pull directly from IRS records, giving advisory firms greater insight into clients' accounts and growth opportunities.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltb74fa8796e673707/696a4e35757aedebeb1e84ca/Kevin-knull-taxstatus.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d7137353d23b",
-  "title": "Kalshi Taps 40 Years of Artnet Data to Power Art Market Event Contracts",
-  "link": "https://www.financemagnates.com/fintech/kalshi-taps-40-years-of-artnet-data-to-power-art-market-event-contracts/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-11T19:43:37Z",
-  "summary": "Kalshi is expanding its art prediction markets through a newly announced partnership with Artnet, the art market data platform. The move follows Kalshi’s launch of art prediction markets in May 2026, allowing users to trade yes-or-no contracts on the outcomes of auction sales…",
-  "image": "",
-  "section": "people",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "72cff1e29e4d",
-  "title": "Morgan Stanley Extends Merrill Recruiting Streak With $1.5B California Team",
-  "link": "https://www.advisorhub.com/morgan-stanley-extends-merrill-recruiting-streak-with-1-5b-california-team/",
-  "source": "AdvisorHub",
-  "feed": "AdvisorHub",
-  "published": "2026-11-11T18:49:55Z",
-  "summary": "The hire follows two other recent moves involving Merrill teams managing $9 billion combined.",
-  "image": "https://www.advisorhub.com/wp-content/uploads/2026/11/steelman.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "5f44fd5ef899",
-  "title": "Payward Adds UK Stock Tokens, but UK-Based Investors Remain Excluded",
-  "link": "https://www.financemagnates.com/fintech/payward-adds-uk-stock-tokens-but-uk-based-investors-remain-excluded/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-11T18:10:00Z",
-  "summary": "Payward, Kraken’s parent company, has launched tokenised exposure to more than 200 UK- and EU-listed companies for eligible international investors. UK-based investors remain excluded, even as shares listed in their home market join the xStocks offering. The 11 November launch…",
-  "image": "https://images.financemagnates.com/images/Kraken%20%28shutterstock%29_id_76a436ed-c215-4675-98cf-9f73b721f795_size900.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "731da3ef7f89",
-  "title": "‘Nothing Harder’ Than Succeeding a Founder, Says $7B Sowell CEO",
-  "link": "https://www.wealthmanagement.com/ria-edge/-7b-sowell-ceo-s-move-from-client-to-firm-leader",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T18:01:38Z",
-  "summary": "At RIA Edge Austin, Sowell Management CEO Daryl Seaton discussed the challenge and opportunity of taking the reins from the founder of a 1099 firm poised for growth.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt7f0ea136ded4bdc6/6af4ade685d779c82224d7c2/armstrong-seaton-sowell-ria-edge-austin.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "0e0f22e4c2ed",
-  "title": "Savvy raises $100M and launches white-label 'custody' platform",
-  "link": "https://www.investmentnews.com/advisor-tech/savvy-raises-100m-and-launches-white-label-custody-platform/268936",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-11T17:48:51Z",
-  "summary": "But how many advisors want to pay a revenue share for a technology platform?",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_639298039006551065.jpg",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "427def1ac7c3",
-  "title": "Paris Jackson Seeks $600M from Her Father’s Estate",
-  "link": "https://www.wealthmanagement.com/estate-planning/paris-jackson-s-seeks-600-million-from-her-father-s-estate",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T16:32:57Z",
-  "summary": "The petition also accuses the executors of mismanaging funds.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt5fa0e9a6212ebd0a/6af4987d8c658b3a6faa192c/paris-jackson-october-2026.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "b3834c956bd3",
-  "title": "Proposed IRS Rules Could Reduce Charitable Trust Paperwork",
-  "link": "https://www.wealthmanagement.com/estate-planning/proposed-irs-rules-could-reduce-charitable-trust-paperwork",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T16:31:43Z",
-  "summary": "The changes would clarify reporting requirements and eliminate certain unnecessary filings for trustees.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt57f148a4cd21fd4e/673493fff029301cabe271d4/irs-building-new-sign.jpg?width=720&quality=80&disable=upscale",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "37d3792d47ef",
-  "title": "OKXICE Plans November Launch with ETF-Heavy Lineup After 90% of Initial Issuers Object",
-  "link": "https://www.financemagnates.com/fintech/okxice-plans-november-launch-with-etf-heavy-lineup-after-90-of-initial-issuers-object/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-11T16:03:00Z",
-  "summary": "After roughly 90% of its target companies exercised regulatory vetoes to block third-party token trading, OKXICE has overhauled its launch roster, leaning heavily on leveraged ETFs and crypto-friendly names ahead of a planned November 23 debut. The joint venture between crypto…",
-  "image": "https://images.financemagnates.com/images/okx_id_d483e8d1-89ad-4c0a-8063-8017fbc7e3d0_size900.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "d011845f5dd2",
-  "title": "When the Advisor Becomes the Bottleneck to Growth",
-  "link": "https://www.wealthmanagement.com/growth-strategies/when-the-advisor-becomes-the-bottleneck-to-growth",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T16:01:25Z",
-  "summary": "Can't scale your firm? Look at who's making every decision.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltaa7ea85498792cef/6af4940b88d351aab099de62/business-team-delegating.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "11a725fa1c82",
-  "title": "Citi Fined $250K After Employee Error Delays AML Reporting",
-  "link": "https://www.advisorhub.com/citi-fined-250k-after-employee-error-delays-aml-reporting/",
-  "source": "AdvisorHub",
-  "feed": "AdvisorHub",
-  "published": "2026-11-11T15:50:43Z",
-  "summary": "From January 2022 through February 2023, Citi failed to escalate potential fraud events, delaying the referral of 171 incidents and filing of 88 suspicious activity reports.",
-  "image": "https://www.advisorhub.com/wp-content/uploads/2024/10/CitiBank2.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "0423d7ef3b1d",
-  "title": "Don’t Rush Estate and Gift Planning to Meet a Year-End Deadline",
-  "link": "https://www.wealthmanagement.com/estate-planning/don-t-rush-estate-and-gift-planning-to-meet-a-year-end-deadline",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T15:41:43Z",
-  "summary": "Some strategies must be considered early in the process.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt81baa291fcc7cb70/69270a0b5d2af5512ea54739/dollars-calendar-31st.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "2a7293ae7d36",
-  "title": "Grappling With the Growing Pains of Private Markets in Wealth",
-  "link": "https://www.wealthmanagement.com/ria-edge/grappling-with-the-growing-pains-of-private-markets-in-wealth",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T15:23:29Z",
-  "summary": "Advisors and alternative asset managers remain bullish on the role of private assets in client portfolios as the industry wrestles with implementation.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte060e029b887130b/6af487bf2d13b020d46e0390/icapital-ria-edge-private-markets.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "05ed36da2636",
-  "title": "Q&A: John Thiel Details Indivisible Partners' Growth Strategy",
-  "link": "https://www.wealthmanagement.com/ria-news/john-thiel-details-indivisible-partners-growth-strategy",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T15:01:42Z",
-  "summary": "The former Merrill Lynch Wealth Management chief discusses the firm’s recruiting momentum, its technology strategy and why he’s betting on profit distributions rather than private equity or a future sale.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt04a809ac5af85e2d/6af4840dc9740459cb9c4697/john-thiel-headshot-2026.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "32b208c090fd",
-  "title": "ETF Industry Aligns on Common FIX Standard for Creation and Redemption Processing",
-  "link": "https://www.tradersmagazine.com/news/etf-industry-aligns-on-common-fix-standard-for-creation-and-redemption-processing/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-11T14:19:23Z",
-  "summary": "Industry-led FIX standards deliver a global common framework for ETF creating and redemption workflows.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/05/etf.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "d2fd322d2738",
-  "title": "401(k) Real Talk Episode 216: November 11, 2026",
-  "link": "https://www.wealthmanagement.com/rpa-news/401-k-real-talk-episode-216-november-11-2026",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-11T14:12:14Z",
-  "summary": "Open, honest and candid discussion about jobs numbers, CBIZ spinoffs, Alliant's new hire, kitchen table issues and more.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltdaedc73967165c72/69b16c2abf50361e7cd68d5e/401k-real-talk-2026-promo-NEWPIC.png?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "c10dff3d0307",
-  "title": "IG Group Secures Court Approval for Jersey Move; FCA Approves New Listing Prospectus",
-  "link": "https://www.financemagnates.com/forex/ig-group-secures-court-approval-for-jersey-move-as-fca-approves-new-listing-prospectus/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-11T14:11:17Z",
-  "summary": "IG Group has received court approval for its proposed redomiciliation from England and Wales to Jersey. The move will replace its existing parent company with a new Jersey-incorporated holding company, with the transition scheduled for 13 November. London's trading industry is…",
-  "image": "https://images.financemagnates.com/images/IG%20Group_id_1a7ea865-efe2-4b85-a8ea-8ea933c34d4e_size900.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "34e5ec92c764",
-  "title": "This Week from Trader TV: Joseph Green, Cboe Global Markets",
-  "link": "https://www.globaltrading.net/this-week-from-trader-tv-joseph-green-cboe-global-markets/",
-  "source": "Global Trading",
-  "feed": "Global Trading",
-  "published": "2026-11-11T13:09:49Z",
-  "summary": "Cboe expands prediction markets push following SEC approval for binary contracts. Trader TV at NEXTPredict NYC - Traditional exchanges, including Cboe Global Markets, are advancing their footprint in prediction markets, […]",
-  "image": "https://www.globaltrading.net/wp-content/uploads/2026/11/Joseph-Green_Cboe_900x600.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "dd5fcf9509bb",
-  "title": "Moomoo to Offer NYSE’s All-or-Nothing Stock Options to US Retail Traders",
-  "link": "https://www.financemagnates.com/forex/moomoo-to-offer-nyses-all-or-nothing-stock-options-to-us-retail-traders/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-11T12:40:59Z",
-  "summary": "Moomoo will offer the New York Stock Exchange's (NYSE) all-or-nothing stock options to US retail clients from launch, the broker said today (Wednesday). Each contract pays a fixed $100 or nothing, depending on where a stock or exchange-traded fund closes at expiry. The…",
-  "image": "https://images.financemagnates.com/images/The%20Sign%20of%20Wall%20Street%2C%20New%20York%20City%20%28Shutterstock%29_id_b2be381d-c932-4c22-9617-022309fc80c1_size900.jpg",
-  "section": "markets",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "9b757d59341d",
-  "title": "Ultra-wealthy donors step up as government funding retreats",
-  "link": "https://www.investmentnews.com/practice-management/ultra-wealthy-donors-step-up-as-government-funding-retreats/268977",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-11T11:46:00Z",
-  "summary": "A Goldman Sachs survey of 569 clients finds UHNW philanthropy hit $250 billion in 2025, reshaping the advisor conversation around giving.",
-  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2023/12/Untitled-design2.png",
-  "section": "wealth",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "f80dde21fd80",
-  "title": "After the World Cup Spike, Prediction Markets Turn to Brokers to Keep Users Trading",
-  "link": "https://www.financemagnates.com/forex/after-the-world-cup-spike-prediction-markets-turn-to-brokers-to-keep-users-trading/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-11T11:45:50Z",
-  "summary": "As momentum shifts between prediction market platforms and the realisation dawns that some of the summer's growth was event-driven rather than sustained, we look at how providers are navigating increasingly uneven growth through distribution and market mix. As prediction markets…",
-  "image": "https://images.financemagnates.com/images/Polymarket%27s%20market%20on%20Dancing%20with%20the%20Stars%20Winner_id_a8b688ce-9ab0-4165-a50d-23475e0495fe_size900.jpeg",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "9d0baeaaff39",
-  "title": "SEC and state regulators tighten grip on fraud in fiscal 2026",
-  "link": "https://www.investmentnews.com/independent-broker-dealers/sec-and-state-regulators-tighten-grip-on-fraud-in-fiscal-2026/268976",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-11T11:37:00Z",
-  "summary": "Broker-dealer enforcement actions surged 66% as the SEC and state regulators cracked down on Ponzi schemes and digital asset fraud.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/gene_638790603047825139.png",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "179d55ab9dd9",
-  "title": "Marsh acquires Wilshire to deepen wealth advisor reach",
-  "link": "https://www.investmentnews.com/mergers-acquisitions/marsh-acquires-wilshire-to-deepen-wealth-advisor-reach/268975",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-11T11:36:00Z",
-  "summary": "The deal adds $221 billion in AUM and bolsters Marsh's alternatives and model portfolio capabilities for advisors.",
-  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2019/10/FREE_190409964_AR_0_JDWIYJABZEOF-1.png",
-  "section": "wealth",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "2d352beb828e",
-  "title": "LPL lands two Ohio practices managing $1.15B from Cetera",
-  "link": "https://www.investmentnews.com/ria-news/lpl-lands-two-ohio-practices-managing-115b-from-cetera/268974",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-11T11:31:00Z",
-  "summary": "Two longtime Ohio collaborators bring their combined billion-dollar books to LPL's independent platform.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/stev_639299903036477379.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "10130f54af17",
-  "title": "Gen X retirement savings facing ‘collision of financial pressures’ from family obligations",
-  "link": "https://www.investmentnews.com/retirement-planning/gen-x-retirement-savings-facing-collision-of-financial-pressures-from-family-obligations/268970",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-11T11:30:00Z",
-  "summary": "New Jackson research finds multi-generational financial obligations are leaving pre-retirees dangerously off track.",
-  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2023/07/Piggy-bank-Retirement.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d01bfbc36cd3",
-  "title": "Raymond James appoints Dave Pederson to lead combined UK wealth unit",
-  "link": "https://www.privatebankerinternational.com/news/raymond-james-uk-wealth-unit-lead/",
-  "source": "Private Banker International",
-  "feed": "Private Banker International",
-  "published": "2026-11-11T11:03:42Z",
-  "summary": "Rob Dornan, currently director of investment management services, will become managing director of wealth management services.",
-  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/11/rj.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "47303946fdc3",
-  "title": "STS Digital Takes Its Crypto Options Desk Into Tokenized Stocks and Gold",
-  "link": "https://www.financemagnates.com/cryptocurrency/sts-digital-takes-its-crypto-options-desk-into-tokenized-stocks-and-gold/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Crypto",
-  "published": "2026-11-11T11:00:00Z",
-  "summary": "STS Digital began offering over-the-counter options on tokenized stocks, ETFs and commodities today (Wednesday). The Bermuda-regulated trading firm is moving beyond crypto and said it will quote those contracts around the clock, including when US markets are closed. Eligible…",
-  "image": "https://images.financemagnates.com/images/sts%20digital_id_25c60346-7175-48c2-bfe6-137afd5175cb_size900.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
    "UK & Europe"
   ],
   "img_checked": true
