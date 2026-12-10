@@ -1,5 +1,58 @@
 [
  {
+  "id": "984f462fe714",
+  "title": "JPMorgan creates AI lab to develop foundation models for financial markets",
+  "link": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T00:01:00Z",
+  "summary": "JPMorgan Chase is setting up an AI Market Lab that will build foundation models designed to find predictive patterns across asset classes.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "b496ca713233",
+  "title": "Karta raises $50m to bring US credit cards to affluent foreigners",
+  "link": "https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T00:01:00Z",
+  "summary": "Karta, a fintech that offers affluent international clients a US -issued credit card and \"AI concierge\", has raised $50 million in Series B funding.",
+  "image": "",
+  "section": "deals",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f7b4ebb9ea6a",
+  "title": "Robinhood’s upmarket push offers low fee for $1M investors",
+  "link": "https://www.financial-planning.com/news/robinhood-s-upmarket-push-offers-low-fee-for-1m-investors",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-09T23:28:13Z",
+  "summary": "Robinhood is now offering financial advice for $2,500 a year. Does that pose a threat to RIAs?",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/450905255.jpg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "0f68eeaf24b0",
   "title": "Finance-Learning App starc. Adds Real-Money Stock and ETF Trading With lemon.markets",
   "link": "https://www.financemagnates.com/forex/finance-learning-app-starc-adds-real-money-stock-and-etf-trading-with-lemonmarkets/",
@@ -77122,61 +77175,6 @@
   "also": [],
   "assets": [
    "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "c6045b84e4be",
-  "title": "Vanguard Inks $4B of Private Debt for Altruist Deal",
-  "link": "https://www.wealthmanagement.com/financial-technology/vanguard-inks-4-billion-of-private-debt-for-altruist-deal",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-10T16:11:25Z",
-  "summary": "Vanguard announced plans to acquire Altruist in August.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte5758450b994caf5/6a91a5338ff946ac05977454/vanguard-altruist-combo.jpg?width=720&quality=80&disable=upscale",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d25b347ed7f1",
-  "title": "Mercer Advisors launches philanthropic services for UHNW families",
-  "link": "https://www.investmentnews.com/ria-news/mercer-advisors-launches-philanthropic-services-for-uhnw-families/268965",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-10T15:57:36Z",
-  "summary": "The $100 billion-plus RIA adds an in-house charitable giving team for family office clients as wealthy donors plan to give more.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_639299451141077687.png",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "1e7fe8113430",
-  "title": "11 Investment Must Reads for This Week (Nov. 10, 2026)",
-  "link": "https://www.wealthmanagement.com/investment-news/treasurys-rally-as-anthropic-ipo-terms-draw-scrutiny",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-10T15:28:28Z",
-  "summary": "Treasury yields offer an important diversification opportunity amid stock market volatility, according to The Wall Street Journal. ETF Trends looks at how ETFs are finding new ways to create exposure to privately-held companies. These are among the investment must reads for…",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt92bcae51b01f8c4c/6af344a185d7793f1d24d427/mustreads-nasdaq.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
   ],
   "regions": [
    "Americas"
