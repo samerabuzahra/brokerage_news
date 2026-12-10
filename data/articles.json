@@ -1,5 +1,223 @@
 [
  {
+  "id": "bd528fdbf8dc",
+  "title": "Investment Roundup: Capital Group, KKR Partnership Files for Mult-Asset Interval Fund",
+  "link": "https://www.wealthmanagement.com/etfs/investment-roundup-capital-group-kkr-partnership-files-for-mult-asset-interval-fund",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-10T21:19:14Z",
+  "summary": "Other firms with investment news this week include Arch, ARK Invest, Calamos, Vanguard, WisdomTree and Worthy.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt01a8e742b917996c/68113c56035e5fd6631a2192/8-kkr-capital-group.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8c3b5a494a6c",
+  "title": "Moynihan on Merrill’s Veteran Advisor Recruiting: ‘We Have To Do It’",
+  "link": "https://www.advisorhub.com/moynihan-on-merrills-veteran-advisor-recruiting-we-have-to-do-it/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-10T21:16:17Z",
+  "summary": "The increase of Merrill’s profitability was due to its clients’ activities with the retail bank, specifically deposits and loans, Moynihan said.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2025/01/CEO-of-Bank-of-America.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "844fc23598db",
+  "title": "Third Coast Bank forms partnership with online estate planning platform Paige",
+  "link": "https://www.finextra.com/pressarticle/111945/third-coast-bank-forms-partnership-with-online-estate-planning-platform-paige?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T20:56:00Z",
+  "summary": "Third Coast Bank (the “Bank”), the wholly owned subsidiary of Third Coast Bancshares, Inc. (NYSE & NYSE Texas: TCBX) (“Third Coast”), today announced a partnership with Paige, an online estate planning platform and guided digital vault, to provide customers with tools to…",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "33615cba43b2",
+  "title": "'Householding' is a great fit for this type of advisor, says Smartleaf",
+  "link": "https://www.investmentnews.com/goria/practice-management/householding-is-a-great-fit-for-these-types-of-advisor-says-smartleaf/269427",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T20:55:56Z",
+  "summary": "Householding is a way to tax-efficiently manage multiple accounts toward a common asset allocation",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639325320105052603.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6a865fce2622",
+  "title": "Stripe Secures Preliminary UAE Payment Licenses, Eyes Full…",
+  "link": "https://financefeeds.com/stripe-secures-preliminary-uae-payment-licenses-eyes-full-approval-in-2027/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T20:55:05Z",
+  "summary": "Stripe has received in-principle approval from the Central Bank of the UAE (CBUAE) for Retail Payment Services (RPS) and Stored Value Facilities (SVF) licenses, advancing its plans to expand domestic payment processing, unified commerce and cross-border settlement services in…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/03/Why-Stripe-Is-Exploring-Crypto-Payments-Again-760x428.webp",
+  "section": "regulation",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "31f520c627b8",
+  "title": "A Clean KYC Check May Not Protect Brokers From UK Crypto Sanctions Risk",
+  "link": "https://www.financemagnates.com/cryptocurrency/regulation/a-clean-kyc-check-may-not-protect-brokers-from-uk-crypto-sanctions-risk/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Crypto",
+  "published": "2026-12-10T20:39:00Z",
+  "summary": "Brokers and other financial firms may need to check a payment’s whole route, not just the customer, as UK and US authorities target the exchanges and intermediaries used to evade sanctions on Russia. Investigators Traced More Than 100 Crypto Transactions UK authorities are…",
+  "image": "https://images.financemagnates.com/images/UK-Russia%20sanctions.%20Sorce%3A%20Shutterstock_id_2468406f-9e66-4f77-a8ef-37897471d45d_size900.jpeg",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "0944d8c029d1",
+  "title": "Nearly 1 in 10 RIAs skipped hiring due to AI, Schwab says",
+  "link": "https://www.investmentnews.com/transformation/nearly-1-in-10-rias-skipped-hiring-due-to-ai-schwab-says/269423",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T20:30:08Z",
+  "summary": "Schwab's Lisa Salvi says 9% of RIAs avoided making hires due to AI productivity gains, though 75% of firms still plan to hire",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639325287860718483.png",
+  "section": "people",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "98fc74c0f7c3",
+  "title": "Clear Street to Clear NYSE-Affiliated Tokenized Stock…",
+  "link": "https://financefeeds.com/clear-street-to-clear-nyse-affiliated-tokenized-stock-trades-on-avalanche/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T20:02:31Z",
+  "summary": "Capital markets technology firm Clear Street said on December 10 that it has been selected as the clearing broker for the New York Stock Exchange's upcoming tokenized equities alternative trading system (ATS), taking responsibility for blockchain-based settlement between buyers…",
+  "image": "https://financefeeds.com/wp-content/uploads/2024/05/Clear-Street-760x428.jpeg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "7da4a6361e74",
+  "title": "LPL Financial faced hurdles in 2026 but is focused on recruiting and growth: Steinmeier.",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/lpl-financial-faced-hurdles-in-2026-but-is-focused-on-recruiting-and-growth-steinmeier-an-industry-bellwether-lpl-financial-holdings-incs-stock-price-is-down-34-over-the-past-year/269421",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T19:57:18Z",
+  "summary": "An industry bellwether, LPL Financial Holdings Inc.’s stock price is down 34% over the past year.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639325294293497436.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a7dc4d79b5c2",
+  "title": "People moves: CFA Institute names Morningstar alum Rothschild CEO",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/people-moves-cfa-institute-names-morningstar-alum-rothschild-ceo/269422",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T19:48:09Z",
+  "summary": "Meanwhile, UBS and Merrill hire wirehouse market leaders in the Midwest and San Francisco, while Cambridge promotes two executives to EVP",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_639325276944681365.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "ef6a0be6a8b0",
+  "title": "Corsair Capital Closes $380M Continuation Vehicle for Composition Wealth",
+  "link": "https://www.wealthmanagement.com/ria-news/corsair-closes-380m-continuation-vehicle-for-composition",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-10T19:42:55Z",
+  "summary": "New Mountain Capital joins as a partner in Composition, giving Corsair’s limited partners the option to cash out or maintain their stake in the $14 billion RIA.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt74f77213c9742abc/6b1b009a1592d80f33200511/nate-angelo-composition-wealth.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "a8ed963758a8",
   "title": "Coinbase Quantum “Code Red” May Delay Other Products by Two Months",
   "link": "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-quantum-code-red-may-delay-other-products-by-two-months/",
@@ -17,6 +235,23 @@
   "regions": [
    "Americas",
    "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "12e110432ce3",
+  "title": "News Flash | What It Means for Banks: The Invisible AI Intruder Inside Your Computer",
+  "link": "https://www.finextra.com/blogposting/33726/news-flash--what-it-means-for-banks-the-invisible-ai-intruder-inside-your-computer?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-10T19:29:06Z",
+  "summary": "Author: A finextra community member",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
   ],
   "img_checked": true
  },
@@ -1054,6 +1289,24 @@
   ]
  },
  {
+  "id": "ca37605defb3",
+  "title": "SEC alleges teen-founded Miami fund ran $5M investor scheme",
+  "link": "https://www.investmentnews.com/regulation-legal-compliance/sec-alleges-teen-founded-miami-fund-ran-5m-investor-scheme/269414",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T14:19:53Z",
+  "summary": "He formed the company at 15. The SEC says not a single trade was ever made",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jims_639325303375471669.png",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "efd062312e44",
   "title": "MoneyGram Retires Its Last Mainframe Applications Behind a…",
   "link": "https://financefeeds.com/moneygram-retires-its-last-mainframe-applications-behind-a-200-billion-payments-network/",
@@ -1135,6 +1388,25 @@
   "id": "bbcc06a497de",
   "title": "LPL lands Wells Fargo teams managing $795M from New York and Texas",
   "link": "https://www.investmentnews.com/independent-broker-dealers/lpl-lands-wells-fargo-teams-managing-795m-from-new-york-and-texas/269413",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-10T13:55:49Z",
+  "summary": "A family-led Rochester practice and a Beaumont duo extend a string of Wells Fargo breakaway advisors moving to LPL's broker-dealer and RIA platforms",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2021/04/Team-hire-recruiting-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "c302abc76463",
+  "title": "LPL lands Wells Fargo teams managing $795M in New York and Texas",
+  "link": "https://www.investmentnews.com/independent-broker-dealers/lpl-lands-wells-fargo-teams-managing-795m-in-new-york-and-texas/269413",
   "source": "InvestmentNews",
   "feed": "InvestmentNews",
   "published": "2026-12-10T13:55:49Z",
@@ -1780,7 +2052,7 @@
   "feed": "InvestmentNews",
   "published": "2026-12-10T12:10:52Z",
   "summary": "Advisors explain how to review a parent's policy and keep caregiving costs from derailing a client's own retirement plan",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/greg_639324428283336730.jpg",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/greg_639325326036989329.jpg",
   "section": "wealth",
   "also": [],
   "assets": [
@@ -76933,270 +77205,6 @@
   "assets": [
    "Equities",
    "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "e0a1eac873e7",
-  "title": "Interactive Brokers makes BookTrader Widget & Layout available in IBKR Desktop platform",
-  "link": "https://fxnewsgroup.com/forex-news/platforms/interactive-brokers-makes-booktrader-widget-layout-available-in-ibkr-desktop-platform/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-13T05:53:34Z",
-  "summary": "Electronic trading major Interactive Brokers has expanded the capabilities of the IBKR Desktop platform.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/10/ibkr-desktop-quick-trade-connections-r2.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "5b07f09552a0",
-  "title": "Bitcoin ETFs are now down over $1.5 billion in net outflows for the year",
-  "link": "https://www.coindesk.com/markets/2026/11/13/bitcoin-etfs-are-now-down-over-usd1-5-billion-in-net-outflows-for-the-year",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-13T05:45:26Z",
-  "summary": "Recent rapid redemptions explain the market swoon. Bitcoin's spot price fell below $70,000 on Friday, the lowest since August.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/87bf3907a2c884b1e8a3a175c78f262519a2a9fe-1600x900.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "05aa1865eb9b",
-  "title": "CFD Broker Affiliate Got Paid. Now Who Takes the Regulatory Heat?",
-  "link": "https://www.financemagnates.com/forex/cfd-broker-affiliate-got-paid-now-who-takes-the-regulatory-heat/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-13T05:18:23Z",
-  "summary": "For years, CFD brokers have treated customer acquisition as a department they can outsource. The process was simple: find an affiliate with traffic; agree on a CPA; send a tracking link; and celebrate the FTDs. It is the responsibility of marketing to get the leads, while sales…",
-  "image": "https://images.financemagnates.com/images/CFD%20Brokers_id_8e5c66e5-79ad-4767-9fc3-0fe267e84c6a_size900.jpeg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "c382007c836f",
-  "title": "Better portfolio construction starts where standardization ends",
-  "link": "https://www.investmentnews.com/transformation/better-portfolio-construction-starts-where-standardization-ends/268962",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-13T05:00:00Z",
-  "summary": "From managing embedded gains to diversifying concentrated wealth, NTAM's Ken Lassner examines how technology is making individualized portfolio construction more practical for advisors.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_639299181277601591.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "921d79e0618c",
-  "title": "Japanese banks join MDBs to scale Asian SMEs and climate debt",
-  "link": "https://www.financeasia.com/article/japanese-banks-join-mdbs-to-scale-asian-smes-and-climate-debt/508703",
-  "source": "FinanceAsia",
-  "feed": "FinanceAsia",
-  "published": "2026-11-13T02:44:00Z",
-  "summary": "IFC and SMBC arrange a $730m syndicated facility for Vietnam’s VPBank, while Saison International signs a $500m three-year funding framework with ADB.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2672690289.jpg&h=684&w=1216&q=100&v=09ba3de2c5&c=1",
-  "section": "markets",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "79b65afab74f",
-  "title": "Mastercard opens Singapore innovation centre of excellence",
-  "link": "https://www.finextra.com/newsarticle/48751/mastercard-opens-singapore-innovation-centre-of-excellence?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-13T00:01:00Z",
-  "summary": "Mastercard has opened an innovation centre of excellence in Singapore that will eventually house 250 specialists working in areas such as AI, digital commerce and cybersecurity.",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "8aa10fe12cef",
-  "title": "Visa and Anchorage Digital bring Western Union stablecoin to settlement network",
-  "link": "https://www.finextra.com/newsarticle/48752/visa-and-anchorage-digital-bring-western-union-stablecoin-to-settlement-network?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-13T00:01:00Z",
-  "summary": "Visa is working with Anchorage Digital to support select stablecoins as native settlement assets on the payment giant's network, starting with Western Union's USDPT.",
-  "image": "",
-  "section": "digital",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "13a41199ba66",
-  "title": "U.S. President Trump names CFTC, SEC nominees for first time in a year",
-  "link": "https://www.coindesk.com/policy/2026/11/12/u-s-president-names-cftc-sec-nominees-for-first-time-in-a-year",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-12T22:47:41Z",
-  "summary": "U.S. President Donald Trump has named two potential commissioners each to the Securities and Exchange Commission and Commodity Futures Trading Commission.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/4d9fac63bf692475387cdfb0b3e58fb851370fe8-4032x3024.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "6ff361f91353",
-  "title": "Constellation-Backed BIP Wealth Adds $773 Million Georgia RIA",
-  "link": "https://www.advisorhub.com/constellation-backed-bip-wealth-adds-773-million-georgia-ria/",
-  "source": "AdvisorHub",
-  "feed": "AdvisorHub",
-  "published": "2026-11-12T22:29:33Z",
-  "summary": "Co-founder Marcus A. Ashworth and two other BlueChip advisors registered with BIP on November 5.",
-  "image": "https://www.advisorhub.com/wp-content/uploads/2026/11/Ashworth-FB.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "88d453688c03",
-  "title": "ETF issuers weigh closures as launch pace heads for new record",
-  "link": "https://www.investmentnews.com/etfs/etf-issuers-weigh-closures-as-launch-pace-heads-for-new-record/268994",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-12T22:29:07Z",
-  "summary": "Nearly two-thirds of issuers say balancing launches with product rationalization is a top worry as active ETF closures climb",
-  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2023/11/ETFs-900x.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "243b8861947b",
-  "title": "Raymond James CEO: Tech, not the biggest check, wins recruits",
-  "link": "https://www.financial-planning.com/news/raymond-james-ceo-tech-not-the-biggest-check-wins-recruits",
-  "source": "Financial Planning",
-  "feed": "Financial Planning",
-  "published": "2026-11-12T22:26:28Z",
-  "summary": "After its success with Commonwealth advisors, CEO Paul Shoukry says Raymond James will continue winning talent with its tech investments, not just big recruiting checks — something smaller firms will struggle to match.",
-  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/Shoukry-RJ-mashup.png?resize=1200,675",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "f238d3ddc242",
-  "title": "How State Street and Savvy forged new paths to add to the custody competition",
-  "link": "https://www.financial-planning.com/news/how-state-street-and-savvy-forged-new-paths-to-add-to-the-custody-competition",
-  "source": "Financial Planning",
-  "feed": "Financial Planning",
-  "published": "2026-11-12T22:03:46Z",
-  "summary": "Even though Savvy and State Street resembled several other rivals in their nascent custody businesses in that they didn't disclose specific fees, their choice to outsource some aspects of it to outside firms reflects the realities of the industry's competition.",
-  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/Malhotra-Stokes.png?resize=1200,675",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "9ac19a7e4c29",
-  "title": "Combos, Sports and Crypto Drove Prediction Markets’ Record September as Politics Lagged",
-  "link": "https://www.financemagnates.com/fintech/combos-sports-and-crypto-drove-prediction-markets-record-september-as-politics-lagged/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-12T21:30:00Z",
-  "summary": "Political contracts generated $901 million in September across four prediction-market platforms, a small share of a record trading month even as the US midterm elections approached. Sports, crypto, and multi-event contracts drove much more activity, offering trading…",
-  "image": "https://images.financemagnates.com/images/Prediction%20markets.%20Source%3A%20Shutterstock_id_a8bd6053-390f-4051-9100-d7f83f75db85_size900.jpeg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "ecb85ba338e0",
-  "title": "Income Lab Expands Planning Tools Beyond Retirement",
-  "link": "https://www.wealthmanagement.com/advisor-support-platforms/income-lab-expands-planning-tools-beyond-retirement",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-12T20:46:41Z",
-  "summary": "Income Lab now offers college funding, student aid, pension, early retirement and tax return analysis tools, extending its financial planning platform for advisors beyond retirement income.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt6f22de9351245ba8/6af62547f192fa40a718fc38/justin-fitzpatrick-income-lab.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Wealth"
   ],
   "regions": [
    "Americas"
