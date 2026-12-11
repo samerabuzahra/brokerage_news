@@ -1,5 +1,24 @@
 [
  {
+  "id": "1db400f05969",
+  "title": "In 2027, AI Agents Will Need Proof of Authority to Do Business",
+  "link": "https://www.tradersmagazine.com/am/in-2027-ai-agents-will-need-proof-of-authority-to-do-business/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-11T05:30:00Z",
+  "summary": "By Evin McMullen, Co-Founder and CEO, AmanTrue",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/1793106013165.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "b519ea4ebaa3",
   "title": "LSEG allies with Broadridge, Coinbase ends agentic wallet, and more",
   "link": "https://www.waterstechnology.com/emerging-technologies/7953426/lseg-allies-with-broadridge-coinbase-ends-agentic-wallet-and-more",
@@ -77184,23 +77203,5 @@
    "UK & Europe"
   ],
   "img_checked": true
- },
- {
-  "id": "0388114feff4",
-  "title": "Bank of America, Citi Invest in Silicon Data",
-  "link": "https://www.marketsmedia.com/bank-of-america-citi-invest-in-silicon-data/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-13T08:28:31Z",
-  "summary": "Their participation underscores the emergence of compute as a distinct and investable market.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2023/04/Depositphotos_144712305_L-150x150.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
  }
 ]
