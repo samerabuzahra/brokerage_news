@@ -1,5 +1,66 @@
 [
  {
+  "id": "d62acb2b5191",
+  "title": "Ask an Advisor: What holiday traditions help build team culture?",
+  "link": "https://www.financial-planning.com/list/ask-an-advisor-what-holiday-traditions-help-build-team-culture",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-11T22:15:28Z",
+  "summary": "From client dinners and office parties to cultural traditions and charitable givings, financial advisors share how their firms celebrate the holidays.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/AdobeStock_181786735.jpeg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "af5f67c3c588",
+  "title": "Goldman Sachs Scraps Bitcoin Income ETF After $2.25 Billion…",
+  "link": "https://financefeeds.com/goldman-sachs-scraps-bitcoin-income-etf-after-2-25-billion-neos-deal/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T21:56:57Z",
+  "summary": "Goldman Sachs has abandoned plans to launch its Bitcoin Premium Income ETF, requesting the withdrawal of its regulatory filings on December 10, 2026, following seven postponements of the fund's effective date. The decision follows the investment bank's acquisition of NEOS…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/goldman-sachs-200-west-street-tower-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "dcc29e5f4ef0",
+  "title": "Supreme Court to Hear Horse Racing Case That Could Affect FINRA",
+  "link": "https://www.advisorhub.com/supreme-court-to-hear-horse-racing-case-that-could-affect-finra/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-11T21:56:18Z",
+  "summary": "The US Supreme Court will use a case involving horse racing to consider how much power Congress can constitutionally",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2025/06/SUPREME-COURT.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "a3131ffebd01",
   "title": "PayPal Brings Buy Now, Pay Later to Apple Pay in the US",
   "link": "https://financefeeds.com/paypal-brings-buy-now-pay-later-to-apple-pay-in-the-us/",
@@ -308,6 +369,24 @@
    "Global"
   ],
   "img_checked": true
+ },
+ {
+  "id": "642ff535958a",
+  "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+  "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+  "source": "SEC",
+  "feed": "SEC",
+  "published": "2026-12-11T19:00:00Z",
+  "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
  },
  {
   "id": "5f50ab40edd7",
@@ -2219,7 +2298,7 @@
  },
  {
   "id": "1194abef535c",
-  "title": "Bluespring Wealth Midwest expands with two Wisconsin RIA acquisitions",
+  "title": "Bluespring Wealth Midwest expands with two Wisconsin RIAs",
   "link": "https://www.investmentnews.com/ria-news/bluespring-wealth-midwest-expands-with-two-wisconsin-ria-acquisitions/269432",
   "source": "InvestmentNews",
   "feed": "InvestmentNews",
@@ -77127,88 +77206,6 @@
   ],
   "regions": [
    "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "4e5d98468b57",
-  "title": "The hidden growth lever for IB brokers: lifecycle marketing…",
-  "link": "https://financefeeds.com/ib-brokers-lifecycle-marketing-after-first-deposit/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-16T07:55:00Z",
-  "summary": "Take a broker that gets 85–95% of its new depositors through introducing brokers and open its management dashboard. The acquisition line looks settled. Cost per first-time depositor is a contract figure, it is paid only once the client has qualified, so it carries no upfront…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/ib-brokers-lifecycle-marketing-stanislav-galandzovskyi-760x428.jpg",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "2598a417483b",
-  "title": "ACCC grants interim authorisation for payments system industry resilience initiative",
-  "link": "https://fxnewsgroup.com/forex-news/regulatory/accc-grants-interim-authorisation-for-payments-system-industry-resilience-initiative/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-16T07:50:03Z",
-  "summary": "The ACCC has granted interim authorisation, with conditions, to Australian Payments Network Limited (AusPayNet) and specified current and potential future participants.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/06/sydney_australia.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "c82628331d3f",
-  "title": "Dubai-Based Cequire Capital Commits $100 Million to…",
-  "link": "https://financefeeds.com/dubai-based-cequire-capital-commits-100-million-to-early-stage-crypto-investments/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-16T07:39:02Z",
-  "summary": "Dubai-based investment firm Cequire Capital has announced plans to allocate $100 million of its own capital to early-stage cryptocurrency and blockchain projects, targeting emerging financial infrastructure and digital asset technologies. The investment commitment will cover a…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/OTC-Crypto-Exchanges-in-Dubai-760x428.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Middle East & Africa",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "d9b3457ba398",
-  "title": "IG Japan to begin trading Anthropic (ANT) Equity CFDs from listing day",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/ig-japan-to-begin-trading-anthropic-ant-equity-cfds-from-listing-day/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-16T07:21:19Z",
-  "summary": "IG Securities, the Japanese subsidiary of electronic trading major IG Group, will enable its customers to trade CFDs based on Anthropic shares.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2022/05/IG-markets.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
    "Asia Pacific"
   ]
  }
