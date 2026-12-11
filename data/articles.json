@@ -1,5 +1,22 @@
 [
  {
+  "id": "b519ea4ebaa3",
+  "title": "LSEG allies with Broadridge, Coinbase ends agentic wallet, and more",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953426/lseg-allies-with-broadridge-coinbase-ends-agentic-wallet-and-more",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-11T02:30:32Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "9d967ae6d856",
   "title": "Rogo raises $400m for financial services AI OS",
   "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -10957,7 +10974,7 @@
   "source": "FinanceAsia",
   "feed": "FinanceAsia",
   "published": "2026-12-08T09:17:00Z",
-  "summary": "India’s largest private port operator plans to invest more than INR20bn to double the Maharashtra terminal’s capacity following an insolvency process.",
+  "summary": "India’s largest private port operator plans to invest more than INR20bn to double the terminal’s capacity following an insolvency process.",
   "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2412978331.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "deals",
   "also": [],
@@ -77185,27 +77202,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "d9d7e57ba5a1",
-  "title": "Microsoft Outage Forces Japanese Markets To Dust Off Fax Machines",
-  "link": "https://www.financemagnates.com/trending/microsoft-outage-forces-japanese-markets-to-dust-off-fax-machines/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-13T08:17:31Z",
-  "summary": "A massive, 12-hour global Microsoft 365 outage has severely disrupted international financial hubs, forcing trading desks to revert to manual workarounds and leaving retail FX brokers struggling with customer logins and trade settlements. The disruption, which peaked with over…",
-  "image": "https://images.financemagnates.com/images/Microsoft_id_85c03e41-f330-4517-8ca0-fca7e7f49835_size900.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ],
-  "img_checked": true
  }
 ]
