@@ -1,5 +1,24 @@
 [
  {
+  "id": "9d967ae6d856",
+  "title": "Rogo raises $400m for financial services AI OS",
+  "link": "https://www.finextra.com/newsarticle/48886/rogo-raises-400m-for-financial-services-ai-os?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-11T00:01:00Z",
+  "summary": "Rogo has raised $400 million at a $3.75 billion valuation to build out its AI operating system for financial services.",
+  "image": "",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "22fd6eed7799",
   "title": "SEC outage hits system for exam and enforcement files",
   "link": "https://www.waterstechnology.com/data-management/7953423/sec-outage-hits-system-for-exam-and-enforcement-files",
@@ -21,6 +40,28 @@
   "img_checked": true
  },
  {
+  "id": "b8aa1a8dfba7",
+  "title": "Bitcoin Long Liquidations Near $10 Billion in Q4 as…",
+  "link": "https://financefeeds.com/bitcoin-long-liquidations-near-10-billion-in-q4-as-leverage-builds-again/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T23:06:56Z",
+  "summary": "Bitcoin futures long liquidations reached $9.97 billion in the fourth quarter of 2026 as of December 10, marking the second-highest quarterly total since records began in 2020. Despite the scale of forced position closures, derivatives data indicates that speculative exposure…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Bitcoin-Tests-50000-760x428.webp",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "bdc19c6f07dd",
   "title": "Pay from play? Schwab data suggests incentivizing advisors for organic growth",
   "link": "https://www.financial-planning.com/news/pay-from-play-schwab-data-suggests-incentivizing-advisors-for-organic-growth",
@@ -37,6 +78,45 @@
   ],
   "regions": [
    "Americas"
+  ]
+ },
+ {
+  "id": "72a075e29c3a",
+  "title": "S&P Affirms International Credit Ratings of Freedom…",
+  "link": "https://financefeeds.com/sp-affirms-international-credit-ratings-of-freedom-holding-corp-and-its-key-subsidiaries/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T22:52:39Z",
+  "summary": "New York, United States, December 10th, 2026, FinanceWire S&P expects Freedom to meet its near-term debt obligations and does not anticipate a material impact from the U.S. legal proceedings under its base-case scenario. S&P Global Ratings has affirmed Freedom Holding Corp.'s…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Freedom_Holding_Corp_SP_cover_17969338137wH8oEwsZZ-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "ba8380269b7f",
+  "title": "Healtion Group Acquires 100% of Byodo",
+  "link": "https://financefeeds.com/healtion-group-acquires-100-of-byodo/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T22:50:45Z",
+  "summary": "Firenze, Italy, December 10th, 2026, FinanceWire Healtion S.r.l. Società Benefit, a leading Italian Group in the health and nutrition food sector, announces the acquisition of 100% of the share capital of Byodo Naturkost GmbH - a German company based in Bavaria, founded in 1985…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Byodo_-_building_-_Mhldorf_1796893456yIKgU5PKEF-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
   ]
  },
  {
@@ -110,6 +190,45 @@
   ],
   "regions": [
    "Americas"
+  ]
+ },
+ {
+  "id": "5e09d47e3fa7",
+  "title": "Dogecoin Stalls Below 0.0510 Resistance, 0.0420 Retest in…",
+  "link": "https://financefeeds.com/dogecoin-stalls-below-0-0510-resistance-0-0420-retest-in-sight-10-december-2026/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T21:41:50Z",
+  "summary": "Dogecoin cryptocurrency can be expected to fall further toward the next support level 0.0420 (which stopped the previous sharp downward impulse at the start of December). Dogecoin reversed from resistance zone Likely to fall to support level 0.0420 Dogecoin cryptocurrency…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/TA-1000x750-2-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "a84af0caf16d",
+  "title": "Nestlé Confirms Data Breach as Hackers Demand $80 Million…",
+  "link": "https://financefeeds.com/nestle-confirms-data-breach-as-hackers-demand-80-million-in-crypto/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-10T21:41:48Z",
+  "summary": "Swiss food and beverage giant Nestlé confirmed on December 10 that unauthorized third parties had accessed company data, including information belonging to employees, consumers and business partners, following claims by a cybercriminal group demanding $80 million in Bitcoin or…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Biggest-Crypto-Hacks-and-Heists-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
   ]
  },
  {
@@ -77086,122 +77205,6 @@
   "regions": [
    "Americas",
    "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "98860b2769da",
-  "title": "DTCC Tokenization Service to Connect with Solana",
-  "link": "https://www.marketsmedia.com/dtcc-tokenization-service-to-connect-with-solana/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-13T08:08:25Z",
-  "summary": "Interoperability is the essential bridge to creating scalable, resilient and liquid digital markets.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2018/06/iStock-871491470-150x150.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "eb3f07f0fb4e",
-  "title": "Elev8 broker receives Finance Magnates 'Best Trading Environment 2026' award",
-  "link": "https://www.financemagnates.com/thought-leadership/elev8-broker-receives-finance-magnates-best-trading-environment-2026-award/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-13T08:02:25Z",
-  "summary": "The Finance Magnates Awards winners in all nominations were announced on 6 November 2026. Elev8 broker was awarded the 'Best Trading Environment 2026' accolade—already the fourth industry recognition for the broker in 2026. About the Finance Magnates Awards The Finance Magnates…",
-  "image": "https://images.financemagnates.com/images/Elev8_id_700bb76d-2747-46aa-8fec-0a5f2077d363_size900.jpeg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "43621c67d3c2",
-  "title": "Deutsche Börse Offers 24/7 Tokenized DAX 40 Shares Trading",
-  "link": "https://www.marketsmedia.com/deutsche-borse-offers-24-7-trading-for-tokenized-dax-40-equities/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-13T08:01:24Z",
-  "summary": "xStocks has deployed tokenized equities representing every constituent of the DAX 40.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2026/10/Deutsche-Borse-trading-floor-150x150.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "0a016fedef17",
-  "title": "FIA Tech Integrated with BlackRock’s Aladdin",
-  "link": "https://www.marketsmedia.com/fia-tech-integrated-with-blackrocks-aladdin/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-13T07:55:12Z",
-  "summary": "This gives common clients a seamless T+0 solution for exchange-traded derivatives and listed options.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2019/11/Depositphotos_67122483_xl-2015-150x150.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "d29279c25af9",
-  "title": "smartTrade Buys Celoxica to Push Into Listed-Market Execution",
-  "link": "https://www.financemagnates.com/fintech/smarttrade-buys-celoxica-to-push-into-listed-market-execution/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Fintech",
-  "published": "2026-11-13T07:50:45Z",
-  "summary": "Trading-software provider smartTrade Technologies has acquired Celoxica, an execution infrastructure provider, for an undisclosed amount. The deal extends smartTrade’s coverage from OTC trading and payments into the systems used to access venues and execute orders. London's…",
-  "image": "https://images.financemagnates.com/images/smartTrade_id_ebcd9e2f-f0a3-46e5-9a04-762ba417b5de_size900.jpg",
-  "section": "tech",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "b383912f8ff2",
-  "title": "FundingPips Wins Global Most Established Prop Firm 2026 at Finance Magnates Awards",
-  "link": "https://www.financemagnates.com/thought-leadership/fundingpips-wins-global-most-established-prop-firm-2026-at-finance-magnates-awards/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-13T07:25:16Z",
-  "summary": "FundingPips , a global proprietary trading firm, has been named Global Most Established Prop Firm 2026 at the Finance Magnates Awards 2026 , held on 6 November in Limassol, Cyprus. The recognition highlights FundingPips' established presence in the prop trading industry, its…",
-  "image": "https://images.financemagnates.com/images/FundingPips%20Wins%20Global%20Most%20Established%20Prop%20Firm%202026%20at%20Finance%20Magnates%20Awards_id_98209d31-af13-49a3-8713-f5c2c65c1b60_size900.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
   ],
   "img_checked": true
  }
