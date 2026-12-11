@@ -1,5 +1,307 @@
 [
  {
+  "id": "b0610d73b6dc",
+  "title": "B2BROKER Rebuilds B2CORE Around Two Dashboard Views and a…",
+  "link": "https://financefeeds.com/b2broker-rebuilds-b2core-around-two-dashboard-views-and-a-unified-account-balance/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T09:51:10Z",
+  "summary": "B2CORE Adds Trading Journal as B2BROKER Moves New Client Features to Rebuilt Portal B2BROKER has enabled its redesigned Dashboard for every broker using the new B2CORE interface, according to its November 30 release notes . Traders can review deals, open positions, orders and…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/11/B2Broker-760x428.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "49a65a99fa72",
+  "title": "Lunaro Selects Integral to Combine Multiple Liquidity…",
+  "link": "https://financefeeds.com/lunaro-selects-integral-to-combine-multiple-liquidity-providers-in-its-middle-east-fx-offering/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T09:40:41Z",
+  "summary": "Abu Dhabi-based Lunaro Markets has selected Integral’s FX and precious metals technology to support its institutional business in the Middle East. The December 8 announcement covers pricing, liquidity aggregation, risk management, distribution and a white-label trading…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/08/moon-760x428.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "fc2a9195a53e",
+  "title": "PayModum Launches Closed-Loop ACH with RTP and FedNow…",
+  "link": "https://financefeeds.com/paymodum-closed-loop-ach-rtp-fednow-payouts/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T09:36:38Z",
+  "summary": "Bank payment technology delivers cost-efficient pay-ins and real-time payouts across 5,000+ US financial institutions. Miami, Florida — PayModum, a global payment and technology provider, today announced the launch of its closed-loop ACH solution featuring real-time payouts via…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/paymodum-closed-loop-ach-rtp-fednow-payouts-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "282446251d7f",
+  "title": "Robinhood Stock Falls 6.9% as November Crypto Volume Drops…",
+  "link": "https://financefeeds.com/robinhood-stock-falls-6-9-as-november-crypto-volume-drops-48-to-14-9-billion/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T09:26:25Z",
+  "summary": "Robinhood Markets (NASDAQ: HOOD) shares fell approximately 6.9% on December 10 after the trading platform reported November operating data showing a 48% year-over-year decline in cryptocurrency trading volume to $14.9 billion. The figures represent a continuation of weakening…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Robinhood-Tokenized-Stocks-Explained-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "081160199b7a",
+  "title": "Gresham Launches AI Platform to Streamline Data Management and Reconciliation",
+  "link": "https://www.tradersmagazine.com/featured_articles/gresham-launches-ai-platform-to-streamline-data-management-and-reconciliation/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-11T09:01:00Z",
+  "summary": "AI agents could help firms improve post-trade efficiency without compromising operational accountability.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-16.05.03.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "e90b6371f47b",
+  "title": "Broadridge Links $397bn-a-Day Repo Platform to LSEG Digital Cash",
+  "link": "https://www.leaprate.com/institutional/broadridge-links-397bn-a-day-repo-platform-to-lseg-digital-cash/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-11T08:54:22Z",
+  "summary": "Broadridge and London Stock Exchange Group will connect their tokenised repo and digital securities platforms, giving eligible clients digital cash for settlement and a route to use digital gilts as collateral. The post Broadridge Links $397bn-a-Day Repo Platform to LSEG Digital…",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3b5715c815f5",
+  "title": "FDIC Approves Final Stablecoin Rules for Supervised Banks…",
+  "link": "https://financefeeds.com/fdic-approves-final-stablecoin-rules-for-supervised-banks-under-the-genius-act/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T08:51:51Z",
+  "summary": "The Federal Deposit Insurance Corporation (FDIC) approved its final rule implementing key provisions of the GENIUS Act on December 10, 2026, establishing a regulatory pathway for banks under its supervision to enter the payment stablecoin market. The framework allows eligible…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/fdic-headquarters-washington-dc-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4c914f578f48",
+  "title": "Vitalik Buterin Says Ethereum Developers Are Accelerating…",
+  "link": "https://financefeeds.com/vitalik-buterin-says-ethereum-developers-are-accelerating-quantum-resistant-consensus-upgrades/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T08:51:45Z",
+  "summary": "Ethereum co-founder Vitalik Buterin has reportedly indicated that developers are accelerating efforts to make the blockchain's consensus layer resistant to quantum computing attacks, reflecting growing urgency surrounding the long-term security of decentralized financial…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/vitalik-Buterin-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "119373aaef19",
+  "title": "Hantec Markets adds Dynamic Leverage on MT5 for FX Majors, Gold and Silver",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/hantec-markets-adds-dynamic-leverage-on-mt5-for-fx-majors-gold-and-silver/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-11T08:47:44Z",
+  "summary": "Leverage now adjusts to the size of each position, instrument by instrument, on a tier table clients can check before they trade.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Hantec-Markets-dynamic-leverage.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "31a9f88d8a19",
+  "title": "Clear Street Named Clearing Broker for NYSE Tokenised Share Venue",
+  "link": "https://www.leaprate.com/institutional/clear-street-named-clearing-broker-for-nyse-tokenised-share-venue/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-11T08:45:38Z",
+  "summary": "Clear Street has reportedly been chosen to clear trades on NYSE Digital ATS, while Nasdaq unveiled its own tokenised-equity venue, leaving two rival blockchain settlement models awaiting US regulatory approval. The post Clear Street Named Clearing Broker for NYSE Tokenised Share…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2017/09/nyse.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "7d3890c81415",
+  "title": "Bitcoin and Ethereum ETFs Record $154 Million in…",
+  "link": "https://financefeeds.com/bitcoin-and-ethereum-etfs-record-154-million-in-preliminary-outflows-following-fed-rate-hike/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-11T08:40:28Z",
+  "summary": "US-listed spot Bitcoin and Ethereum exchange-traded funds recorded combined preliminary net withdrawals of $153.6 million on Thursday, December 10, 2026, as cryptocurrency markets experienced renewed selling pressure following the Federal Reserve's interest rate increase…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Bitcoin-ETFs-Absorb-1.9-Billion-in-Their-Best-Week-Yet-760x400.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "406dd1f963eb",
+  "title": "Nasdaq Plans Tokenized Stock Venue Latitude ATS for Q2 2027",
+  "link": "https://www.leaprate.com/institutional/nasdaq-plans-tokenized-stock-venue-latitude-ats-for-q2-2027/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-11T08:33:32Z",
+  "summary": "Nasdaq has announced Latitude ATS, a venue for tokenized shares that the issuing company controls, with BNY and Payward expected as initial settlement counterparties. Launch is planned for the second quarter of 2027, subject to regulatory approval. The post Nasdaq Plans…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2023/09/FIN-LP-Nasdaq-gets-the-SEC-green-light-for-first-AI-exchange-order-type-5137161857iStock-1219482042.jpg",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2a57e1b0d626",
+  "title": "Anthropic goes public with a $1.5 trillion starting valuation: Trade ANT with Trading Sphere",
+  "link": "https://www.financemagnates.com/thought-leadership/anthropic-goes-public-with-a-15-trillion-starting-valuation-trade-ant-with-trading-sphere/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-11T08:26:02Z",
+  "summary": "Anthropic has officially entered the public markets, marking a major milestone for the AI industry. Trading Sphere now gives traders access to the company's share-price movements through CFDs. The AI boom is facing one of its biggest public-market tests. Anthropic, the company…",
+  "image": "https://images.financemagnates.com/images/Anthropic%20goes%20public%20with%20a%20%241.5%20trillion%20starting%20valuation%3A%20Trade%20ANT%20with%20Trading%20Sphere_id_2c53eb7b-4bb3-4328-8e0b-ae7c7cad6bf5_size900.jpg",
+  "section": "deals",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f137a00552b8",
+  "title": "Hantec Markets makes leveraged trading better with Dynamic Leverage, now live on MetaTrader 5®",
+  "link": "https://www.financemagnates.com/thought-leadership/hantec-markets-makes-leveraged-trading-better-with-dynamic-leverage-now-live-on-metatrader-5/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-11T08:24:36Z",
+  "summary": "Hantec Markets, the globally regulated multi-asset broker, now offers Dynamic Leverage on MetaTrader 5® for FX Majors, Gold (XAUUSD) and Silver (XAGUSD). The volume-based model gives smaller positions the highest leverage and reduces it in tiers as a position grows, under a tier…",
+  "image": "https://images.financemagnates.com/images/Hantec%20Markets_id_1d204b6c-b1cb-49dd-a273-95e346ea21d7_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "d349b8673a13",
+  "title": "Blockchain.com receives full registration as digital assets exchange from Nigeria’s Securities and Exchange Commission",
+  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/blockchain-com-receives-full-registration-as-digital-assets-exchange-from-nigerias-securities-and-exchange-commission/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-11T08:11:19Z",
+  "summary": "BC Access (Nigeria) Limited is now a registered digital assets exchange under the Securities and Exchange Commission.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/lagos_nigeria.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ]
+ },
+ {
   "id": "82feb5018433",
   "title": "U.S. ETF Net Inflows Approach $2 Trillion",
   "link": "https://www.marketsmedia.com/united-states-etf-net-inflows-approach-2-trillion/",
@@ -15,6 +317,24 @@
   ],
   "regions": [
    "Americas"
+  ]
+ },
+ {
+  "id": "36427bc9eb68",
+  "title": "HKMA, UnionPay International to launch “FPS x UnionPay QR payment” service",
+  "link": "https://fxnewsgroup.com/forex-news/payments/hkma-unionpay-international-to-launch-fps-x-unionpay-qr-payment-service/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-11T07:56:00Z",
+  "summary": "HKMA and UnionPay International Company Limited today announced that the “FPS x UnionPay QR payment” service will be launched on 14 December.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/hong_kong.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
   ]
  },
  {
@@ -76915,307 +77235,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "feb373f2dfa4",
-  "title": "Market Brief: U.S. Producer Inflation Hits Four-Year High, Adding Pressure on the Fed",
-  "link": "https://www.advisorhub.com/morning-bell-wrapup-11-13-2026/",
-  "source": "AdvisorHub",
-  "feed": "AdvisorHub",
-  "published": "2026-11-13T14:29:12Z",
-  "summary": "Active managers who briefly looked like they might finally have their moment earlier this year are once again confronting a familiar problem",
-  "image": "https://www.advisorhub.com/wp-content/uploads/2026/04/MarketBrief.gif",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "a8842fd90c63",
-  "title": "Could Commonwealth Conversion Be a Catalyst for LPL's Business?",
-  "link": "https://www.wealthmanagement.com/ibd-news/lpl-eyes-offense-after-commonwealth-conversion",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-13T14:26:08Z",
-  "summary": "One analyst said LPL's stock is \"the most mispriced\" in his coverage area, and others expect the price will rise as LPL realizes the benefits of the Commonwealth conversion.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltcb0c8f45c986c088/67336f56ec23a15d48acb254/lplfinancialsign-new_0.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8fa7c3f9b76d",
-  "title": "New York State DFS issues new guidance regarding crypto advertising",
-  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/new-york-state-dfs-issues-new-guidance-regarding-crypto-advertising/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-13T14:09:10Z",
-  "summary": "The guidance emphasizes the Department’s expectations for accurate content, clear disclosures, and an established governance and review process.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/new_york.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "01752792d9dd",
-  "title": "Kraken parent Payward says expansion outside crypto trading helps cushion revenue decline",
-  "link": "https://www.coindesk.com/business/2026/11/13/kraken-parent-payward-says-expansion-outside-crypto-trading-helps-cushion-revenue-decline",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-13T14:02:00Z",
-  "summary": "While earnings and the company’s newly introduced financial performance measure remained below year-earlier levels, there are signs of improvement from the second quarter.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/c6a8d9e5fa0a7902d01bc64094e514fa9a1ac32b-2048x1152.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "896265a7df81",
-  "title": "Kraken parent Payward sees platform volumes up 22% in Q3 2026 to $353 billion",
-  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/kraken-parent-payward-sees-platform-volumes-up-22-in-q3-2026-to-353-billion/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-13T13:56:04Z",
-  "summary": "Payward made three changes to how it reports, so that the results are more transparent and better reflect what drives the business.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/03/Payward-Services.png",
-  "section": "deals",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "0434d46dfe6e",
-  "title": "Kalshi Says Trump Jr. Advisory Split Followed Months of…",
-  "link": "https://financefeeds.com/kalshi-says-trump-jr-advisory-split-followed-months-of-conflict-of-interest-talks/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-13T13:38:18Z",
-  "summary": "Prediction market operator Kalshi has ended its advisory agreement with Donald Trump Jr. after his venture capital firm, 1789 Capital, increased its investment in rival Polymarket, bringing an end to a relationship that began in January 2025. Kalshi confirmed the separation on…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Kalshi-Goes-Live-With-a-Product-US-Brokers-Wont-Ignore-760x428.jpg",
-  "section": "regulation",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "aa6bb2dda80a",
-  "title": "Tokenized Equities Could Transform U.S. Stock Market Structure",
-  "link": "https://www.tradersmagazine.com/featured_articles/tsv-ceo-tokenized-equities-could-transform-u-s-stock-market-structure/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-13T13:30:00Z",
-  "summary": "TSV CEO Ali Abrar outlines what the first tokenized stock trade means for equity markets.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/Futuristic-Tokenized-U.S.-Stock-Exchange-1024x683.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "07b149b4a7a1",
-  "title": "The systems banks cannot afford to keep running",
-  "link": "https://www.finextra.com/blogposting/33462/the-systems-banks-cannot-afford-to-keep-running?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-13T13:18:08Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "91bc2f1c5bd0",
-  "title": "Propellant and Tradeweb expand partnership; NYSE data on Pyth, and more",
-  "link": "https://www.waterstechnology.com/emerging-technologies/7953356/propellant-and-tradeweb-expand-partnership-nyse-data-on-pyth-and-more",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-11-13T13:13:05Z",
-  "summary": "",
-  "image": "",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "f2a9d5571107",
-  "title": "Hyundai Card launches new AI-powered credit card model",
-  "link": "https://www.finextra.com/pressarticle/111668/hyundai-card-launches-new-ai-powered-credit-card-model?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-13T13:11:00Z",
-  "summary": "Hyundai Card, a leading credit card company in South Korea, has officially unveiled PLCC 2.0 — a next-generation Private Label Credit Card (PLCC) model combining stronger rewards, exclusive cultural experiences, advanced AI-powered data science solutions, and strategic…",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "5eec6fb032b3",
-  "title": "VCG Markets Secures UAE Category One License for OTC Derivatives and Spot FX Trading",
-  "link": "https://www.financemagnates.com/forex/vcg-markets-secures-uae-category-one-license-for-otc-derivatives-and-spot-fx-trading/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-13T13:09:08Z",
-  "summary": "VCG Markets has secured a Category One license from the United Arab Emirates' Capital Market Authority, authorising its local entity to offer OTC derivatives and spot currency trading. London's trading industry is coming home! The approval comes as more international brokers…",
-  "image": "https://images.financemagnates.com/images/Screenshot%20from%20VCG%20Markets%27%20website_id_2410532e-4c73-4c90-847d-87ed012a7081_size900.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "81620b645aae",
-  "title": "PayPal partners with Workday to enhance employee financial wellbeing",
-  "link": "https://www.finextra.com/pressarticle/111667/paypal-partners-with-workday-to-enhance-employee-financial-wellbeing?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-13T13:01:00Z",
-  "summary": "PayPal today announced a partnership with Workday that lets employees of Workday customers set up PayPal Direct Deposit through Workday's Enhanced Direct Deposit (EDD) program, giving eligible U.S. employees a way to receive their pay up to two days early.",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "a5f5925d28d8",
-  "title": "LeapRate Broker Awards 2026 winners to be announced on Wednesday 18 November",
-  "link": "https://www.leaprate.com/uncategorized/leaprate-broker-awards-2026-winners-announced-18-november/",
-  "source": "LeapRate",
-  "feed": "LeapRate",
-  "published": "2026-11-13T12:43:43Z",
-  "summary": "The LeapRate Broker Awards 2026 winners will be announced on Wednesday 18 November, recognising brokers and fintech firms across the trading industry. The post LeapRate Broker Awards 2026 winners to be announced on Wednesday 18 November first appeared on LeapRate .",
-  "image": "",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "b6ab17d151f9",
-  "title": "UK Financial Services Compensation Scheme confirms £247M levy for 2026/27",
-  "link": "https://fxnewsgroup.com/forex-news/regulatory/uk-financial-services-compensation-scheme-confirms-247m-levy-for-2026-27/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-13T12:12:41Z",
-  "summary": "The UK Financial Services Compensation Scheme (FSCS) has published its latest Outlook, confirming that its levy forecast for 2026/27 remains unchanged at £247m.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/london.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "23215e182462",
-  "title": "HKEX to Accept e-HKD for After-Hours Margin from December",
-  "link": "https://www.leaprate.com/institutional/hkex-to-accept-e-hkd-for-after-hours-margin-from-december/",
-  "source": "LeapRate",
-  "feed": "LeapRate",
-  "published": "2026-11-13T11:55:17Z",
-  "summary": "HKEX will let eligible clearing participants pay after-hours derivatives margin in wholesale e-HKD, with requests accepted from 5:00 pm to 1:30 am. The post HKEX to Accept e-HKD for After-Hours Margin from December first appeared on LeapRate .",
-  "image": "",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "e161539f12c0",
-  "title": "Nvidia’s Jensen Huang steps down, interim CEO appointed as stocks plummet",
-  "link": "https://www.finextra.com/newsarticle/48756/nvidias-jensen-huang-steps-down-interim-ceo-appointed-as-stocks-plummet?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-13T11:52:00Z",
-  "summary": "Nvidia CEO Jensen Huang resigned on Thursday following reports of multiple extramarital affairs, plunging company stocks.",
-  "image": "",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
  }
 ]
