@@ -1,5 +1,42 @@
 [
  {
+  "id": "a856656d5498",
+  "title": "SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks…",
+  "link": "https://financefeeds.com/spacex-stock-jumps-4-to-144-76-after-tesla-merger-talks-end/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T19:02:30Z",
+  "summary": "SpaceX stock (NASDAQ: SPCX ) closed Friday, December 11, at $144.76, gaining $5.54, or 3.98%, from the previous session's $139.22 close. Trading volume reached approximately 218.2 million shares, about 116% above the three-month average of 101.1 million, as investors continued…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Tesla-and-SpaceX-Barrel-Toward-A-3.4-Trillion-Deal.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a1718532bfef",
+  "title": "Freedom Finance Europe Operates as Usual, Freedom Holding…",
+  "link": "https://financefeeds.com/freedom-finance-europe-operates-as-usual-freedom-holding-corp-ceo-says/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T18:25:54Z",
+  "summary": "New York, United States, December 12th, 2026, FinanceWire Freedom Holding Corp. CEO Timur Turlov confirms business continuity in Europe, outlines customer asset safeguards and expresses readiness to pursue a negotiated settlement with the SEC. December 9, 2026 — Freedom Finance…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Freedom_Holding___1797025803AsU4WEinNu-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
   "id": "d5e09dbb98f1",
   "title": "Bitcoin Mining Difficulty Falls 7.18% as Hashprice Hovers…",
   "link": "https://financefeeds.com/bitcoin-mining-difficulty-falls-7-18-as-hashprice-hovers-near-record-lows/",
@@ -77191,44 +77228,5 @@
    "Global"
   ],
   "img_checked": true
- },
- {
-  "id": "a148bec4f061",
-  "title": "Trybit Upgrades Crypto Mass Payout System to Automate Broker and Prop Trading Operations",
-  "link": "https://www.financemagnates.com/thought-leadership/trybit-upgrades-crypto-mass-payout-system-to-automate-broker-and-prop-trading-operations/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-16T09:34:21Z",
-  "summary": "November 18, 2026 — Trybit, a global crypto payment gateway with more than five years on the market, has revamped the mass payout system for prop firms, brokers and trading platforms that pay dozens or hundreds of traders and affiliates every cycle. The update re-engineers the…",
-  "image": "https://images.financemagnates.com/images/Trybit%20Upgrades%20Crypto%20Mass%20Payout%20System%20to%20Automate%20Broker%20and%20Prop%20Trading%20Operations_id_b16e1979-5489-4b4f-bd02-44f6432a6def_size900.jpeg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "c19994397ecc",
-  "title": "Live news: Bitcoin posts sixth weekly loss as tech stocks and metals slide",
-  "link": "https://www.coindesk.com/tech/2026/11/16/live-news-bitcoin-posts-sixth-weekly-loss-as-tech-stocks-and-metals-slide",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-16T09:34:18Z",
-  "summary": "Strategy and Strive fall sharply in premarket trading as a strong dollar and elevated Treasury yields add pressure on risk assets.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/6285ca18b516e7f58992440d81dd86fe7a6f6759-1000x694.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
  }
 ]
