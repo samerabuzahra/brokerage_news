@@ -1,5 +1,50 @@
 [
  {
+  "id": "e586b61134ac",
+  "title": "Kraken Parent Payward’s Reported $2 Billion FalconX Bid…",
+  "link": "https://financefeeds.com/kraken-parent-paywards-reported-2-billion-falconx-bid-failed-over-valuation/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T10:16:21Z",
+  "summary": "Payward , the parent company of cryptocurrency exchange Kraken, reportedly attempted to acquire institutional digital asset prime broker FalconX for approximately $2 billion in late 2025, but negotiations ended without an agreement over valuation. The proposed transaction would…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/07/What-Factors-Influence-Krakens-Valuation-678x428.jpg",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "513ceaa6463b",
+  "title": "China Boosts Gold Reserves: The Growing Role of Central Banks",
+  "link": "https://fxnewsgroup.com/forex-news/institutional/china-boosts-gold-reserves-the-growing-role-of-central-banks/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-12T10:12:36Z",
+  "summary": "The People’s Bank of China (PBOC) the world’s third-largest country holder of gold, behind the United States and Germany.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/China-Gold-Reserves.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "ae88c1daabe3",
   "title": "How to Read Bitcoin and Ethereum ETF Outflows to Spot…",
   "link": "https://financefeeds.com/how-to-read-bitcoin-and-ethereum-etf-outflows-to-spot-market-trends/",
@@ -77178,45 +77223,5 @@
   "regions": [
    "UK & Europe"
   ]
- },
- {
-  "id": "ca9094926f21",
-  "title": "Sky Links Capital adds ATFX/AvaTrade alum Adel Abi Hanna as Institutional Manager",
-  "link": "https://fxnewsgroup.com/forex-news/executives/sky-links-capital-adds-atfx-avatrade-alum-adel-abi-hanna-as-institutional-manager/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-16T08:31:20Z",
-  "summary": "Adel Abi Hanna joins Sky Links Capital in Dubai from ATFX, where he was Senior Manager at ATFX MENA.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/Adel-Abi-Hanna-Sky-Links-Capital.png",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "895b449e6942",
-  "title": "High-Speed Trader Graviton Now Earns More in Singapore Than in India",
-  "link": "https://www.financemagnates.com/institutional-forex/high-speed-trader-graviton-now-earns-more-in-singapore-than-in-india/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Institutional",
-  "published": "2026-11-16T08:26:00Z",
-  "summary": "Graviton Research Capital's Singapore unit nearly tripled its annual profit to $142.4 million, Bloomberg reported today (Monday). The 166% rise in the year to March 2026 came as the Indian high-frequency trading firm earned 25% less at home. That left Singapore ahead of India…",
-  "image": "https://images.financemagnates.com/images/Graviton%20profit%20by%20unit%20FY2025%20FY2026_id_171286a2-fa8a-4b78-92b3-eb13d85ae23d_size900.jpeg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
  }
 ]
