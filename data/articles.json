@@ -1,5 +1,65 @@
 [
  {
+  "id": "9db3ee3c7931",
+  "title": "FINRA Weighs Tougher Fraud Controls for $2 Trillion…",
+  "link": "https://financefeeds.com/finra-weighs-tougher-fraud-controls-for-2-trillion-brokerage-transfer-system/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T14:50:56Z",
+  "summary": "The Financial Industry Regulatory Authority (FINRA) is considering stronger protections against unauthorized brokerage account transfers as the annual settlement value of assets moving through the Automated Customer Account Transfer Service (ACATS) reaches $2.01 trillion in…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/12/FINRA-Survey-Shows-U.S.-Investors-Pulling-Back-From-Crypto-Amid-Reduced-Risk-Appetite-760x428.webp",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "7bae0c4572b0",
+  "title": "TMGM Appoints Former GODO Employee Yasemin Guney as…",
+  "link": "https://financefeeds.com/tmgm-appoints-former-godo-employee-yasemin-guney-as-regional-manager/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T13:54:33Z",
+  "summary": "Forex and contracts for difference (CFD) broker TMGM has appointed Yasemin Guney as Regional Manager, adding brokerage industry experience to its management team as the Australian-founded company continues to develop its international commercial presence.TMGM has not…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/07/TMGM-Brooklyn-Nets-sponsor-1024x407-1.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "906130cd3614",
+  "title": "6 Best AI Crypto Research Tools to Track Market Flows 2026",
+  "link": "https://financefeeds.com/6-best-ai-crypto-research-tools-to-track-market-flows-2026/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T13:37:43Z",
+  "summary": "Crypto traders now rely on on-chain data to see where capital moves before prices react. They monitor these movements to assess buying pressure, identify large-holder activity, and understand changes in market liquidity. AI-powered research tools connect blockchain datasets to…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/6-Best-AI-Crypto-Research-Tools-to-Track-Market-Flows-2026-760x428.png",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "119ea8f2a77f",
   "title": "Intel Stock $54.65: Lagged Chip Rally After 6.6% Weekly Loss",
   "link": "https://financefeeds.com/intel-intc-stock-55-saturday-week-ahead-after-6-6-percent-weekly-loss-bull-58-bear-51/",
@@ -77170,65 +77230,5 @@
    "Asia Pacific"
   ],
   "img_checked": true
- },
- {
-  "id": "2b540c4e1599",
-  "title": "MAS, Deutsche Bundesbank successfully test connectivity between their digital asset settlement solutions",
-  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/mas-deutsche-bundesbank-successfully-test-connectivity-between-their-digital-asset-settlement-solutions/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-16T09:28:58Z",
-  "summary": "The Monetary Authority of Singapore and the Deutsche Bundesbank have successfully tested connectivity between their respective digital asset settlement solutions’ test environments.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/singapore.jpg",
-  "section": "regulation",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "1715cfdf8b6d",
-  "title": "BHM Capital nine-month profit rises 11%",
-  "link": "https://www.leaprate.com/retail-fx-cfd/bhm-capital-nine-month-profit-rises-11/",
-  "source": "LeapRate",
-  "feed": "LeapRate",
-  "published": "2026-11-16T09:27:18Z",
-  "summary": "Dubai-listed broker and market maker BHM Capital reported nine-month 2026 revenue up 11.68% and net profit up 11.29%, but its release gives no third-quarter breakdown, which Finance Magnates calculates shows a slowdown. The post BHM Capital nine-month profit rises 11% first…",
-  "image": "",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "dae2d212a0c1",
-  "title": "FOREX.com launches Pre-IPO Share CFDs, expanding investment opportunities for Japanese investors",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/forex-com-launches-pre-ipo-share-cfds-expanding-investment-opportunities-for-japanese-investors/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-16T09:19:39Z",
-  "summary": "FOREX.com today announced the launch of Japan’s first Pre-IPO Share CFDs, marking a significant expansion of access to global investment opportunities for Japanese investors.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/tokyo_japan.jpg",
-  "section": "markets",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
  }
 ]
