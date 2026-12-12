@@ -1,5 +1,26 @@
 [
  {
+  "id": "d5e09dbb98f1",
+  "title": "Bitcoin Mining Difficulty Falls 7.18% as Hashprice Hovers…",
+  "link": "https://financefeeds.com/bitcoin-mining-difficulty-falls-7-18-as-hashprice-hovers-near-record-lows/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T16:54:04Z",
+  "summary": "Bitcoin's mining difficulty declined approximately 7.18% on December 12, 2026, providing some financial relief to miners after revenue per unit of computing power fell to historically low levels. The adjustment occurred at block 979,776 at 07:16 UTC, reducing network difficulty…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/bitcoin-btc-price-prediction-98000-bull-60000-bear-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "9db3ee3c7931",
   "title": "FINRA Weighs Tougher Fraud Controls for $2 Trillion…",
   "link": "https://financefeeds.com/finra-weighs-tougher-fraud-controls-for-2-trillion-brokerage-transfer-system/",
@@ -77209,26 +77230,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "942ba41f9bb8",
-  "title": "New Zealand Markets Watchdog Loses Deputy Chairman, Its Third Top Departure of 2026",
-  "link": "https://www.financemagnates.com/executives/moves/new-zealand-markets-watchdog-loses-deputy-chairman-its-third-top-departure-of-2026/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Executives",
-  "published": "2026-11-16T09:33:03Z",
-  "summary": "Steven Bardy, deputy chairman of New Zealand's Financial Markets Authority (FMA), will leave the regulator's board this week, the FMA said today (Monday). He is the third senior figure to go this year, after the chairman and the chief executive. Craig Stobo resigned as chairman…",
-  "image": "https://images.financemagnates.com/images/Executive%20Moves%20FMA%20leadership%20departures_id_b6a70bee-c750-49df-b68f-a29628626966_size900.jpeg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
  }
 ]
