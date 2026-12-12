@@ -1,5 +1,24 @@
 [
  {
+  "id": "2401c75249d9",
+  "title": "AVGO Stock Rises 8.7% to $350.80, Extending Four-Day…",
+  "link": "https://financefeeds.com/avgo-stock-rises-8-7-to-350-80-extending-four-day-winning-streak/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T20:47:39Z",
+  "summary": "Broadcom (NASDAQ: AVGO) stock jumped 8.72% to $350.80 on Friday, December 11, extending its winning streak to four consecutive sessions as the semiconductor company led a broader recovery in chip stocks following its fiscal fourth-quarter results. The shares added $28.14…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/broadcom-avgo-stock-price-prediction-465-bull-280-bear-signage-0919-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "a856656d5498",
   "title": "SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks…",
   "link": "https://financefeeds.com/spacex-stock-jumps-4-to-144-76-after-tesla-merger-talks-end/",
@@ -77204,28 +77223,6 @@
   ],
   "regions": [
    "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "39d8c024e292",
-  "title": "Trade Tech Solutions adds perpetuals to its prop firm technology following prediction markets launch",
-  "link": "https://www.financemagnates.com/thought-leadership/trade-tech-solutions-adds-perpetuals-to-its-prop-firm-technology-following-prediction-markets-launch/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-16T09:38:11Z",
-  "summary": "Trade Tech Solutions has expanded its prop firm technology to cover perpetuals, following the launch of its prediction markets trading infrastructure in May. The perpetuals offering, which went live in October, lets operators launch a perpetuals prop firm in as little as 25…",
-  "image": "https://images.financemagnates.com/images/Trade%20Tech%20Solutions_id_72a7e87c-367e-48a4-87cd-8a65b046d482_size900.jpg",
-  "section": "tech",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
   ],
   "img_checked": true
  }
