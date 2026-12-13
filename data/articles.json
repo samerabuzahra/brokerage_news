@@ -1,5 +1,25 @@
 [
  {
+  "id": "2b4f9b93ddbf",
+  "title": "Bitcoin ETFs Draw $571 Million, Ending Six-Week Outflow…",
+  "link": "https://financefeeds.com/bitcoin-etfs-draw-571-million-ending-six-week-outflow-streak/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T14:38:46Z",
+  "summary": "US spot Bitcoin exchange-traded funds recorded approximately $570.9 million in net inflows during the week ending December 11, 2026, breaking a six-week redemption streak that drained $7.78 billion from the investment products. Fidelity’s Wise Origin Bitcoin Fund (FBTC)…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Bitcoin-ETFs-Quietly-Absorb-Nearly-1-Billion-in-Days-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "5c266a2aab11",
   "title": "Intel Stock $54.65: 62% Below High Before Micron Week",
   "link": "https://financefeeds.com/intel-intc-stock-55-sunday-62-percent-below-52-week-high-bull-60-bear-51/",
@@ -77212,24 +77232,5 @@
    "Americas",
    "Asia Pacific"
   ]
- },
- {
-  "id": "0acf7d0af5b0",
-  "title": "Iress unveils new AI-enabled capabilities in Xplan",
-  "link": "https://www.finextra.com/pressarticle/111672/iress-unveils-new-ai-enabled-capabilities-in-xplan?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-16T11:29:00Z",
-  "summary": "Financial technology company Iress has unveiled the latest developments from its ongoing investment in its Xplan wealth management platform, with a series of enhancements designed to transform the advice experience. Combining an improved user experience, smarter workflows and…",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
  }
 ]
