@@ -1,5 +1,24 @@
 [
  {
+  "id": "9044e598e7b1",
+  "title": "Hylo Offers 10% Bounty After $9.86 Million Solana DeFi…",
+  "link": "https://financefeeds.com/hylo-offers-10-bounty-after-9-86-million-solana-defi-exploit/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T16:03:01Z",
+  "summary": "Solana-based decentralized finance protocol Hylo has offered a 10% bounty to an attacker responsible for approximately $9.86 million in losses from its hyUSD Earn Pool, requesting the return of 90% of the stolen funds within 48 hours. The protocol remained suspended on December…",
+  "image": "https://financefeeds.com/wp-content/uploads/2025/11/phone-hackers-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "2b4f9b93ddbf",
   "title": "Bitcoin ETFs Draw $571 Million, Ending Six-Week Outflow…",
   "link": "https://financefeeds.com/bitcoin-etfs-draw-571-million-ending-six-week-outflow-streak/",
@@ -77211,26 +77230,5 @@
    "UK & Europe"
   ],
   "img_checked": true
- },
- {
-  "id": "0dc34ae0fc16",
-  "title": "DBS and JPMorgan’s Kinexys Launch 24/7 Transfers of…",
-  "link": "https://financefeeds.com/dbs-jpmorgan-tokenized-deposits-us-singapore/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-16T11:30:41Z",
-  "summary": "DBS and Kinexys by J.P. Morgan have launched a link that lets institutional clients move US dollar tokenized deposits between US and Singapore accounts around the clock, including weekends, DBS said on 16 November . The transfers run between DBS Token Services and Kinexys’…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/05/JPM-Crypto-Initiatives-How-JPMorgan-Is-Building-Blockchain-760x428.png",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
  }
 ]
