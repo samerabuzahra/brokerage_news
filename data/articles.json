@@ -1,5 +1,44 @@
 [
  {
+  "id": "236f4c6a8e4a",
+  "title": "Meta Stock Jumps 5.85% After JPMorgan Names It a Top 2027…",
+  "link": "https://financefeeds.com/meta-stock-jumps-5-85-after-jpmorgan-names-it-a-top-2027-internet-pick/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T00:28:41Z",
+  "summary": "Meta Platforms (NASDAQ: META) shares jumped 5.85% on Friday, December 11, closing at $687.34 after JPMorgan named the company one of its three leading internet stock picks for 2027. The $38 gain made Meta one of the strongest performers among large-cap technology stocks…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/meta-hq-menlo-park-2023-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "f8ef8340af3d",
+  "title": "MSTR Stock Falls 6.5% to $60.16, Down 44% in a Month",
+  "link": "https://financefeeds.com/mstr-stock-falls-6-5-to-60-16-down-44-in-a-month/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-12T23:40:36Z",
+  "summary": "Strategy (NASDAQ: MSTR ), formerly MicroStrategy, fell 6.48% on Friday to close at $60.16, extending a sharp decline that has erased approximately 44% of its market value over the past month. The selloff came as the S&P 500 advanced, leaving the Bitcoin treasury company's shares…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/strategy-inc-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "2401c75249d9",
   "title": "AVGO Stock Rises 8.7% to $350.80, Extending Four-Day…",
   "link": "https://financefeeds.com/avgo-stock-rises-8-7-to-350-80-extending-four-day-winning-streak/",
@@ -77188,42 +77227,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "4c016b13eabb",
-  "title": "STARPRIME Adds HedgX’s 24/7 Dealing Support as Brokers…",
-  "link": "https://financefeeds.com/starprime-adds-hedgxs-24-7-dealing-support-as-brokers-focus-on-flow-economics/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-16T09:59:01Z",
-  "summary": "STARPRIME is adding outsourced dealing, real-time risk intelligence and trading-flow surveillance to its institutional liquidity offering through a collaboration with HedgX . The arrangement gives broker clients access to dealing expertise and MT5 server-side technology while…",
-  "image": "https://financefeeds.com/wp-content/uploads/2015/11/clock-scaled.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "a8961073ea8f",
-  "title": "IG reportedly closing Paris, Madrid and Milan offices",
-  "link": "https://www.leaprate.com/retail-fx-cfd/ig-reportedly-closing-paris-madrid-and-milan-offices/",
-  "source": "LeapRate",
-  "feed": "LeapRate",
-  "published": "2026-11-16T09:41:20Z",
-  "summary": "IG Group is reportedly closing its offices in Paris, Madrid and Milan, cutting dozens of jobs, as it consolidates Europe into fewer hubs. Which hub will serve France, Spain and Italy is not yet known. The post IG reportedly closing Paris, Madrid and Milan offices first appeared…",
-  "image": "",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
  }
 ]
