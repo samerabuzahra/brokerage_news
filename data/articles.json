@@ -1,5 +1,26 @@
 [
  {
+  "id": "b4cb9225fb5e",
+  "title": "5 Ways Kenya’s New Crypto Tax Rules Change How…",
+  "link": "https://financefeeds.com/5-ways-kenyas-new-crypto-tax-rules-change-how-platforms-track-user-transactions/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T21:58:11Z",
+  "summary": "Under the new regulations the Kenya Revenue Authority (KRA) published on November 25, 2026, crypto platforms must collect tax residency self-certifications from new customers and existing users during a 12-month transition period. The proposed Crypto-Asset Reporting Framework…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/01/Kenya-Crypto-Wallet-Adoption.webp",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ]
+ },
+ {
   "id": "6db886546fef",
   "title": "Bitcoin Price Week Ahead: BTC Near $47,600 Before ECB, BoJ",
   "link": "https://financefeeds.com/bitcoin-price-week-ahead-btc-near-47600-before-ecb-boj/",
@@ -77218,24 +77239,6 @@
   ],
   "regions": [
    "UK & Europe"
-  ]
- },
- {
-  "id": "2fa196cb8d26",
-  "title": "Why UHNW clients are rethinking inheritance before death",
-  "link": "https://www.investmentnews.com/retirement-planning/why-uhnw-clients-are-rethinking-inheritance-before-death/269017",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-16T11:37:00Z",
-  "summary": "Kate Maier of Wealth Enhancement explains why UHNW clients aren’t waiting until death to give.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/stev_639303820704484039.png",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
   ]
  }
 ]
