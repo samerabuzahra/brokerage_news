@@ -1,5 +1,107 @@
 [
  {
+  "id": "5c266a2aab11",
+  "title": "Intel Stock $54.65: 62% Below High Before Micron Week",
+  "link": "https://financefeeds.com/intel-intc-stock-55-sunday-62-percent-below-52-week-high-bull-60-bear-51/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T13:15:58Z",
+  "summary": "Updated 13 December 2026. Intel (NASDAQ: INTC) last closed at $54.65 on Friday 11 December, up 2.57 percent, but down 6.6 percent on the week (StockAnalysis). That leaves it about 62 percent below its 52-week high of $142.35 and still well above the 52-week low of $34.95 (CNBC)…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-santa-clara-cube-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e8c3a5ec17d5",
+  "title": "S&P 500 7,066: 29 Points Above the Correction Line",
+  "link": "https://financefeeds.com/s-p-500-7066-sunday-29-points-above-correction-line-bull-7287-bear-6910/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T13:15:41Z",
+  "summary": "Updated 13 December 2026. The S&P 500 last closed at 7,066.17 on Friday 11 December, up 0.28 percent on the day and down 3.16 percent on the week, its second weekly loss in a row (Yahoo Finance). That is 29 points above 7,037 , the level that marks a 10 percent fall from the 6…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-trading-floor-us500-cfd-spreads-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "ad1b3edece07",
+  "title": "Sandisk Stock $85.59: Week Ahead of Micron’s Results",
+  "link": "https://financefeeds.com/sandisk-sndk-stock-86-sunday-week-ahead-of-micron-results-bull-102-bear-74/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T13:15:24Z",
+  "summary": "Updated 13 December 2026. Sandisk (NASDAQ: SNDK) last closed at $85.59 on Friday 11 December, up 0.19 percent, after a week in which it lost 16.5 percent (StockAnalysis). Micron reports after the close on Thursday 17 December , the first hard read on memory pricing since…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/sandisk-sndk-stock-price-prediction-2520-bull-1240-bear-nand-0919-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "0613f406efc1",
+  "title": "Oracle Stock $97.18: Options Price a 15% Q2 Results Move",
+  "link": "https://financefeeds.com/oracle-orcl-stock-97-sunday-options-price-15-percent-q2-results-move-bull-104-bear-92/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T13:15:06Z",
+  "summary": "Updated 13 December 2026. Oracle (NYSE: ORCL) last closed at $97.18 on Friday 11 December, up 0.43 percent, and was quoted at $98.35 after hours (StockAnalysis). Fiscal Q2 2027 results come after the close on Monday 14 December , one regular session from now. Verdict: options…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/oracle-san-jose-wordmark-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "650ab0173136",
+  "title": "Scaramucci Warns Bitcoin Could Fall Into the Low $30,000s",
+  "link": "https://financefeeds.com/scaramucci-warns-bitcoin-could-fall-into-the-low-30000s/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T13:10:48Z",
+  "summary": "SkyBridge Capital founder and managing partner Anthony Scaramucci warned on December 11 that Bitcoin could decline into the low $30,000 range if selling pressure develops into full market capitulation. His comments come as the cryptocurrency trades near $47,500, approximately…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Bitcoin-Tests-50000-760x428.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "9ebcaad646f6",
   "title": "Gold Price Outlook 2027: Can Central-Bank Demand Fuel Another Rally?",
   "link": "https://fxnewsgroup.com/forex-news/institutional/gold-price-outlook-2027-can-central-bank-demand-fuel-another-rally/",
@@ -77127,108 +77229,6 @@
   ],
   "regions": [
    "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "77bf5992c08f",
-  "title": "University of Economics in Katowice joins TradingView educational partner program",
-  "link": "https://fxnewsgroup.com/forex-news/platforms/university-of-economics-in-katowice-joins-tradingview-educational-partner-program/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-16T11:26:43Z",
-  "summary": "TradingView announced today it is partnering with the University of Economics in Katowice to advance financial education further.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/university-of-economics-in-katowice-tradingview.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "27c5b661d139",
-  "title": "96% of European ETF Issuers Expect More Derivatives Use,…",
-  "link": "https://financefeeds.com/96-of-european-etf-issuers-expect-more-derivatives-use-but-84-hit-swap-barriers/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-16T11:26:03Z",
-  "summary": "European ETF and ETP issuers expect derivatives to play a larger role in their products, but counterparty availability is already shaping which strategies reach investors. A study by Acuiti in partnership with Marex , based on a survey and interviews with 30 European issuers…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/etf.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ]
- },
- {
-  "id": "0a4f62687102",
-  "title": "Cipher Digital stock prediction: $8.88 bull, $2.80 bear",
-  "link": "https://financefeeds.com/cipher-digital-stock-prediction-6-86-bull-8-88-bear-2-80/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-16T11:25:05Z",
-  "summary": "Cipher Digital is not a finished artificial-intelligence landlord. The contract book is large, and the rent booked so far is not. Cipher Digital Inc., Cipher Mining Inc. until February 2026, closed at $6.86 on Friday 13 November 2026 on NASDAQ-GS. The path used here is a bull…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/cipher-digital-wordmark-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "356e847a9d26",
-  "title": "Sokin announces UAE expansion following license approval from Dubai Financial Services Authority",
-  "link": "https://www.finextra.com/pressarticle/111671/sokin-announces-uae-expansion-following-license-approval-from-dubai-financial-services-authority?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-16T11:23:00Z",
-  "summary": "Sokin, the financial infrastructure global business runs on, today announced its UAE expansion following license approval from the Dubai Financial Services Authority (DFSA). Businesses can now receive dirhams into a Sokin AED account, while platform partners gain embedded local…",
-  "image": "",
-  "section": "regulation",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "f1e250bb4574",
-  "title": "African cryptocurrency platform Luno calls for stronger financial connectivity",
-  "link": "https://www.finextra.com/pressarticle/111670/african-cryptocurrency-platform-luno-calls-for-stronger-financial-connectivity?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-16T11:20:00Z",
-  "summary": "Luno, the global cryptocurrency platform founded in Africa, has called for stronger financial connectivity across African markets, highlighting the need for greater regulatory collaboration, currency interoperability and more efficient settlement infrastructure to address…",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Middle East & Africa"
   ],
   "img_checked": true
  }
