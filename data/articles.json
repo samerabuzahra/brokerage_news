@@ -1,5 +1,68 @@
 [
  {
+  "id": "6db886546fef",
+  "title": "Bitcoin Price Week Ahead: BTC Near $47,600 Before ECB, BoJ",
+  "link": "https://financefeeds.com/bitcoin-price-week-ahead-btc-near-47600-before-ecb-boj/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T19:16:20Z",
+  "summary": "Bitcoin price traded near $47,600 on Sunday, December 13, after retreating from an early-session advance toward $48,700, as investors prepared for another week of central bank decisions following the Federal Reserve's December 9 interest rate increase. BTC was quoted around…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Bitcoin-Tests-50000-760x428.webp",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "8e2f266c6754",
+  "title": "Tesla Stock Down 15.6% in December After SpaceX Merger…",
+  "link": "https://financefeeds.com/tesla-stock-down-15-6-in-december-after-spacex-merger-talks-end/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T17:46:01Z",
+  "summary": "Tesla stock (NASDAQ: TSLA) closed Friday, December 11, at $349.17, down 15.6% from its November 30 closing price of $413.73, as investors continued reassessing the electric-vehicle maker following the collapse of its proposed merger with SpaceX. The shares recovered 0.37% on…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Tesla-and-SpaceX-Barrel-Toward-A-3.4-Trillion-Deal.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4b68d80b370e",
+  "title": "What Is ERC-2981? How NFT Royalty Information Works",
+  "link": "https://financefeeds.com/what-is-erc-2981-how-nft-royalty-information-work/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-13T17:31:12Z",
+  "summary": "Non-fungible tokens (NFTs) introduced a new way for artists, musicians, digital creators, and collectors to own and trade digital assets. However, the ability to earn from an NFT often extended beyond its initial sale, as creators sought compensation whenever their work changed…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gemini_Generated_Image_u0pv5qu0pv5qu0pv-760x428.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "9044e598e7b1",
   "title": "Hylo Offers 10% Bounty After $9.86 Million Solana DeFi…",
   "link": "https://financefeeds.com/hylo-offers-10-bounty-after-9-86-million-solana-defi-exploit/",
@@ -77174,61 +77237,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "130b7930933b",
-  "title": "Institutional investors rethink alternatives amid liquidity crunch",
-  "link": "https://www.investmentnews.com/alternatives/institutional-investors-rethink-alternatives-amid-liquidity-crunch/269021",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-16T11:37:00Z",
-  "summary": "A Goldman Sachs survey of 225 limited partners finds conviction holding in private markets even as sluggish distributions constrain new deployment.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/jean_638899051364205847.png",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "51a07fc0fa4c",
-  "title": "Anthropic IPO opens retail access to AI at scale",
-  "link": "https://www.investmentnews.com/equities/anthropic-ipo-opens-retail-access-to-ai-at-scale/269016",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-16T11:31:00Z",
-  "summary": "Advisors weigh how to position clients as the Claude maker brings frontier AI to individual investors for the first time.",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/stev_639159355292667857.png",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "42aa8f4fc3df",
-  "title": "Elev8 Wins Global Best Trading Environment 2026 at Finance Magnates Awards",
-  "link": "https://www.financemagnates.com/thought-leadership/elev8-wins-global-best-trading-environment-2026-at-finance-magnates-awards/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-16T11:30:50Z",
-  "summary": "Elev8 , an international online broker, has been named Global Best Trading Environment 2026 at the Finance Magnates Awards 2026 , held on 6 November in Limassol, Cyprus. The recognition highlights Elev8's commitment to providing a comprehensive trading experience, combining…",
-  "image": "https://images.financemagnates.com/images/Elev8%20Wins%20Global%20Best%20Trading%20Environment%202026%20at%20Finance%20Magnates%20Awards_id_96e33294-6957-4dc9-b69c-379fd8467f6b_size900.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
  }
 ]
