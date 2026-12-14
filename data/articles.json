@@ -1,5 +1,63 @@
 [
  {
+  "id": "60c0d5690661",
+  "title": "Anthropic CEO Dario Amodei Says Company Still Does Not…",
+  "link": "https://financefeeds.com/anthropic-ceo-dario-amodei-says-company-still-does-not-fully-understand-how-its-ai-models-work/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-14T05:46:06Z",
+  "summary": "Anthropic CEO Dario Amodei has reportedly acknowledged that the company still does not fully understand the internal mechanisms through which its artificial intelligence models generate responses and develop complex capabilities, highlighting a fundamental challenge facing the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/dario-amodei-anthropic-ceo-760x428.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "0c41915aa9a6",
+  "title": "Bitcoin Approaches Next Halving With Just 70,000 Blocks…",
+  "link": "https://financefeeds.com/bitcoin-approaches-next-halving-with-just-70000-blocks-remaining/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-14T05:44:31Z",
+  "summary": "Bitcoin is approaching its fifth halving event, with approximately 70,000 blocks reportedly remaining before the cryptocurrency's next scheduled reduction in mining rewards. The upcoming halving will occur at block height 1,050,000, reducing the amount of newly issued Bitcoin…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/Does-Adblock-Stop-Crypto-Mining-Scripts.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8ca9244e72b8",
+  "title": "Five Questions Brokers Should Ask Before Adding Prediction Markets",
+  "link": "https://www.tradersmagazine.com/am/five-questions-brokers-should-ask-before-adding-prediction-markets/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-14T05:30:00Z",
+  "summary": "By Leon Okun, Co-Founder & CEO, Plaee",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/0a771c80-57c3-4541-964d-9b73d20f67e5.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "d8882110b195",
   "title": "BlackRock builds AI platform to turn documents into data",
   "link": "https://www.waterstechnology.com/data-management/7953420/blackrock-builds-ai-platform-to-turn-documents-into-data",
@@ -77170,61 +77228,5 @@
    "UK & Europe"
   ],
   "img_checked": true
- },
- {
-  "id": "2ce5d0719989",
-  "title": "UK Invoice Payment Terms: What the 60-Day Cap Changes for Finance",
-  "link": "https://www.finextra.com/blogposting/33479/uk-invoice-payment-terms-what-the-60-day-cap-changes-for-finance?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-16T12:05:37Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "02b2e3e8362b",
-  "title": "The Quantum Era Approaches Financial Markets",
-  "link": "https://www.financemagnates.com/forex/regulation/the-quantum-era-approaches-financial-markets/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-16T12:00:00Z",
-  "summary": "Quantum computing is moving onto the agenda of financial regulators. On 5 November 2026, the UK's Financial Conduct Authority (FCA) announced the creation of a Quantum Experimentation Group, which will explore how quantum technologies could help financial institutions detect…",
-  "image": "https://images.financemagnates.com/images/Quantum%20computing_id_886f626c-ae02-4ee0-8560-34644c3f1316_size900.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "e9e446e8154f",
-  "title": "Investment scams drain $27.5m from seniors as Las Vegas tops fraud index",
-  "link": "https://www.investmentnews.com/practice-management/investment-scams-drain-275m-from-seniors-as-las-vegas-tops-fraud-index/269018",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-16T12:00:00Z",
-  "summary": "Senior clients face a mounting financial threat, with investment fraud causing the most damage of any scam category in 2026.",
-  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2020/04/OldManScam.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
  }
 ]
