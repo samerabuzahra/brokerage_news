@@ -1,5 +1,66 @@
 [
  {
+  "id": "5ac1f9840de8",
+  "title": "When Comms Went Dark: The Recordkeeping Risk Behind Microsoft's 74-Country Outage",
+  "link": "https://www.financemagnates.com/forex/when-email-went-dark-the-recordkeeping-risk-behind-microsofts-74-country-outage/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-17T05:00:00Z",
+  "summary": "Shortly after 11 a.m. ET on Thursday, November 12, a latent software defect in the network gateways in front of Microsoft’s Exchange Online knocked the company’s cloud email service offline, taking Teams and other Microsoft 365 services with it. Within the hour, users in 74…",
+  "image": "https://images.financemagnates.com/images/microsoft_id_c470dec3-3296-4711-b7d1-e0e59cacf279_size900.jpeg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "abecf15b547c",
+  "title": "French asset manager taps Confluence risk API for structured products",
+  "link": "https://www.waterstechnology.com/trading-tech/7953411/french-asset-manager-taps-confluence-risk-api-for-structured-products",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-17T02:56:21Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3b3fbcd6ab84",
+  "title": "Fidelity referral change may end RIA growth 'heyday,' recruiter says",
+  "link": "https://www.investmentnews.com/ria-news/fidelity-referral-change-may-end-ria-growth-heyday-recruiter-says/269531",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-17T01:40:36Z",
+  "summary": "As Fidelity swaps up-front WAS referral pay for a trail commission, Windward Recruiting's Chris Bisenius doubts RIAs will see $300M–$500M annual hauls again",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/andr_639330567414241750.jpeg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "aaa2b16ef35c",
   "title": "Turning intelligence into action: AI-driven fraud prevention in the age of agentic commerce",
   "link": "https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -1537,6 +1598,24 @@
   "regions": [
    "Americas",
    "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "1adfa8dc2e76",
+  "title": "Tax Strategy: Prospects for tax legislation in 2027",
+  "link": "https://www.financial-planning.com/opinion/tax-strategy-prospects-for-tax-legislation-in-2027",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-16T14:00:00Z",
+  "summary": "2027 promises to be a difficult year for major tax legislation. With the Democrats in control of Congress and Republicans in control of the executive branch, it may be difficult to pass tax legislation without bipartisan support.",
+  "image": "https://www.accountingtoday.com/wp-content/uploads/sites/5/2018/04/congress-fotolia.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
   ]
  },
  {
@@ -77027,78 +77106,5 @@
   "regions": [
    "Americas"
   ]
- },
- {
-  "id": "20e8c03cce6e",
-  "title": "VS Markets Receives CySEC Authorisation Under MiCA, Expanding into Regulated Crypto-Asset Services",
-  "link": "https://www.financemagnates.com/thought-leadership/vs-markets-receives-cysec-authorisation-under-mica-expanding-into-regulated-crypto-asset-services/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-18T13:56:05Z",
-  "summary": "VS Markets Ltd (VS Markets) has received authorisation from the Cyprus Securities and Exchange Commission (CySEC) to provide crypto-asset services under Regulation (EU) 2023/1114 on Markets in Crypto-Assets (MiCA). [Licence Number: 434/23] The authorisation allows VS Markets to…",
-  "image": "https://images.financemagnates.com/images/VS%20Markets%20gains%20CySEC%20MiCA%20crypto-asset%20authorization._id_c212d42f-67f5-4504-9146-f23357f31f9d_size900.jpeg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "72c84106010d",
-  "title": "Miden and Visa partner on commercial card issuing for African businesses",
-  "link": "https://www.finextra.com/pressarticle/111717/miden-and-visa-partner-on-commercial-card-issuing-for-african-businesses?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-18T13:55:00Z",
-  "summary": "Miden, an enterprise payment infrastructure provider, has announced a collaboration with Visa, a global leader in digital payments, aimed at expanding digital commercial payment capabilities for mid to large sized African businesses.",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "ee30c99bc2ee",
-  "title": "Nomupay joins Amazon Web Services marketplace",
-  "link": "https://www.finextra.com/pressarticle/111716/nomupay-joins-amazon-web-services-marketplace?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-18T13:54:00Z",
-  "summary": "Nomupay, the global fintech that offers a unified end-to-end payments platform through a single integration, announced today that it has joined the Amazon Web Services (AWS) Independent Software Vendor (ISV) Accelerate Program, a co-sell program for AWS Partners that provides…",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "c047839bcfcc",
-  "title": "The Intersection of Autonomous AI Agents, Enterprise Liability, and Insurance Underwriting",
-  "link": "https://www.finextra.com/blogposting/33503/the-intersection-of-autonomous-ai-agents-enterprise-liability-and-insurance-underwriting?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-18T13:48:29Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
  }
 ]
