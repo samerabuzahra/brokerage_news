@@ -1,5 +1,23 @@
 [
  {
+  "id": "fbe4e065cbf3",
+  "title": "New Jersey brokers win reprieve from independent contractor law",
+  "link": "https://www.financial-planning.com/news/new-jersey-brokers-win-reprieve-from-independent-contractor-law",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-18T23:32:21Z",
+  "summary": "The state’s plans to apply a strict “ABC” employment test to financial services had many brokers worried about losing their status as independent contractors. Lawmakers this week passed a bill granting the industry an exemption.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/451211423.jpg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "c9e2189b92ce",
   "title": "Aave Weighs $53 Million Treasury Contribution to Clear…",
   "link": "https://financefeeds.com/aave-weighs-53-million-treasury-contribution-to-clear-ethereum-bad-debt/",
@@ -77034,27 +77052,5 @@
    "Americas"
   ],
   "img_checked": true
- },
- {
-  "id": "f1e0098a50e3",
-  "title": "Anthropic (ANT) Closes Debut at $97.17: Bull $115, Bear $83",
-  "link": "https://financefeeds.com/anthropic-ant-stock-closes-debut-97-17-price-prediction/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-19T21:03:07Z",
-  "summary": "Anthropic (ANT) stock closed its first day on the Nasdaq at $97.17 , up 17.1% on the $83 IPO price, according to Nasdaq . That headline gain hides the real story of the session: the shares opened at $111.50, touched $115.10 and then gave back 12.9% from the first trade by the…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/anthropic-nasdaq-opening-bell-ant-ipo-760x428.jpg",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
  }
 ]
