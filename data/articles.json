@@ -1,5 +1,109 @@
 [
  {
+  "id": "1b19d12145dc",
+  "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike…",
+  "link": "https://financefeeds.com/gold-price-today-gold-ends-week-near-3658-as-fed-hike-bets-threaten-christmas-recovery/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-19T20:54:08Z",
+  "summary": "The gold price enters Christmas week under renewed pressure after recording its second consecutive weekly decline, as expectations of further Federal Reserve interest rate increases, elevated US Treasury yields and monetary tightening in Japan and Europe weaken demand for…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/gold-ingots-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "550454bb2d36",
+  "title": "Apple Stock Up 2.75% to $337.76 on 146 Million Shares, Two…",
+  "link": "https://financefeeds.com/apple-stock-up-2-75-to-337-76-on-146-million-shares-two-days-after-a-sixth-straight-loss/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-19T19:02:40Z",
+  "summary": "Apple stock (NASDAQ: AAPL) closed at $337.76 on Friday, December 18, gaining 2.75% in its second consecutive positive session following a six-day losing streak. Approximately 146.2 million shares changed hands, nearly 3.4 times the stock's average daily trading volume of 43.17…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Apple-Stock-Bleeds-for-a-Sixth-Day-as-Chips-Surge-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "726873d7d568",
+  "title": "Broadcom Stock at $391 Goes Ex-Dividend Monday: The $0.72…",
+  "link": "https://financefeeds.com/broadcom-stock-at-391-goes-ex-dividend-monday-the-0-72-payout-after-musks-spacex-chip-denial/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-19T18:05:44Z",
+  "summary": "Broadcom stock (NASDAQ: AVGO) closed at $391.05 on Friday, December 18, rising 0.51% after recovering from early losses as investors weighed Elon Musk's denial of a reported SpaceX chip partnership and fresh concerns about profitability across the artificial intelligence…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/SpaceX-Broadcom-760x428.png",
+  "section": "deals",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "501babf48af1",
+  "title": "SEC Plan Would Leave Bitcoin at U.S. Brokers Outside Investor Protection Law",
+  "link": "https://www.financemagnates.com/cryptocurrency/regulation/sec-plan-would-leave-bitcoin-at-us-brokers-outside-investor-protection-law/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Crypto",
+  "published": "2026-12-19T17:26:00Z",
+  "summary": "Bitcoin at U.S. brokers would fall outside the Securities Investor Protection Act (SIPA) under a Securities and Exchange Commission (SEC) proposal. The lost cover matters less than who keeps the coins if a broker fails, FM Intelligence analysis published today (Thursday) shows…",
+  "image": "https://images.financemagnates.com/images/SIPC%20fund%20share%20of%20customer%20recoveries_id_114281d2-0975-4241-aeba-16a8dc13dbdf_size900.jpeg",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "80f99a5dc7e7",
+  "title": "Amazon Stock and Nvidia’s 364-Day Payment Terms: What…",
+  "link": "https://financefeeds.com/amazon-stock-and-nvidias-364-day-payment-terms-what-the-ft-report-says-about-ai-chip-buying/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-19T17:08:42Z",
+  "summary": "Amazon stock (NASDAQ: AMZN) closed at $264.38 on Friday, December 18, gaining 1.91% and extending its weekly advance to 4.75%, as investors continued to assess the financial implications of the company's artificial intelligence infrastructure expansion. Among the developments…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/aws-sign-houston-office-760x428.jpg",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "87190139db3d",
   "title": "France Drops Stablecoin Swap Tax and Crypto Exit Tax From…",
   "link": "https://financefeeds.com/france-drops-stablecoin-swap-tax-and-crypto-exit-tax-from-2027-budget/",
@@ -76977,104 +77081,6 @@
   ],
   "regions": [
    "UK & Europe"
-  ]
- },
- {
-  "id": "839c60b79204",
-  "title": "Hantec Markets opens weekend gold trading on MT5 with new XAUUSD247 instrument",
-  "link": "https://www.financemagnates.com/thought-leadership/hantec-markets-opens-weekend-gold-trading-on-mt5-with-new-xauusd247-instrument/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-20T07:07:22Z",
-  "summary": "Hantec Markets, the globally regulated multi-asset CFD broker and part of the Hantec Group, today announced the launch of XAUUSD247 , a new gold CFD that can be traded seven days a week, including weekends, on MT5. The instrument lets clients respond to market-moving news when…",
-  "image": "https://images.financemagnates.com/images/Hantec%20Markets%20launches%20XAUUSD247%20for%2024-7%20weekend%20gold%20trading%20on%20MT5._id_f8e1e8b9-d084-4741-a0ca-4e6899d3e619_size900.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "6e4e015442de",
-  "title": "At What Point Does a Trading Track Record Become Luck Rather Than Judgement?",
-  "link": "https://www.tradersmagazine.com/am/at-what-point-does-a-trading-track-record-become-luck-rather-than-judgement/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-20T07:00:00Z",
-  "summary": "By Didier Essemini, CEO, YCM Invest.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/Didier-Essemini-CEO-YCM-Invest.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "fdc1853dc080",
-  "title": "Anthropic (ANT) Stock $97.17: Day Two After a 17% Debut",
-  "link": "https://financefeeds.com/anthropic-ant-stock-97-17-friday-day-two-after-17-percent-debut-bull-111-bear-83/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-20T06:50:12Z",
-  "summary": "Updated 20 November 2026, 07:00 GMT. Anthropic (NASDAQ: ANT) starts its second session on Friday after closing its debut at $97.17 , up 17 percent from the $83 IPO price (CNBC; Nasdaq data via Invezz). The stock opened at $111.50 on Thursday, traded as high as $115.10 and gave…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Anthropic-Hits-16.8-Billion-but-IPO-Buzz-Starts-to-Cool-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "86c25fbbad78",
-  "title": "Micron (MU) Stock $690 After Nasdaq Falls to April Low",
-  "link": "https://financefeeds.com/micron-mu-stock-690-friday-after-nasdaq-falls-to-april-low-bull-723-bear-667/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-20T06:49:56Z",
-  "summary": "Updated 20 November 2026, 07:00 GMT. Micron Technology (NASDAQ: MU) closed at $690.44 on Thursday, down $14.83 or 2.10 percent (Yahoo Finance; StockAnalysis), as the Nasdaq Composite fell 2.3 percent to its lowest close since 14 April (AP). Anthropic's debut, in which Micron is…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/micron-earnings-hiroshima-fab-0921-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "584f93c4c5bc",
-  "title": "Sandisk (SNDK) Stock $94.40: First Day After 8-for-1 Split",
-  "link": "https://financefeeds.com/sandisk-sndk-stock-94-friday-first-split-adjusted-session-8-for-1-bull-106-bear-88/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-20T06:49:40Z",
-  "summary": "Updated 20 November 2026, 07:00 GMT. Sandisk (NASDAQ: SNDK) trades on a split-adjusted basis for the first time on Friday, after its 8-for-1 forward split took effect at Thursday's close. Thursday's close of $755.16 (Yahoo Finance) divides to a reference price of $94.40 , which…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sandisk-milpitas-headquarters-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
   ]
  }
 ]
