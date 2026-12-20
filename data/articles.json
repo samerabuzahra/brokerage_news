@@ -6101,6 +6101,22 @@
   ]
  },
  {
+  "id": "1ccc073983f4",
+  "title": "Citi names next head of Asia South; hires two IB Japan leaders",
+  "link": "https://www.financeasia.com/article/citi-names-next-head-of-asia-south-hires-two-ib-japan-leaders/508902",
+  "source": "FinanceAsia",
+  "feed": "FinanceAsia",
+  "published": "2026-12-17T10:24:00Z",
+  "summary": "The bank has made three senior hires in Asia and appointed Kaustubh Kulkarni as the next head of Asia South.",
+  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2704562291.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
+  "section": "people",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "f16e423d50a1",
   "title": "Woori Bank joins CLSSettlement",
   "link": "https://fxnewsgroup.com/forex-news/institutional/woori-bank-joins-clssettlement/",
@@ -77072,27 +77088,6 @@
    "Americas",
    "Middle East & Africa",
    "Asia Pacific"
-  ]
- },
- {
-  "id": "c58c2b551fc9",
-  "title": "CFTC Chair Says Onchain Platforms Like Hyperliquid Must…",
-  "link": "https://financefeeds.com/cftc-chair-says-onchain-platforms-like-hyperliquid-must-register-or-partner-with-licensed-exchanges-to-enter-us-market/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-20T09:04:41Z",
-  "summary": "Commodity Futures Trading Commission ( CFTC ) Chairman Michael Selig has clarified that decentralized derivatives platforms such as Hyperliquid must obtain federal exchange registration or partner with an existing regulated exchange before offering leveraged trading services to…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/Perpl-vs.-Hyperliquid-760x428.webp",
-  "section": "regulation",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
   ]
  }
 ]
