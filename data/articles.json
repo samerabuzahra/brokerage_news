@@ -1,5 +1,1455 @@
 [
  {
+  "id": "1af90859d5d3",
+  "title": "Lossless Protocol Explained: Freezing Suspicious Token…",
+  "link": "https://financefeeds.com/lossless-protocol-explained/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T15:52:35Z",
+  "summary": "KEY TAKEAWAYS Lossless Protocol is a DeFi hack mitigation tool that allows token projects to freeze suspicious transactions and pursue the recovery of stolen funds. The LERC20 standard modifies standard ERC20 tokens by embedding hack detection functionality directly into the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Lossless-Protocol-Explained-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "a763ecc2eaef",
+  "title": "DOJ Seizes 48 Websites Linked to Ponzi Scheme Targeting US…",
+  "link": "https://financefeeds.com/doj-seizes-48-websites-linked-to-ponzi-scheme-targeting-us-investors/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T15:45:32Z",
+  "summary": "The US Department of Justice (DOJ) has seized 48 internet domains associated with PO Wealth Sharing and Vantapeak, disrupting an alleged cryptocurrency investment fraud operation that prosecutors say targeted American investors over several years.The enforcement action…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/01/US-DOJ-Finalizes-400-Million-Asset-Linked-to-Crypto-Mixer-Helix-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "8482e1afffee",
+  "title": "11 Investment Must Reads for the Week of Nov. 22, 2026",
+  "link": "https://www.wealthmanagement.com/investing-strategies/fixed-income-risks-ai-debt-fears-cloud-2027-outlook",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T15:43:53Z",
+  "summary": "Morningstar looks at how interest rate uncertainty affects different types of fixed-income investments, while ETF.com examines the big takeaways from the ETF market performance this year. These are among the investment must reads for financial advisors this week.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt21f1f9e49fbf4592/6b2a9bb148843084c5a11a37/dec-22-mustreadspromo-1600x900.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6c51c8d27a72",
+  "title": "CFTC files lawsuit against California to block state from prohibiting offering of event contracts by Kalshi",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/cftc-files-lawsuit-against-california-to-block-state-from-prohibiting-offering-of-event-contracts-by-kalshi/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T15:42:54Z",
+  "summary": "The Commodity Futures Trading Commission (CFTC) filed a lawsuit Monday against California to block the state from prohibiting the offering of event contracts by Kalshi.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/01/glasses_computer.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6ff320ccbea9",
+  "title": "Bitcoin Wallet Casa Discloses Customer Data Breach and…",
+  "link": "https://financefeeds.com/bitcoin-wallet-casa-discloses-customer-data-breach-and-warns-of-phishing-attacks/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T15:16:46Z",
+  "summary": "Bitcoin self-custody provider Casa has disclosed a security breach involving its subscription management system, exposing customer email addresses and membership information that could be used to target cryptocurrency investors through phishing and impersonation attacks.Casa…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/bitcoin-trezor-hardware-wallet-casascius-coin-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "a456cb0011b8",
+  "title": "FINRA imposes $10M fine on Futu Clearing for supervisory and AML violations",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/finra-imposes-10m-fine-on-futu-clearing-for-supervisory-and-aml-violations/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T15:13:37Z",
+  "summary": "FINRA has censured and fined Futu Clearing Inc. (FCI) $10 million for failing to establish and maintain a supervisory system reasonably designed to comply with federal securities laws.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/FINRA-office.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a71b0dfa4a51",
+  "title": "Thornburg touts new muni bond ETFs",
+  "link": "https://www.investmentnews.com/etfs/thornburg-touts-new-muni-bond-etfs/269585",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T15:12:12Z",
+  "summary": "The actively managed funds look to tap into growing demand for bond ETFs.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639335492563876700.jpeg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "199b89d492cf",
+  "title": "CFTC Sues California After State Seeks to Ban Event-Contract Trading on CFTC-Regulated Exchange",
+  "link": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+  "source": "CFTC",
+  "feed": "CFTC",
+  "published": "2026-12-22T15:00:17Z",
+  "summary": "",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "857997eb4c45",
+  "title": "SEC scraps OPR “at behest of crypto industry”, Citadel says",
+  "link": "https://www.globaltrading.net/sec-scraps-opr-at-behest-of-crypto-industry-citadel-says/",
+  "source": "Global Trading",
+  "feed": "Global Trading",
+  "published": "2026-12-22T14:59:06Z",
+  "summary": "The SEC’s Christmas gift to markets is the rescission of the order protection rule (OPR) – but it is coal in the stocking for some. The removal of Rules 611 […]",
+  "image": "https://www.globaltrading.net/wp-content/uploads/2026/12/Untitled-Image-18.png",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "4f2493f07105",
+  "title": "Wealth Management Invest: Active ETFs and Emerging Markets with Baillie Gifford’s Joseph Stellato",
+  "link": "https://www.wealthmanagement.com/etfs/wealth-management-invest-active-etfs-and-emerging-markets-with-baillie-gifford-s-joseph-stellato",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T14:56:39Z",
+  "summary": "Baillie Gifford's Joseph Stellato details the firm’s move into active ETFs and its approach to long-term growth investing.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltd5c767e2a2a8d11c/6b2a90abf60ce6e515b660bf/WMInvest_Joseph_Stellato_1540x800.png?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "c571e624a1da",
+  "title": "Outlook 2027: Katie Kolchin, SIFMA",
+  "link": "https://www.tradersmagazine.com/featured_articles/outlook-2027-katie-kolchin-sifma/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-22T14:51:00Z",
+  "summary": "Market modernization raises questions about liquidity, price discovery and investor protection.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Kolchin-Katie-500x500-02.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "f34eaf78b1b1",
+  "title": "RIA Edge Podcast: How Threadline Went Independent with a Focus on Tax Planning",
+  "link": "https://www.wealthmanagement.com/ria-edge/ria-edge-podcast-how-threadline-went-independent-with-a-focus-on-tax-planning",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T14:38:15Z",
+  "summary": "Threadline Wealth’s Justin Fisher discusses the firm’s origin story and how it trains advisors specializing in wealth planning and accounting.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt2bbcf19e8cbd4c87/6b2a8c89797a12481af09e19/RIAEdge_Justin_Fisher_1540x800.png?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "918b1b29e063",
+  "title": "SpaceX Shares Hit 9 Million Accounts a Day Early",
+  "link": "https://financefeeds.com/spacex-shares-hit-9-million-accounts-a-day-early/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T14:37:19Z",
+  "summary": "SpaceX and CEO Elon Musk deposited two shares of SpaceX stock into more than 9 million children’s Trump Accounts on Monday, one day earlier than Musk had indicated on X. The distribution reached one in eight of the more than 70 million accounts created since the program launched…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/SpaceX-Shares-Hit-9-Million-Accounts-a-Day-Early-760x428.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "407a6f4e5ef0",
+  "title": "Trading on Christmas Night? Apex CEO Says Bruce Markets Weekend Volume Hit $470M",
+  "link": "https://www.financemagnates.com/forex/trading-on-christmas-night-apex-ceo-says-bruce-weekend-volume-hit-470m/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-22T14:15:25Z",
+  "summary": "Cleared weekend US stock activity on Bruce Markets jumped more than 1,800-fold in a single week, climbing from $260,000 to $470 million, according to Apex figures aired on CNBC’s Fast Money. Overnight cleared notional also surged, reaching $544 billion in 2026, 68 times the $8…",
+  "image": "https://images.financemagnates.com/images/Bill%20Capuzzi%2C%20CEO%2C%20Apex%20Fintech%20Solutions_id_60bfb7a3-86e1-469b-abe2-978ee658f54e_size900.jpeg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "045016780097",
+  "title": "Eclipse Winds Down Ethereum L2 Mainnet, Sets 2027 Exit…",
+  "link": "https://financefeeds.com/eclipse-winds-down-ethereum-layer-2-mainnet-2027/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T14:14:00Z",
+  "summary": "The Eclipse Foundation announced on December 22 that it will wind down Eclipse Mainnet and halt all further development, giving users until March 2027 to withdraw their funds before the network stops processing transactions. Eclipse Mainnet launched in November 2024 as an…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Gemini_Generated_Image_1fc261d20f5b0324-760x428.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "086b6d3452d9",
+  "title": "Onion-Network Token Exchanges: Tor-Based Trading Platforms…",
+  "link": "https://financefeeds.com/onion-network-token-exchanges/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T14:11:09Z",
+  "summary": "KEY TAKEAWAYS Darknet market cryptocurrency flows grew to nearly $2.6 billion in 2025, according to Chainalysis estimates, confirming that onion network trading platforms remain active despite repeated law enforcement takedowns globally. The Tor network encrypts traffic through…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Onion-Network-Token-Exchanges-760x428.jpg",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f66e25584e5d",
+  "title": "FINRA Expels Broad Street Capital Markets Over $60 Million…",
+  "link": "https://financefeeds.com/finra-expels-broad-street-capital-markets-over-60-million-in-etf-mark-ups-including-one-above-97/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T14:01:21Z",
+  "summary": "FINRA has expelled Broad Street Capital Markets and barred three individuals from the US brokerage industry after finding that an exchange-traded fund was charged more than $60 million in unfair trading mark-ups over five and a half years, including one foreign equity…",
+  "image": "https://financefeeds.com/wp-content/uploads/2023/05/FINRA-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "19e6ca1c57d0",
+  "title": "Marex Agrees to Buy Nova Futura for Direct Access to…",
+  "link": "https://financefeeds.com/marex-agrees-to-buy-nova-futura-for-direct-access-to-brazils-b3-futures-market/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T14:01:05Z",
+  "summary": "Marex Group (NASDAQ: MRX) has agreed to acquire Brazilian execution and clearing provider Nova Futura, giving the London-based financial services group a prospective route to direct clearing on Brazil's B3 exchange and an established local customer base spanning institutional…",
+  "image": "https://financefeeds.com/wp-content/uploads/2021/09/Marex-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "e2bae3b96595",
+  "title": "Mashreq Launches Crypto Trading From $1 as Aquanow Handles…",
+  "link": "https://financefeeds.com/mashreq-launches-crypto-trading-from-1-as-aquanow-handles-execution-and-custody/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T14:00:53Z",
+  "summary": "Mashreq has introduced cryptocurrency trading through its mobile banking application , allowing eligible UAE customers to purchase digital assets from $1 using funds transferred directly from their bank accounts, with Dubai-regulated infrastructure provider Aquanow responsible…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/mashreq.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "8d555155f3b8",
+  "title": "Competitive Pressures Mount for Independent Broker/Dealers in 2027",
+  "link": "https://www.wealthmanagement.com/ibd-news/ibds-brace-for-widening-gap-between-haves-and-have-nots",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T14:00:00Z",
+  "summary": "Consultants say independent broker/dealers confront rising recruiting costs, RIA competition and AI investment demands that could separate thriving firms from struggling ones in 2027.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte8197bf8d1004676/6b298d3a342b5b1290e1d36e/businessman-pressure.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "631e8c3e5fec",
+  "title": "How sellers can navigate a sale when multiple decision makers are involved",
+  "link": "https://www.investmentnews.com/opinion/how-sellers-can-navigate-a-sale-when-multiple-decision-makers-are-involved/269569",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T14:00:00Z",
+  "summary": "Rather than a problem, having multiple decision-makers at the table is one of the better positions for sellers to be in today's M&A market",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/leoa_639053877183801567.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "25382cb91201",
+  "title": "Man Who Laundered £1.4 Million From Investment Scams Pleads Guilty",
+  "link": "https://www.financemagnates.com/forex/regulation/man-who-laundered-14-million-from-investment-scams-pleads-guilty/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-22T13:50:00Z",
+  "summary": "A man who helped hide about £1.4 million (about $1.8 million) stolen from investors pleaded guilty to money laundering today (Tuesday). Raymond Fieldhouse, 44, entered the plea in London. He moved funds as part of an international crime operation, and more than 100 investors…",
+  "image": "https://images.financemagnates.com/images/FCA%20%28Shutterstock%29_id_990e027c-e0bd-4b74-9466-e2d145671dff_size900.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "e0f97b8b3198",
+  "title": "Silver Price Today $40.90: Below $41 as Yields Top 5%",
+  "link": "https://financefeeds.com/silver-price-today-40-90-tuesday-below-41-as-yields-top-5-percent-before-pce-bull-45-55-bear-40-10/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:47:33Z",
+  "summary": "Updated 22 December 2026, 8:45 a.m. ET. Spot silver traded at $40.90 an ounce at 7:03 a.m. ET on Tuesday, down about $1.07 on the day (Kitco). Fortune had $41.06 at 7:30 a.m. ET. The 10-year US Treasury yield closed above 5 percent on Monday for the first time since 4 December…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/08/silver-bullion-coins-price-prediction-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "e959f40381c9",
+  "title": "ThinkEquity Hires Two Options Veterans With 63 Years of…",
+  "link": "https://financefeeds.com/thinkequity-hires-two-options-veterans-with-63-years-of-combined-experience/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:47:29Z",
+  "summary": "ThinkEquity has recruited Tim Moi and Jared Greenbaum to establish and lead its institutional options trading business, bringing together more than 63 years of financial markets experience as the New York investment bank expands its execution services beyond its existing…",
+  "image": "https://financefeeds.com/wp-content/uploads/2022/02/Binary-1-760x428.jpeg",
+  "section": "people",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "d15f49dbced1",
+  "title": "Dutch fin regulator announces Loket AFM available again",
+  "link": "https://fxnewsgroup.com/forex-news/regulatory/dutch-fin-regulator-announces-loket-afm-available-again/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T13:47:27Z",
+  "summary": "The Loket AFM (www.loket.afm.nl) is available again, the Dutch Authority for the Financial Markets (AFM) announced today.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/computer_code_hacker.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "db74735b25ec",
+  "title": "Anthropic Stock $148.50: Day Two After a 4% Nasdaq-100 Drop",
+  "link": "https://financefeeds.com/anthropic-ant-stock-148-tuesday-day-two-after-4-percent-nasdaq-100-debut-drop-bull-175-bear-137/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:47:09Z",
+  "summary": "Updated 22 December 2026, 8:45 a.m. ET. Anthropic (NASDAQ: ANT) closed its first session in the Nasdaq-100 at $148.50 , down 4.24 percent from Friday's record close of $155.07. At its worst it fell to about $136.66. Before Tuesday's open the stock was down another 2 to 3…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Anthropic-Stock-Storms-Into-the-Nasdaq-100-Index-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "20cf97ef9a85",
+  "title": "SpaceX Stock $151.77: Booster Caught, Ship Catch Due Today",
+  "link": "https://financefeeds.com/spacex-spcx-stock-152-tuesday-booster-caught-ship-catch-attempt-today-bull-172-bear-141/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:46:46Z",
+  "summary": "Updated 22 December 2026, 8:45 a.m. ET. SpaceX (NASDAQ: SPCX) closed Monday at $151.77 , down about 1.4 percent, before Starship Flight 16 lifted off. The tower then caught the Super Heavy booster, and the stock traded near $153.92 overnight (TipRanks). The second half of the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/spacex-starship-ift5-jurvetson-760x428.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "89ffcd9e8f81",
+  "title": "Dow Jones 49,800: Futures Hold Up as Chip Bill Hits Nasdaq",
+  "link": "https://financefeeds.com/dow-jones-49800-tuesday-futures-hold-up-as-chip-bill-hits-nasdaq-before-pce-bull-50735-bear-47714/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:46:24Z",
+  "summary": "Updated 22 December 2026, 8:45 a.m. ET. The Dow Jones Industrial Average closed Monday at 49,799.83 , up 225.20 points, its fourth gain in a row. Before Tuesday's open, Dow futures were up about 0.2 percent while Nasdaq-100 futures fell about 1 percent, after the House passed a…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/nyse-trading-floor-stock-market-sell-off-760x428.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "2f2af5e4db68",
+  "title": "Blockchain Data Science Projects: On-Chain Analysis,…",
+  "link": "https://financefeeds.com/blockchain-data-science-projects/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:45:57Z",
+  "summary": "KEY TAKEAWAYS Researchers at King's College London demonstrated that sentiment embedded within blockchain transactions can forecast cryptocurrency price movements using natural language processing techniques. A 2026 study accepted at IEEE ISCC used SHAP feature analysis to…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Blockchain-Data-Science-Projects-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "d5b58791a02c",
+  "title": "CIOs Look to Manage Volatility, Inflation, Concentration Risk While Seeking Opportunities in 2027",
+  "link": "https://www.wealthmanagement.com/investing-strategies/cios-look-to-manage-volatility-inflation-concentration-risk-while-seeking-opportunities-in-2027",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T13:45:21Z",
+  "summary": "Wealth management investment heads also continue to pursue AI investment theses, find bright spots across equities, fixed income and private markets and plan to scale up direct indexing and tax-aware long-short strategies.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltf5ebb78693f6fa76/6b2a7fa93b4e2672039b1883/investing-screens-holographic.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "6a03dab2ebe7",
+  "title": "PLTR Stock Ends 47 Cents Short of a $500 Billion Valuation…",
+  "link": "https://financefeeds.com/pltr-stock-500-billion-valuation/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:40:08Z",
+  "summary": "PLTR stock closed at $207.04 on Monday, up 1.36%, which valued Palantir Technologies at about $498.9 billion and left it 47 cents a share short of $500 billion. The stock then fell 2.82% to $201.20 in premarket trading at 8:14 a.m. ET on Tuesday, TradingView data show, as…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Palantir-Tackles-a-Q3-Bar-Wall-Street-Set-Above-Its-Guide.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "cf39961d3ec4",
+  "title": "Rubio Reportedly Stalls UAE-Backed Venezuelan Gold Mine…",
+  "link": "https://financefeeds.com/rubio-reportedly-stalls-uae-backed-venezuelan-gold-mine-deal-amid-1-2-billion-lawsuit/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:33:00Z",
+  "summary": "A proposed investment by Abu Dhabi-based International Resources Holding (IRH) in one of Venezuela’s largest undeveloped gold and copper deposits has reportedly stalled following intervention by US Secretary of State Marco Rubio, as competing ownership claims threaten the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Trump-Media-Dumps-21M-in-Bitcoin-to-Binance-760x428.webp",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "b46380f65c66",
+  "title": "Zach Bryan and Musician Token Mentions: Fan Speculation…",
+  "link": "https://financefeeds.com/zach-bryan-and-musician-token-mentions/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:23:36Z",
+  "summary": "KEY TAKEAWAYS Zach Bryan has no verified cryptocurrency partnership despite performing at the Crypto.com Arena in Los Angeles during his 2023 concert tour dates. The SEC fined Kim Kardashian $1.26 million for promoting EthereumMax without disclosing payment, establishing…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Zach-Bryan-and-Musician-Token-Mentions-760x428.webp",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "f0bc227b2735",
+  "title": "RIA CEOs: Market Downturn, Competitive Custodians Among 2027 Risks",
+  "link": "https://www.wealthmanagement.com/ria-news/ria-ceos-market-downturn-competitive-custodians-among-2027-risks",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T13:23:06Z",
+  "summary": "RIA leaders see plenty of growth risk in 2027, but are bullish on overall client demand for firms that can deliver a boutique experience at scale.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt5309348b8ef235f9/6b2a7b00462c38cac41dff84/businessman-umbrella-financial-graphs.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "0f8f45711932",
+  "title": "Intel Investors Face a 12 January Class Action Deadline",
+  "link": "https://financefeeds.com/intel-investors-face-a-12-january-class-action/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T13:10:28Z",
+  "summary": "Intel Corporation (NASDAQ: INTC) investors who purchased shares between 23 July and 29 October 2026 have until 12 January 2027 to apply for lead plaintiff status in a federal securities class action, court records show . The lawsuit, filed in the US District Court for the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Intel-Investors-Face-a-12-January-Class-Action-Deadline-760x428.webp",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "1cd90db805fb",
+  "title": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
+  "link": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
+  "source": "FCA",
+  "feed": "FCA",
+  "published": "2026-12-22T13:10:00Z",
+  "summary": "Raymond Fieldhouse has pleaded guilty to laundering around £1.4m in criminal funds from a series of investment frauds, following a prosecution brought by the FCA. Between 2017 and 2018, Mr Fieldhouse opened 6 company bank accounts where money from unsuspecting investors was…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "ae95298b600c",
+  "title": "FP Markets extends trading hours on 10 US Share CFDs",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/fp-markets-extends-trading-hours-on-10-us-share-cfds/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T13:07:17Z",
+  "summary": "FP Markets, a global Forex and CFD broker, has extended trading hours on 10 of its most popular US Share CFDs.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/10/computer_desk-1.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "5f0853449947",
+  "title": "Ondo Founder’s Mother Plans Permanent CEO Search as ONDO…",
+  "link": "https://financefeeds.com/ondo-founders-mother-plans-permanent-ceo-search-as-ondo-extends-losses/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-22T12:47:29Z",
+  "summary": "Kathleen Allman, acting chair of Ondo Finance’s board and mother of its late founder Nathan Allman, plans to initiate a search for a permanent chief executive following a Delaware court ruling that strengthened the estate’s control over the cryptocurrency tokenization company…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/cbcx-london-office-ifx-expo-asia-2026-booth-51-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4f856f093f60",
+  "title": "Talking Trusts & Estates for Advisors: Liability Issues When Acting as Co-Trustee",
+  "link": "https://www.wealthmanagement.com/estate-planning/talking-trusts-estates-for-advisors-liability-issues-when-acting-as-co-trustee",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-22T12:38:07Z",
+  "summary": "Bryn Mawr Trust’s Jamie Hopkins discusses the pitfalls of having a co-trustee on a trust.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt26efd3a987451fb3/6b2a70f7227733d3aa05d211/Liability_Issues_When_Acting_as_Co-Trustee.png?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f34072792eea",
+  "title": "Persia International Bank Plc intention to enter administration",
+  "link": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+  "source": "FCA",
+  "feed": "FCA",
+  "published": "2026-12-22T12:18:00Z",
+  "summary": "Persia International Bank plc (PIB) has notified the Bank of England and the Prudential Regulation Authority (PRA) of its intention to make an application to the court for an order to enter administration.PIB is a UK subsidiary. It is jointly owned by Bank Mellat and Bank…",
+  "image": "",
+  "section": "regulation",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "077971f36d95",
+  "title": "CFD Broker Born2trade in Talks to Buy Companies After Reorganization",
+  "link": "https://www.financemagnates.com/forex/brokers/cfd-broker-born2trade-in-talks-to-buy-companies-after-reorganization/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-22T12:16:42Z",
+  "summary": "Born2trade is in talks to acquire several companies, the contracts for difference (CFDs) broker said today (Tuesday). It has also put its trading, technology and service businesses under a holding company in Cyprus. Its license is from Mauritius, and it wants to enter countries…",
+  "image": "https://images.financemagnates.com/images/Born2trade_id_998742f8-2bc8-42dd-bd75-4e5d83c712b1_size900.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe",
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "84cb0067691b",
+  "title": "FXTM on What 2026 Has Taught Market Watchers That Could Toughen Them Up for 2027",
+  "link": "https://www.financemagnates.com/thought-leadership/fxtm-on-what-2026-has-taught-market-watchers-that-could-toughen-them-up-for-2027/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-22T12:06:51Z",
+  "summary": "Key Takeaways The AI bill comes due: Anthropic's roughly $2 trillion market debut showed public investors will still pay up for AI. Next year the biggest names in tech have to prove the spending earns a return. Gridlock is the default in Washington: With power split after the…",
+  "image": "https://images.financemagnates.com/images/FXTM%20on%20What%202026%20Has%20Taught%20Market%20Watchers%20That%20Could%20Toughen%20Them%20Up%20for%202027_id_280fe517-600e-4f15-8c20-02ea04a6deef_size900.jpg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5fda584c5eb7",
+  "title": "ESMA Questions How Neobrokers Report Stock Trades They Fill Themselves",
+  "link": "https://www.financemagnates.com/forex/regulation/esma-questions-how-neobrokers-report-stock-trades-they-fill-themselves/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-22T12:00:00Z",
+  "summary": "Some neobrokers that fill clients' stock orders from their own books are missing from the EU's official register of such firms. Others are listed but report no such trading, the European Securities and Markets Authority (ESMA) said in a report on December 14. A broker that…",
+  "image": "https://images.financemagnates.com/images/Lang%20and%20Schwarz%20Trades%20vs%20EU%20Internalizers%20Q3%202026_id_3ca25339-0c6d-4604-926a-0944aa99ae50_size900.jpeg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "ce99c6ab6ace",
+  "title": "States are failing indebted Americans and your clients are caught in the crossfire",
+  "link": "https://www.investmentnews.com/practice-management/states-are-failing-indebted-americans-and-your-clients-are-caught-in-the-crossfire/269584",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T12:00:00Z",
+  "summary": "New NCLC report finds no U.S. jurisdiction meets basic standards for protecting wages and assets.",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2024/08/woman-writing-a-list-of-debt-on-notebook-calculating-her-expenses-with-calculator.jpg_s1024x1024wisk20cN-7ZiPX0Fw54pg87xujlP8Zy4-V7yITFsuNNc4aKEoQ.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "d4aad3ed3f52",
+  "title": "Bridge National Trust Bank obtains final OCC approval",
+  "link": "https://fxnewsgroup.com/forex-news/payments/bridge-national-trust-bank-obtains-final-occ-approval/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T11:52:51Z",
+  "summary": "Stripe has announced that Bridge National Trust Bank received final approval to operate as a federally chartered national trust bank.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/desk_keyboard_glasses.jpg",
+  "section": "tech",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "d37aac1382a8",
+  "title": "HKEX introduces Advanced Manufacturing Index",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/hkex-introduces-advanced-manufacturing-index/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T11:43:50Z",
+  "summary": "Hong Kong Exchanges and Clearing Limited (HKEX) today announced the launch of the HKEX Advanced Manufacturing Index.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2025/01/HKEX.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "3374f5135daf",
+  "title": "Retirement reality check: what pre-retirees get wrong about life after work",
+  "link": "https://www.investmentnews.com/retirement-planning/retirement-reality-check-what-pre-retirees-get-wrong-about-life-after-work/269583",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T11:38:00Z",
+  "summary": "A new Transamerica Institute study reveals sharp gaps between what workers expect from retirement and what retirees actually experience.",
+  "image": "https://cdn-res.keymedia.com/investmentnews/uploads/2022/07/retirement-sign.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "7f212ac962ca",
+  "title": "Year-end wealth planning advice for advisors serving HNW families",
+  "link": "https://www.investmentnews.com/practice-management/year-end-wealth-planning-advice-for-advisors-serving-hnw-families/269582",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T11:31:00Z",
+  "summary": "Cameron Rogers of Angeles Wealth Management outlines the most consequential decisions advisors and clients must make before December 31.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_638906801138160117.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "cb226a718851",
+  "title": "Annuity sales shatter records with $128.4bn Q3 haul",
+  "link": "https://www.investmentnews.com/life-insurance-and-annuities/annuity-sales-shatter-records-with-1284bn-q3-haul/269579",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T11:30:00Z",
+  "summary": "US individual annuity sales hit a fresh quarterly record in Q3 2026, with RILAs and fixed-rate products driving momentum ahead of a potentially historic Q4.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/kris_638809128886105758.png",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "9b4981407d67",
+  "title": "Trump Accounts top $13 billion as SpaceX shares land in kids' portfolios",
+  "link": "https://www.investmentnews.com/equities/trump-accounts-top-13-billion-as-spacex-shares-land-in-kids-portfolios/269580",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T11:30:00Z",
+  "summary": "The White House says more than 30 million accounts still have funds waiting to be claimed as President Trump urges parents to act over the holidays.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639168740384221589.jpeg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f31110d9b0bf",
+  "title": "TradingView enables its users to chart market data from Lighter",
+  "link": "https://fxnewsgroup.com/forex-news/cryptocurrency/tradingview-enables-its-users-to-chart-market-data-from-lighter/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T11:19:13Z",
+  "summary": "TradingView has enabled its users to chart market data from Lighter, an Ethereum-based spot and perpetual exchange, directly on their Supercharts.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/lighter-crypto-markets-on-tradingview_blogcover.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "5a255a485bac",
+  "title": "CMC Markets Names Former ETX Capital Director to Chair Risk Committee",
+  "link": "https://www.financemagnates.com/executives/moves/cmc-markets-names-former-etx-capital-director-to-chair-risk-committee/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Executives",
+  "published": "2026-12-22T11:12:50Z",
+  "summary": "CMC Markets has appointed Joanna Nader as a non-executive director to chair its Group Risk Committee, the London-listed broker said today (Tuesday). Nader previously spent more than six years on the board of ETX Capital, a rival provider of contracts for difference (CFDs). CMC's…",
+  "image": "https://images.financemagnates.com/images/Executive%20Moves%20Joanna%20Nader%20CMC%20Markets_id_6ad6fa82-fe67-43aa-9338-bfb88ca21553_size900.jpeg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5082a2884ed7",
+  "title": "Deutsche Bank to shift wealth personnel to asset management unit – report",
+  "link": "https://www.privatebankerinternational.com/news/deutsche-bank-asset-management-personnel/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-22T10:47:10Z",
+  "summary": "The transition involves a team of fewer than 100 private bank personnel, who are scheduled to join before the close of next year.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/db-shutterstock_2806715353.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "be35544d9f38",
+  "title": "Alpari Market Review and Outlook: 2026 into 2027",
+  "link": "https://www.financemagnates.com/thought-leadership/alpari-market-review-and-outlook-2026-into-2027/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-22T10:43:37Z",
+  "summary": "Key takeaways: ● Gold fell 18.4% in 2026, reaching roughly $3,525 an ounce by 20 November, though Alpari’s base case estimates a possible recovery to $3,900 to $4,400 by the end of 2027. ● Brent rose above $100 a barrel in March, up from about $61 at the end of 2025. ● AI faced…",
+  "image": "https://images.financemagnates.com/images/Alpari%20Market%20Review%20and%20Outlook%3A%202026%20into%202027_id_67adcc91-ac17-4465-a57d-2b87d3516849_size900.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "9ecf7a31222b",
+  "title": "Vanguard appoints Renae Smith as managing director for Asia-Pacific",
+  "link": "https://www.privatebankerinternational.com/news/vanguard-managing-director-asia-pacific/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-22T10:41:59Z",
+  "summary": "Smith replaces Daniel Shrimski and will oversee the management, distribution, and operation of Vanguard’s Asia Pacific business.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/vanguard-shutterstock_2710651347-1.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "805f284c5117",
+  "title": "HSBC to merge Hong Kong asset management units",
+  "link": "https://www.privatebankerinternational.com/news/hsbc-merge-hong-kong-asset-management/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-22T10:32:56Z",
+  "summary": "Under the proposal, HSBC Global Asset Management (Hong Kong) (AMHK) will integrate with Hang Seng Investment Management (HSVM).",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/hsbc-shutterstock_2529261675-2.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6c85ec88131f",
+  "title": "Hong Kong sets up quantum finance expert group to guide sector readiness",
+  "link": "https://www.privatebankerinternational.com/news/hong-kong-quantum-finance-expert-group/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-22T10:25:49Z",
+  "summary": "The mandate centres on mitigating quantum threats and establishing viable financial applications for the technology.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/hk-shutterstock_2581828743.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "882a10b8c1cc",
+  "title": "CMC Markets adds former TP ICAP strategy head Joanna Nader to its Board",
+  "link": "https://fxnewsgroup.com/forex-news/executives/cmc-markets-adds-former-tp-icap-strategy-head-joanna-nader-to-its-board/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T10:15:39Z",
+  "summary": "Joanna Nader is currently Chair of the Board Risk Committee at Barclays Europe, and Chair of the Board Risk Committee of G.H. Financials.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/Joanna-Nader-CMC-Markets.jpeg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "9357722c8311",
+  "title": "4 tax-smart ways advisors can get clients off autopilot on charitable giving",
+  "link": "https://www.financial-planning.com/news/4-tax-smart-ways-advisors-can-get-clients-off-autopilot-on-charitable-giving",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-22T10:00:00Z",
+  "summary": "New tax rules and established giving strategies give advisors the opportunity to help clients make charitable gifts more tax-efficient.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/AdobeStock_1099275549-1.jpeg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "4ec5067f4b62",
+  "title": "Marex agrees to buy Brazilian broker Nova Futura for exchange access",
+  "link": "https://www.leaprate.com/institutional/marex-agrees-to-buy-brazilian-broker-nova-futura-for-exchange-access/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-22T09:46:46Z",
+  "summary": "Marex has agreed to buy São Paulo broker and clearer Nova Futura, a deal that would give it a direct route into Brazil's B3 exchange once regulators approve. The post Marex agrees to buy Brazilian broker Nova Futura for exchange access first appeared on LeapRate .",
+  "image": "",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "c05d69454b45",
+  "title": "eToro Investigates $450K Extortion Claim Over Alleged User Data",
+  "link": "https://www.financemagnates.com/forex/etoro-investigates-450k-extortion-claim-over-alleged-user-data/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-22T09:25:08Z",
+  "summary": "eToro is looking into a $450,000 Monero extortion claim by the ransomware group Emperador, which says it holds 486,064 account records. The broker said to Finance Magnates that early findings point to public profile data rather than sensitive customer records. \"We are aware of…",
+  "image": "https://images.financemagnates.com/images/eToro%20ransomware%20claim_id_ba35c973-35e0-4515-ba6b-23b6f94213cd_size900.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "4e977036426f",
+  "title": "FINRA Expels Broker Broad Street Over $60m in Unfair Mark-Ups",
+  "link": "https://www.leaprate.com/regulation/finra-expels-broker-broad-street-over-60m-in-unfair-mark-ups/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-22T09:23:59Z",
+  "summary": "The Financial Industry Regulatory Authority (FINRA) has expelled broker Broad Street Capital Markets over unfair fund mark-ups, and the Securities and Exchange Commission (SEC) has sued, alleging at least $68.4m in undisclosed mark-ups and mark-downs. The post FINRA Expels…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2026/12/alleged-mark-ups-as-a-share-of-blcn-net-assets.png",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "a463f8fe8486",
+  "title": "Dubai Broker Sky Links Introduces Managed Accounts",
+  "link": "https://www.financemagnates.com/forex/brokers/dubai-broker-sky-links-introduces-managed-accounts/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-22T09:00:00Z",
+  "summary": "Sky Links Capital is introducing managed accounts for eligible clients, the Dubai-based broker said today (Tuesday). It has also expanded its range of contracts for difference (CFDs) to include 100 US stocks. The service runs on a Percentage Allocation Management Module (PAMM)…",
+  "image": "https://images.financemagnates.com/images/Dubai%20skyline%20%28Shutterstock%29_id_b0f391b4-c33a-4fdf-b2af-61ebbe9a385e_size900.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "b6bbd31381ff",
+  "title": "MoonPay launches MoonPay Cards, offering stablecoin payments",
+  "link": "https://www.finextra.com/pressarticle/112010/moonpay-launches-moonpay-cards-offering-stablecoin-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-22T09:00:00Z",
+  "summary": "MoonPay, the global financial technology company powering the movement of value across fiat and digital assets, has announced MoonPay Cards, adding card programs to its stablecoin products for businesses.",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "cdf0f486d68b",
+  "title": "Novogratz's Galaxy Must Pay BitGo $100 Million Over Failed Merger",
+  "link": "https://www.financemagnates.com/cryptocurrency/news/novogratzs-galaxy-must-pay-bitgo-100-million-over-failed-merger/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Crypto",
+  "published": "2026-12-22T08:30:00Z",
+  "summary": "Galaxy must pay BitGo $100 million for wrongly ending their merger in 2022, a Delaware judge ruled yesterday (Monday). Chancellor Kathaleen McCormick also awarded interest from August 12, 2022, the day Mike Novogratz's crypto financial services firm terminated the $1.2 billion…",
+  "image": "https://images.financemagnates.com/images/Mike%20Novogratz%2C%20the%20CEO%20and%20Founder%20of%20Galaxy%20Digital_id_b647d519-13ad-45bf-baca-df546fac6182_size900.jpg",
+  "section": "deals",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "b257ec93df2e",
+  "title": "How Stablecoin Cards Make USDT More Useful for Everyday Spending",
+  "link": "https://www.financemagnates.com/thought-leadership/how-stablecoin-cards-make-usdt-more-useful-for-everyday-spending/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates",
+  "published": "2026-12-22T08:26:07Z",
+  "summary": "A customer already holds USDT and wants to renew a software subscription. The merchant accepts cards but doesn’t accept crypto. Without a card linked to that balance, the customer may have to withdraw funds to a bank account and wait for them to arrive before paying. The…",
+  "image": "https://images.financemagnates.com/images/How%20Stablecoin%20Cards%20Make%20USDT%20More%20Useful%20for%20Everyday%20Spending_id_43fae71e-bb46-464c-b88d-a481a23add8c_size900.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "6417e2de81dd",
+  "title": "Hong Kong SFC tells brokers to secure crypto withdrawals or end them",
+  "link": "https://www.leaprate.com/regulation/hong-kong-sfc-tells-brokers-to-secure-crypto-withdrawals-or-end-them/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-22T08:17:37Z",
+  "summary": "Hong Kong's Securities and Futures Commission has told virtual asset brokers to fully meet withdrawal security standards or end the service, and wants licensed corporations to patch affected trading servers by Thursday. The post Hong Kong SFC tells brokers to secure crypto…",
+  "image": "",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "12ed62a2a7fa",
+  "title": "xfolio announces API integration with HSBC",
+  "link": "https://fxnewsgroup.com/forex-news/payments/xfolio-announces-api-integration-with-hsbc/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T08:06:39Z",
+  "summary": "The new integration enables eligible xfolio clients to access their HSBC account information within the xfolio platform.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/02/hsbc-logo.jpg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "42219a99e1a5",
+  "title": "Binance Unit Earned Nearly Twice Coinbase's Pretax Profit in 2025",
+  "link": "https://www.financemagnates.com/cryptocurrency/exchange/binance-unit-earned-nearly-twice-coinbases-pretax-profit-in-2025/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Crypto",
+  "published": "2026-12-22T08:00:00Z",
+  "summary": "A Dublin holding company of Binance reported a pretax profit of EUR 2.8 billion (about $3 billion) for 2025, Reuters reported yesterday (Monday), citing its tax filing. That is nearly twice the pretax profit Coinbase reported for the same year. The filing gives rivals a rare…",
+  "image": "https://images.financemagnates.com/images/Binance_id_8e4ce009-6153-4d43-b93b-56afa69e416c_size900.jpg",
+  "section": "digital",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5cc62e931ca5",
+  "title": "Seychelles FSA grants Bybit and eToro first crypto licences",
+  "link": "https://www.leaprate.com/regulation/seychelles-fsa-grants-bybit-and-etoro-first-crypto-licences/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-22T08:00:00Z",
+  "summary": "The Seychelles Financial Services Authority licensed Bybit and eToro's local entities on Thursday, its first crypto service licences. Seven other applicants remain under assessment, and licences do not cover countries requiring their own authorisation. The post Seychelles FSA…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2026/12/STORY-64719-a.jpg",
+  "section": "digital",
+  "also": [
+   "regulation"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Middle East & Africa"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "d591e4fa4b22",
+  "title": "IG Group reportedly hires Luke Steadman as Chief Information Security Officer",
+  "link": "https://www.leaprate.com/executives-moves/ig-group-reportedly-hires-luke-steadman-as-chief-information-security-officer/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2026-12-22T07:43:05Z",
+  "summary": "IG Group has reportedly hired Luke Steadman as Chief Information Security Officer, adding a cyber defence specialist whose previous employers include PEXA UK, Direct Line Group, Fidelity International and Hargreaves Lansdown. The post IG Group reportedly hires Luke Steadman as…",
+  "image": "",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3e9dc914df0d",
+  "title": "Swiss Life ETF (IE) ICAV joins SIX Swiss Exchange as new issuer",
+  "link": "https://fxnewsgroup.com/forex-news/exchanges/swiss-life-etf-ie-icav-joins-six-swiss-exchange-as-new-issuer/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-22T07:17:06Z",
+  "summary": "Today, Swiss Life ETF (IE) ICAV joins SIX Swiss Exchange as a new issuer with the listing of two passively managed equity Exchange Traded Funds (ETFs).",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/12/swisslife-etf-issuer.six-image.wide_.1920.jpg",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "UK & Europe"
+  ]
+ },
+ {
+  "id": "ab9394a4c067",
+  "title": "Outlook 2027: Kiran Pingali, Atlas Digital Markets",
+  "link": "https://www.tradersmagazine.com/departments/digital-assets/outlook-2027-kiran-pingali-atlas-digital-markets/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-22T07:00:00Z",
+  "summary": "Around-the-clock markets are reshaping best execution and price discovery.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Kiran-Pingali-Linkedin-Profile-Headshot.png",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "990579f43e39",
+  "title": "Outlook 2027: Larry Tabb, Bloomberg Intelligence",
+  "link": "https://www.tradersmagazine.com/xtra/outlook-2027-larry-tabb-bloomberg-intelligence/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-22T07:00:00Z",
+  "summary": "Market participants face a year of adapting to regulatory changes and evolving market structures.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/07/Larry-tabb.jpeg",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
   "id": "2d1aa6cfa73d",
   "title": "Understanding Vantage Copy Trading: Six Things to Check Before Choosing a Strategy in 2027",
   "link": "https://www.financemagnates.com/thought-leadership/understanding-vantage-copy-trading-six-things-to-check-before-choosing-a-strategy-in-2027/",
@@ -159,6 +1609,24 @@
   ]
  },
  {
+  "id": "f2ef800c1d35",
+  "title": "Advisory fees cover more than ever, except for business owners",
+  "link": "https://www.investmentnews.com/ria-news/advisory-fees-cover-more-than-ever-except-for-business-owners/269553",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-22T05:00:00Z",
+  "summary": "As advisory fees absorb more planning work, MarshBerry’s Justin Starnes examines why pricing has stood still and where business owner services fit",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/kall_639331818992966945.png",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "f61433270609",
   "title": "Waters Wavelength Ep. 363: Reflect and predict",
   "link": "https://www.waterstechnology.com/emerging-technologies/7953446/waters-wavelength-ep-363-reflect-and-predict",
@@ -199,7 +1667,7 @@
   "source": "FinanceAsia",
   "feed": "FinanceAsia",
   "published": "2026-12-22T01:44:00Z",
-  "summary": "Long-standing Natixis banker Ashish Jain is replacing RBC's Rod Ireland, who is retiring in March.",
+  "summary": "Long-standing Natixis banker Ashish Jain is replacing RBC's Rod Ireland, who is retiring on December 31.",
   "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2525143567.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "people",
   "also": [],
@@ -75643,1493 +77111,6 @@
   ],
   "regions": [
    "Americas"
-  ]
- },
- {
-  "id": "f9be7ad3e81e",
-  "title": "SIX Offers European Growth Program",
-  "link": "https://www.marketsmedia.com/six-offers-european-growth-program/",
-  "source": "Markets Media",
-  "feed": "Markets Media",
-  "published": "2026-11-23T08:14:36Z",
-  "summary": "The exchange group is launching the SIX European Growth Index.",
-  "image": "https://www.marketsmedia.com/wp-content/uploads/2016/09/trading-across-the-pond-150x150.png",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "2c623064abb1",
-  "title": "Comoros Forex License After the MetaQuotes Block: What MISA…",
-  "link": "https://financefeeds.com/comoros-forex-license-misa-aofa-2026/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T08:00:00Z",
-  "summary": "For two years the Comoros was the fastest and cheapest way to launch a forex or CFD brokerage. Licenses from the Mwali International Services Authority (MISA) on the island of Mohéli and the Anjouan Offshore Finance Authority (AOFA) could be obtained in weeks, with no meaningful…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/01/man-sitting-in-front-of-the-computer-760x428.jpg",
-  "section": "tech",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "2d4583408921",
-  "title": "Webull Opens Korean Stocks to Hong Kong Clients Four Months After Futu",
-  "link": "https://www.financemagnates.com/forex/brokers/webull-opens-korean-stocks-to-hong-kong-clients-four-months-after-futu/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-23T07:56:00Z",
-  "summary": "Webull's Hong Kong clients can trade South Korean stocks from today (Monday), after its local unit added shares listed on the Korea Exchange (KRX). Commissions on KOSPI and KOSDAQ stocks start at 0.08% with no platform fee, the company said. Clients pay from their US dollar…",
-  "image": "https://images.financemagnates.com/images/Webull_id_ea981a8b-2c5d-4626-87b4-1aa7c84cac74_size900.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "e163124148a6",
-  "title": "Tomorrow’s Debate: Prediction Markets Should Be Banned for Retail Investors",
-  "link": "https://www.financemagnates.com/fm-events/tomorrows-debate-prediction-markets-should-be-banned-for-retail-investors/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-23T07:50:00Z",
-  "summary": "Should retail investors be allowed to trade event contracts, or do the products create risks too close to those associated with binary options? The closing London Summit debate will approachthe tension between financial innovation and consumer protection. Supporters point to…",
-  "image": "https://images.financemagnates.com/images/FMLS%202026_id_a774ffb6-e302-4894-a6c8-1111f7a2ed7a_size900.jpeg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "36af84a8da1c",
-  "title": "FYNXT and LMAX Kiosk Partner to Bring Institutional Digital Asset Funding to Brokers and Financial Institutions",
-  "link": "https://www.financemagnates.com/thought-leadership/fynxt-and-lmax-kiosk-partner-to-bring-institutional-digital-asset-funding-to-brokers-and-financial-institutions/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-23T07:49:00Z",
-  "summary": "Singapore, 23 Nov, 2026 - FYNXT, the operating platform for capital markets, and LMAX Group, the global cross-asset marketplace for FX and digital assets, today announced the integration of LMAX Kiosk into the FYNXT ecosystem as a digital asset funding solution. The integration…",
-  "image": "https://images.financemagnates.com/images/FYNXT_id_ee2acc03-fef2-4d2e-98ae-2e62ebf699b5_size900.jpg",
-  "section": "tech",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "064b91de4ecc",
-  "title": "SIX launches European Growth Program",
-  "link": "https://fxnewsgroup.com/forex-news/exchanges/six-launches-european-growth-program/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T07:29:27Z",
-  "summary": "Today, SIX launches the SIX European Growth Program to increase the international visibility of growth companies listed in Switzerland, Spain and the UK.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2023/12/htp-six-highres.six-image.wide_.2560.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "085905b4dcbb",
-  "title": "iFOREX Gets Dubai's Nod in Principle, With Six Months to Find an Office",
-  "link": "https://www.financemagnates.com/forex/iforex-gets-dubais-nod-in-principle-with-six-months-to-find-an-office/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-23T07:28:50Z",
-  "summary": "iFOREX (LSE: IFRX), a contracts for differences (CFD) broker, has received in-principle approval from the UAE Capital Market Authority (CMA) for a Category 5 licence, the company announced today (Monday). The approval, issued on 19 November 2026, covers financial consultation…",
-  "image": "https://images.financemagnates.com/images/Futuristic%20cityscape%20of%20Dubai%20with%20Museum%20of%20the%20Future%20%28shutterstock%29_id_f2f4c30b-5a1a-4781-94fb-9a13c51a4371_size900.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "96a01e753b2c",
-  "title": "This Swedish bitcoin treasury firm lost 30 BTC trading part of its own stack",
-  "link": "https://www.coindesk.com/markets/2026/11/23/this-swedish-bitcoin-treasury-firm-lost-30-btc-trading-part-of-its-own-stack",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-23T07:18:45Z",
-  "summary": "Stockholm-listed H100 moved a slice of its bitcoin into a derivatives book after an August acquisition and has shed nearly $2 million worth of BTC by the end of September.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/4b16caa4ab1ebec0072b074bf7f21eb8d17a3b12-1300x968.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "a994318bd468",
-  "title": "Adolfo Hernandez to step down as CEO of Capita",
-  "link": "https://fxnewsgroup.com/forex-news/executives/adolfo-hernandez-to-step-down-as-ceo-of-capita/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T07:17:08Z",
-  "summary": "Capita plc (LON:CPI) today announced that Adolfo Hernandez will step down as Chief Executive Officer and as a member of the Board.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/adolfo-hernandez.jpeg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "e70db9288701",
-  "title": "ASIC Warns Scammers Are Using Real Staff Names to Sell Fake Fund Recovery",
-  "link": "https://www.financemagnates.com/forex/regulation/asic-warns-scammers-are-using-real-staff-names-to-sell-fake-fund-recovery/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-23T07:14:41Z",
-  "summary": "The Australian Securities and Investments Commission (ASIC) today (Monday) warned that scammers are posing as its staff to sell fake fund recovery services. The emails and phone calls offer to win back money lost to investment and cryptocurrency scams, in exchange for a payment…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "bec75f08c628",
-  "title": "iFOREX secures in-principle approval for UAE licence",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/iforex-secures-in-principle-approval-for-uae-licence/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T07:07:34Z",
-  "summary": "iFOREX today announced that it has received in-principle approval from the UAE Capital Market Authority (CMA) for a Category 5 licence.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2022/04/dubai.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "bd7eb0c7bd21",
-  "title": "LSEG fires back in lawsuit filed by MayStreet’s founder",
-  "link": "https://www.waterstechnology.com/data-management/7953384/lseg-fires-back-in-lawsuit-filed-by-maystreets-founder",
-  "source": "WatersTechnology",
-  "feed": "WatersTechnology",
-  "published": "2026-11-23T07:04:41Z",
-  "summary": "",
-  "image": "",
-  "section": "tech",
-  "also": [
-   "regulation"
-  ],
-  "assets": [],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "7ea753e72c46",
-  "title": "The Risk Beyond the Binance Hack",
-  "link": "https://www.tradersmagazine.com/am/the-risk-beyond-the-binance-hack/",
-  "source": "Traders Magazine",
-  "feed": "Traders Magazine",
-  "published": "2026-11-23T07:00:00Z",
-  "summary": "By Simon Forster, Managing Director and Global Co-Head of Digital Assets at TP ICAP.",
-  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/11/Screenshot-2026-11-20-at-10.02.58.png",
-  "section": "digital",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "8604c9cf166b",
-  "title": "Meta Stock $560.84: Muse Safety Report After 13% Weekly Fall",
-  "link": "https://financefeeds.com/meta-stock-560-monday-muse-safety-report-after-13-percent-weekly-fall-bull-626-bear-520/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T06:54:14Z",
-  "summary": "Updated 23 November 2026, 07:00 GMT. Meta Platforms (NASDAQ: META) last closed at $560.84 on Friday 20 November, down 5.93 percent on the day and 12.6 percent on the week, and was quoted at $568.47 after hours (StockAnalysis). Nasdaq 100 futures were up 2.80 percent at 7:01 p.m…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/meta-platforms-headquarters-menlo-park-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "799dc31b81db",
-  "title": "Brent Crude Price $92.32: Houthi Refinery Claim Before OPEC+",
-  "link": "https://financefeeds.com/brent-crude-oil-price-92-32-monday-houthi-refinery-claim-opec-plus-29-november-bull-96-bear-89/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T06:53:44Z",
-  "summary": "Updated 23 November 2026, 06:45 GMT. Brent crude for January delivery traded at $92.32 a barrel at 06:32 GMT on Monday 23 November, down 0.27 percent from Friday's $92.57 settle, after a session range of $91.57 to $93.10 (ICE data via Yahoo Finance). Over the weekend the Houthi…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/offshore-oil-rig-brent-crude-price-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "7134ccbb5f09",
-  "title": "MU Stock $594.51: Overnight Bounce After a 24% Weekly Drop",
-  "link": "https://financefeeds.com/micron-mu-stock-594-monday-overnight-bounce-after-24-percent-weekly-drop-bull-669-bear-553/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T06:53:16Z",
-  "summary": "Updated 23 November 2026, 07:00 GMT. Micron Technology (NASDAQ: MU) last closed at $594.51 on Friday 20 November, down 13.89 percent on the day and 23.6 percent on the week (StockAnalysis). In Sunday-night overnight trading the stock was up 4.6 percent, Stocktwits reported…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/micron-earnings-hiroshima-fab-0921-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "5f2c593711fa",
-  "title": "Sandisk Stock $79.24: 5% Overnight Rebound Before Dell, HP",
-  "link": "https://financefeeds.com/sandisk-sndk-stock-79-monday-5-percent-overnight-rebound-dell-hp-results-tuesday-bull-90-bear-73/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T06:52:37Z",
-  "summary": "Updated 23 November 2026, 07:00 GMT. Sandisk (NASDAQ: SNDK) last closed at $79.24 on Friday 20 November, down 16.05 percent on its first split-adjusted session (StockAnalysis). In Sunday-night overnight trading the stock was up 5.2 percent, Stocktwits reported, which would put…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sandisk-milpitas-headquarters-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "bd0e5cd63cb9",
-  "title": "etoro adds more features and improvements to etoro app",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/etoro-adds-more-features-and-improvements-to-etoro-app/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T06:48:42Z",
-  "summary": "Online broker etoro continues to expand the capabilities of the new etoro app.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/07/etoro_new_logo.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "a523664c5f15",
-  "title": "Diversa pays $1M penalty under infringement notice issued by APRA",
-  "link": "https://fxnewsgroup.com/forex-news/institutional/diversa-pays-1m-penalty-under-infringement-notice-issued-by-apra/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T06:26:09Z",
-  "summary": "APRA recently issued an infringement notice to Diversa for allegedly failing to process 10 member rollovers and fund transfers within the required timeframes.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/11/glasses_computer.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "e1f2a924dd7b",
-  "title": "Cboe U.S. Options Exchanges to evaluate risk limits at end of displayed portion of each price level",
-  "link": "https://fxnewsgroup.com/forex-news/exchanges/cboe-u-s-options-exchanges-to-evaluate-risk-limits-at-end-of-displayed-portion-of-each-price-level/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T06:09:15Z",
-  "summary": "All Cboe-affiliated U.S. Options Exchanges will make a change to evaluate risk limits for price-time matching when matching against displayed interest at a price level completes.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/10/cboe_new_trading_floor.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "39cb92796b5a",
-  "title": "ASIC warns public about scammers impersonating its staff in emails and phone calls",
-  "link": "https://fxnewsgroup.com/forex-news/regulatory/asic-warns-public-about-scammers-impersonating-its-staff-in-emails-and-phone-calls/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T05:59:58Z",
-  "summary": "ASIC is warning consumers about scammers impersonating ASIC staff in emails and phone calls, falsely offering to help recover money.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/06/asic_warning.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "fda13408ba67",
-  "title": "Riana Chaili named Group Chief Trading Officer at FTMO and OANDA",
-  "link": "https://fxnewsgroup.com/forex-news/executives/riana-chaili-named-group-chief-trading-officer-at-ftmo-and-oanda/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T05:58:16Z",
-  "summary": "Riana Chaili joined FTMO prior to its OANDA acquisition two years ago, as FTMO's Head of Trading Department.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/Riana-Chaili-FTMO-OANDA.jpg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "78a8d7ba3961",
-  "title": "Court refuses former Berndale director Stavro D’Amore’s application for leave to appeal his jail-time sentence",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/court-refuses-former-berndale-director-stavro-damores-application-for-leave-to-appeal-his-jail-time-sentence/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-23T05:52:44Z",
-  "summary": "The Full Federal Court has refused former Berndale Capital Securities Pty Ltd director Stavro D’Amore’s application for leave to appeal his jail-time sentence.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/09/court-charges.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "42d420ead840",
-  "title": "AI Lowers a Broker’s Cost per Lead, but That's the Problem",
-  "link": "https://www.financemagnates.com/forex/ai-lowers-a-brokers-cost-per-lead-but-thats-the-problem/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-23T05:44:42Z",
-  "summary": "A CySEC-regulated broker spending $250,000 a month on paid media switched its Google and Meta campaigns to the platforms’ AI audience expansion in the spring of 2026. Within three weeks, cost per lead was down 25% and lead volume was up 33%. The weekly report went green. Ninety…",
-  "image": "https://images.financemagnates.com/images/Ai_id_e6fb7a1a-f994-4546-a56c-808b2fb35d35_size900.jpeg",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "6d86a307911c",
-  "title": "Misses the MARC? UK Crypto amid FCA Rules & MiCA Opportunities",
-  "link": "https://www.financemagnates.com/fm-events/misses-the-marc-uk-crypto-amid-fca-rules-mica-opportunities/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-23T05:35:00Z",
-  "summary": "For crypto businesses deciding where to establish and expand, the UK and EU present different regulatory and commercial trade-offs. MiCA and UK requirements are influencing licensing choices, market access and the cost of serving customers. The discussion at Finance Magnates…",
-  "image": "https://images.financemagnates.com/images/FMLS%202026_id_a774ffb6-e302-4894-a6c8-1111f7a2ed7a_size900.jpeg",
-  "section": "regulation",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "42cbb903b4e0",
-  "title": "Market rout kills 50 basis points December Fed rate hike bets",
-  "link": "https://www.coindesk.com/markets/2026/11/23/market-rout-kills-50-basis-points-december-fed-rate-hike-bets",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-23T04:45:47Z",
-  "summary": "Traders have removed the possibility of a 50-basis-point December Fed rate hike after last week’s market rout.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/86094ea78f944f140cc21b29434392b1d1380382-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "abf5192d0de8",
-  "title": "KKR invests in Gentari Renewables India",
-  "link": "https://www.financeasia.com/article/kkr-invests-in-gentari-renewables-india/508749",
-  "source": "FinanceAsia",
-  "feed": "FinanceAsia",
-  "published": "2026-11-23T00:08:00Z",
-  "summary": "Malaysia's Gentari controls a range of solar, wind, hybrid and battery energy storage projects in India.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2495033347.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
-  "section": "deals",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "c23adaa82e82",
-  "title": "Apac markets brace for volatility after Anthropic’s record IPO tests AI trade",
-  "link": "https://www.financeasia.com/article/apac-markets-brace-for-volatility-after-anthropics-record-ipo-tests-ai-trade/508748",
-  "source": "FinanceAsia",
-  "feed": "FinanceAsia",
-  "published": "2026-11-22T23:30:00Z",
-  "summary": "Apac equity markets are having a difficult period as investors question the sustainability of the AI trade after Anthropic's record Nasdaq debut last week; the return of Jensen Huang at Nvidia could provide some relief.",
-  "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fshutterstock_2805042975.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8743d48b7738",
-  "title": "7 Top New Crypto Projects To Invest In November 2026",
-  "link": "https://financefeeds.com/7-top-new-crypto-projects-to-invest-in-november-2026/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T22:49:00Z",
-  "summary": "New crypto projects are coming up as blockchain development expands into artificial intelligence (AI), decentralized finance (DeFi) , zero-knowledge technology, and digital asset infrastructure. In H2 2026, several projects launched native tokens, giving investors access to…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/7-Top-New-Crypto-Projects-To-Invest-In-November-2026.jpg",
-  "section": "digital",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "a830da9843c9",
-  "title": "UBS Capital Fight Enters Final Round as Lawmakers Resume Debate",
-  "link": "https://www.advisorhub.com/ubs-capital-fight-enters-final-round-as-lawmakers-resume-debate/",
-  "source": "AdvisorHub",
-  "feed": "AdvisorHub",
-  "published": "2026-11-22T21:42:13Z",
-  "summary": "",
-  "image": "https://www.advisorhub.com/wp-content/uploads/2025/07/UBS.jpg",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "6180b18e683e",
-  "title": "5 zkEVM Projects to Watch Now",
-  "link": "https://financefeeds.com/5-zkevm-projects-to-watch-now/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T19:48:27Z",
-  "summary": "Ethereum remains the main settlement layer for decentralized finance, stablecoins, tokenized assets, and much of Web3 development. However, mainnet capacity and fees can limit applications that require frequent, low-value transactions. Zero-knowledge Ethereum Virtual Machines…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/5-zkEVM-Projects-to-Watch-Now-760x428.png",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "947430daaa3e",
-  "title": "ADGM’s FSRA Warns Nour Partners Is Neither Licensed…",
-  "link": "https://financefeeds.com/adgms-fsra-warns-nour-partners-is-neither-licensed-nor-incorporated/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T18:30:25Z",
-  "summary": "ADGM Warns Nour Partners Never Held Financial Services Authorization Abu Dhabi Global Market's Financial Services Regulatory Authority ( FSRA ) has warned that Nour Partners, a website promoting institutional investment and fund-management infrastructure, has never been…",
-  "image": "https://financefeeds.com/wp-content/uploads/2021/08/Abu-Dhabi-760x428.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "fbc13e999f6a",
-  "title": "AI research tools company BridgeWise files for TASE IPO",
-  "link": "https://fxnewsgroup.com/forex-news/platforms/ai-research-tools-company-bridgewise-files-for-tase-ipo/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-22T18:29:32Z",
-  "summary": "Brokers offering BridgeWise AI tools include etoro, Rakuten Securities, E*Trade, Interactive Brokers, and AvaTrade.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/BridgeWise-AI-research-platform.png",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "548b7ba0f38e",
-  "title": "BridgeWise Files for a Tel Aviv IPO Instead of Crossing the Atlantic: Report",
-  "link": "https://www.financemagnates.com/forex/bridgewise-files-for-a-tel-aviv-ipo-instead-of-crossing-the-atlantic-report/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-22T18:12:40Z",
-  "summary": "Israeli fintech BridgeWise has filed a prospectus for an initial public offering on the Tel Aviv Stock Exchange, Globes reported today (Sunday). The move came after the company, which develops artificial intelligence tools for investment analysis, has raised $46.6 million from…",
-  "image": "https://images.financemagnates.com/images/A%20screenshot%20of%20BridgeWise%27s%20website_id_303e20b2-af84-441a-97d7-e5939a778045_size900.jpeg",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "1408adbbd35a",
-  "title": "Bank of Russia Restricts Cifra Broker Client Trades in…",
-  "link": "https://financefeeds.com/bank-of-russia-restricts-cifra-broker-client-trades-in-wider-market-action/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T17:35:17Z",
-  "summary": "The Bank of Russia has ordered Cifra Broker LLC to suspend submitting orders and executing transactions on organized markets for certain customers, as part of a wider set of trading restrictions issued to Russian securities intermediaries and exchanges on November 20, 2026. The…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/Bank-of-Russia.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "0a38d5314c77",
-  "title": "Backward Hat Capital Accused of Raising $560 Million…",
-  "link": "https://financefeeds.com/backward-hat-capital-accused-of-raising-560-million-through-fake-fx-returns/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T16:27:24Z",
-  "summary": "SEC and CFTC Freeze Assets in $560 Million Forex Fraud Case US securities and derivatives regulators have secured an emergency asset freeze against Indiana-based Backward Hat Capital and its co-founders, Phillip Williams and Devin Johnson, over an alleged foreign-exchange…",
-  "image": "https://financefeeds.com/wp-content/uploads/2016/04/Charles_Ponzi.jpg",
-  "section": "regulation",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "c77093edc63b",
-  "title": "Payoneer Wins Conditional OCC Approval to Establish PAYO…",
-  "link": "https://financefeeds.com/payoneer-wins-conditional-occ-approval-to-establish-payo-digital-bank/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T15:35:53Z",
-  "summary": "Payoneer has received preliminary conditional approval from the Office of the Comptroller of the Currency (OCC) to establish PAYO Digital Bank, N.A., advancing its plans to issue a dollar-backed stablecoin and bring custody and cross-border payment services under federal banking…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/02/Payoneer-Enters-Growing-List-of-Fintech-Firms-Pursuing-US-Banking-Licenses-760x428.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8d15dc0340cd",
-  "title": "AMD Faces Allegations of Supplying Firmware to…",
-  "link": "https://financefeeds.com/amd-faces-allegations-of-supplying-firmware-to-u-s-blacklisted-chinese-firm/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T14:02:24Z",
-  "summary": "AMD Faces Investor Investigations Over China Firmware Allegations Advanced Micro Devices (NASDAQ: AMD) is facing shareholder-law-firm investigations after a short-seller report alleged that updated AMD server firmware continued reaching a Chinese manufacturer subject to US…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/amd-stock-openai-meta-warrants-dilution-760x428.jpg",
-  "section": "regulation",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "ffae009bc0b1",
-  "title": "Bitcoin's quantum security challenge extends to bridges, custodians and millions of coins",
-  "link": "https://www.coindesk.com/tech/2026/11/22/bitcoin-s-quantum-security-challenge-extends-to-bridges-custodians-and-millions-of-coins",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-22T14:00:00Z",
-  "summary": "Quantum computers can’t break Bitcoin network’s security yet, but Leo Fan warns that upgrading it and moving funds could take longer than expected.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/aeeabe28669425a95b4918b55a4680c3e968c1c7-6002x4001.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "1cb559626b9c",
-  "title": "Gold Price Today $3,538: 60% of Wall Street Sees Lower",
-  "link": "https://financefeeds.com/gold-price-today-3538-sunday-week-ahead-thanksgiving-december-fed-hike-odds-bull-3700-bear-3430/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T13:14:56Z",
-  "summary": "Updated 22 November 2026, 13:30 GMT. Spot gold last traded near $3,537.90 an ounce at 5 p.m. ET on Friday 20 November, down 2.38 percent on the day after a low of $3,502.93, its weakest since September 2025 (Kitco). Spot trading reopens on Sunday evening, US time. In Kitco's…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/gold-price-4286-bull-4750-bear-3850-bullion-0926-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8fd0df31d461",
-  "title": "Intel Stock $51: HP and Dell Results Test PC Demand Tuesday",
-  "link": "https://financefeeds.com/intel-intc-stock-51-sunday-week-ahead-hp-dell-results-thanksgiving-bull-56-bear-48/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T13:14:33Z",
-  "summary": "Updated 22 November 2026, 13:30 GMT. Intel (NASDAQ: INTC) last closed at $51.28 on Friday 20 November, down 7.97 percent on the day and about 14 percent on the week, then traded at $53.00 after hours (StockAnalysis). The first company-specific test of the new week lands on…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/intel-headquarters-santa-clara-2023-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "5e5d825d839b",
-  "title": "Cyber Investigates $1 Million Bridge Exploit as Upbit and…",
-  "link": "https://financefeeds.com/cyber-investigates-1-million-bridge-exploit-as-upbit-and-bithumb-freeze-transfers/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T12:15:16Z",
-  "summary": "Cyber, the Ethereum Layer 2 network formerly known as CyberConnect, is investigating a suspected cross-chain bridge exploit after 5.21 million CYBER tokens were unexpectedly minted on Solana and an equivalent amount was released from its Ethereum bridge reserves on November 21…",
-  "image": "https://financefeeds.com/wp-content/uploads/2025/12/Screenshot-2025-12-09-125207-760x428.png",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "0d9fe24ea3d5",
-  "title": "Chainflip Confirms $12 Million Hack, Offers Attacker 10%…",
-  "link": "https://financefeeds.com/chainflip-confirms-12-million-hack-offers-attacker-10-bounty/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T11:08:46Z",
-  "summary": "Cross-chain cryptocurrency exchange Chainflip has confirmed that approximately $12 million in Bitcoin, Ether and stablecoins was stolen from its vaults on November 21, 2026, expanding an initial $4.86 million loss estimate and offering the attacker a 10% bounty to return the…",
-  "image": "https://financefeeds.com/wp-content/uploads/2025/11/phone-hackers-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "6f296ac0ef62",
-  "title": "Start the Conversations Early: Opening Networking Blitz at The Folly",
-  "link": "https://www.financemagnates.com/fm-events/start-the-conversations-early-opening-networking-blitz-at-the-folly/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-22T10:55:00Z",
-  "summary": "The business conversations do not have to wait until the conference doors open. Tomorrow, on 23 November, the Opening Networking Blitz at The Folly brings confirmed Finance Magnates Summit London 2026 attendees together ahead of the main event. The evening is an opportunity to…",
-  "image": "https://images.financemagnates.com/images/FMLS%3A25_id_24cf937c-1dc9-43b6-93e6-4b9ad7add64c_size900.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "466f15ab86f7",
-  "title": "Federal Judge Rejects CFTC’s Second Bid to Block New…",
-  "link": "https://financefeeds.com/federal-judge-rejects-cftcs-second-bid-to-block-new-yorks-kalshi-lawsuit/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T10:11:47Z",
-  "summary": "A federal judge has rejected the Commodity Futures Trading Commission's second emergency attempt to block New York's enforcement action against Kalshi , leaving the prediction market operator facing a November 23 hearing over a proposed restraining order that the company warns…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Kalshi-Goes-Live-With-a-Product-US-Brokers-Wont-Ignore-760x428.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "2b7e4900ce7b",
-  "title": "FX week in review: etoro layoffs, XTB shares drop, FDCTech raises $25M, FXCM Pro sold, IG shuts EU offices",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/fx-week-in-review-etoro-layoffs-xtb-shares-drop-fdctech-raises-25m-fxcm-pro-sold-ig-shuts-eu-offices/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-22T09:56:53Z",
-  "summary": "Which well-known personality in the FX and CFDs space is putting $25 million into B2B provider FDCTech?",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/forex-news.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "db315474e1d8",
-  "title": "Stablecoins in Financial Services: From Roadmap to Rails",
-  "link": "https://www.financemagnates.com/fm-events/stablecoins-in-financial-services-from-roadmap-to-rails/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-22T08:00:00Z",
-  "summary": "Stablecoins are no longer only a roadmap item for banks, payments firms and asset managers. The harder question is how to make token-based settlement and treasury use cases work within real safeguarding, operational and regulatory controls. A conversation hosted in 2 days at the…",
-  "image": "https://images.financemagnates.com/images/FMLS%202026_id_a774ffb6-e302-4894-a6c8-1111f7a2ed7a_size900.jpeg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "c12f92185288",
-  "title": "Anthropic Stock $88.91: 5 Analyst Targets Average $134",
-  "link": "https://financefeeds.com/anthropic-ant-stock-88-91-sunday-week-ahead-second-week-after-ipo-bull-97-bear-83/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T06:52:11Z",
-  "summary": "Updated 22 November 2026, 07:00 GMT. Anthropic (NASDAQ: ANT) starts its second week of trading at $88.91 , its Friday 20 November close, 7.1 percent above the $83 IPO price (StockAnalysis; Nasdaq.com). In Friday after-hours trading the stock was quoted at $87.80, down $1.11…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Anthropic-Hits-16.8-Billion-but-IPO-Buzz-Starts-to-Cool-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "4e6e74b42868",
-  "title": "Brent Crude Price $92.57 Before OPEC+ Sets 2027 Quotas",
-  "link": "https://financefeeds.com/brent-crude-oil-price-92-57-sunday-week-ahead-opec-plus-29-november-2027-quotas-bull-97-bear-88/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T06:51:50Z",
-  "summary": "Updated 22 November 2026, 07:00 GMT. Brent crude for January delivery last settled at $92.57 a barrel on Friday 20 November, up 0.64 percent on the day and down 3.41 percent on the week, its third weekly fall in a row (ICE settlement via Yahoo Finance; EnergyNow). The February…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/offshore-oil-rig-brent-crude-price-760x428.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "f6b0ee53e55a",
-  "title": "MU Stock $594.51: Dell and HP Results Due Tuesday",
-  "link": "https://financefeeds.com/micron-mu-stock-594-sunday-week-ahead-dell-hp-results-thanksgiving-bull-669-bear-530/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T06:51:28Z",
-  "summary": "Updated 22 November 2026, 07:00 GMT. Micron Technology (NASDAQ: MU) goes into the Thanksgiving week at $594.51 , its Friday 20 November close, after a 13.89 percent fall that capped a 23.6 percent weekly loss (StockAnalysis). In Friday after-hours trading the stock was quoted at…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/micron-earnings-hiroshima-fab-0921-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d6d9f190c141",
-  "title": "Sandisk Stock $79.24: Dell and HP Report Tuesday",
-  "link": "https://financefeeds.com/sandisk-sndk-stock-79-sunday-week-ahead-dell-hp-results-24-november-bull-88-bear-70/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-22T06:51:09Z",
-  "summary": "Updated 22 November 2026, 07:00 GMT. Sandisk (NASDAQ: SNDK) goes into the Thanksgiving week at $79.24 , its Friday 20 November close, after a 16.05 percent fall on its first split-adjusted session (StockAnalysis). In after-hours trading on Friday the stock was quoted at $81.40…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/sandisk-milpitas-headquarters-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "701426e636db",
-  "title": "Mitsubishi UFJ Bank Confirms Leak of 6.5 Million Customer…",
-  "link": "https://financefeeds.com/mitsubishi-ufj-bank-confirms-leak-of-6-5-million-customer-records-in-cyberattack/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T23:22:43Z",
-  "summary": "MUFG Data Breach Exposes 8 Million Records as PLAID Cuts Forecast Mitsubishi UFJ Financial Group (MUFG) has disclosed customer-data exposure across five financial businesses following a cyberattack on technology provider PLAID, with approximately 8 million records affected and…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/ai-memory-crypto-hack-study-760x428.jpg",
-  "section": "tech",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "801f6488043f",
-  "title": "CoreWeave stock prediction: $56.47 bull, $22.92 bear",
-  "link": "https://financefeeds.com/coreweave-stock-prediction-39-51-bull-56-47-bear-22-92/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T21:37:00Z",
-  "summary": "CoreWeave closed Friday with a record revenue backlog and a new traded low on the same tape. The backlog does not set the next 27 sessions. Nasdaq's official close on 20 November 2026 was $39.51. Through the 31 December close, the path from the last 90 daily log-returns is a…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/coreweave-wordmark-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "312b3b5c9eae",
-  "title": "Meta stock prediction: $664.52 bull, $460.13 bear",
-  "link": "https://financefeeds.com/meta-stock-prediction-560-84-bull-664-52-bear-460-13/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T21:07:00Z",
-  "summary": "Meta stock prediction into 31 December 2026 is a bull of $664.52, a base of $533.01, and a bear of $460.13, and that trio is not the Street's 12-month average. The path starts at the Friday 20 November 2026 Nasdaq close of $560.84 and runs 27 sessions. The obvious reading treats…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/meta-hacker-way-sign-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "3f3f6a4a2395",
-  "title": "IG Group’s Former UK Parent Files £0 Capital…",
-  "link": "https://financefeeds.com/ig-groups-former-uk-parent-files-0-capital-statement-after-jersey-move/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T20:47:12Z",
-  "summary": "IG Group's former UK-listed parent has registered four corporate filings with Companies House, including a statement showing £0 in nominal share capital, following the completion of the brokerage group's restructuring under a new Jersey-incorporated holding company.The November…",
-  "image": "https://financefeeds.com/wp-content/uploads/2018/06/ig_group_trading-760x428.jpg",
-  "section": "regulation",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "b5943083ed40",
-  "title": "Ashton Kutcher net worth: $500 million",
-  "link": "https://financefeeds.com/ashton-kutcher-net-worth-500-million/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T20:46:10Z",
-  "summary": "The $7 billion figure attached to Ashton Kutcher this week is not his net worth. Ashton Kutcher net worth is $500 million on the estimate Celebrity Net Worth published on 16 November 2026 . About $100 million of that is acting, about $100 million is older venture bets, and $300…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/ashton-kutcher-portrait-brussels-2023-760x428.jpg",
-  "section": "digital",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8e2a4dda9974",
-  "title": "How to Use Bitcoin Ordinals and Runes Profitably in 2026",
-  "link": "https://financefeeds.com/how-to-use-bitcoin-ordinals-and-runes/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T20:03:08Z",
-  "summary": "Bitcoin is no longer used only for sending and receiving digital currency. Over time, developers have introduced new ways to create and exchange digital assets directly on its network. Two notable examples are Ordinals and Runes, which have attracted collectors, traders…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Bitcoin-Ordinals-and-Runes-in-Neon-3D-760x428.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "adddf95fc6d0",
-  "title": "6 Top Intent-Based Trading Platforms in 2026",
-  "link": "https://financefeeds.com/6-top-intent-based-trading-platforms-in-2026/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T19:53:59Z",
-  "summary": "Decentralised trading is becoming more sophisticated as crypto users look for better prices, faster execution, and fewer transaction complications. Traditional decentralised exchanges (DEXs) can expose traders to issues such as slippage, high gas fees, and maximal extractable…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Six-Intent-Based-Trading-Platforms-760x428.png",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "ff787ec17465",
-  "title": "7 Best Ways Blockchain Could Help Reduce Food Waste",
-  "link": "https://financefeeds.com/best-ways-blockchain-could-help-reduce-food-waste/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T19:47:09Z",
-  "summary": "Millions of tonnes of food are lost or wasted every year, even as many communities struggle with food insecurity. The problem occurs at different stages, from harvesting and storage to transportation, retail, and household consumption. Poor coordination, inaccurate demand…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Blockchain-and-Food-Waste_-Smart-Supply-Chain-760x428.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "3ea43ea898af",
-  "title": "Zcash Miner Fortitude Moves Closer to Nasdaq Listing After…",
-  "link": "https://financefeeds.com/zcash-miner-fortitude-moves-closer-to-nasdaq-listing-after-merger-approval/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T17:58:19Z",
-  "summary": "Fortitude Mining has moved closer to a Nasdaq listing after HeartSciences shareholders approved their proposed business combination, clearing a major transaction requirement for the Digital Currency Group-backed Zcash miner. The deal remains subject to Nasdaq approval and other…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/Zcash-Sets-a-Deadline-760x428.webp",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "50a435182dc3",
-  "title": "Bitcoin bounces 9% from two-year low to retake $60,000 as traders eye Monday’s stock open",
-  "link": "https://www.coindesk.com/markets/2026/11/21/bitcoin-bounces-9-from-two-year-low-to-retake-usd60-000-as-traders-eye-monday-s-stock-open",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-21T17:50:00Z",
-  "summary": "The sell-off wiped out $1.8 billion in leveraged crypto positions, mostly from bullish bets on rising prices.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/6a50d7f76698cadd3cc56a5abf007eb4039d9d74-1163x450.png?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "694670c3d882",
-  "title": "BTCS Faces $54 Million Aave Loan Liquidation Risk as Ether…",
-  "link": "https://financefeeds.com/btcs-faces-54-million-aave-loan-liquidation-risk-as-ether-falls/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T17:05:21Z",
-  "summary": "Nasdaq-listed Ethereum treasury company BTCS has warned that its approximately $54 million borrowing position on decentralized lending protocol Aave could face liquidation if Ether prices continue falling, exposing the company's cryptocurrency collateral to automated…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/04/Aave-DAO-Greenlights-25M-Grant-Program-and-Token-Distribution-for-Aave-Labs-760x428.jpg",
-  "section": "deals",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d0351967ec9c",
-  "title": "Hong Kong Publishes Bill to Expand Crypto Licensing Beyond…",
-  "link": "https://financefeeds.com/hong-kong-publishes-bill-to-expand-crypto-licensing-beyond-trading-platforms/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T15:02:24Z",
-  "summary": "Hong Kong has published legislation that would require cryptocurrency custodians, dealers, investment advisers and asset managers to obtain regulatory approval, extending mandatory oversight beyond virtual asset trading platforms and bringing more digital asset businesses under…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/07/Hong-Kong-SFC-640x428.jpg",
-  "section": "regulation",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "41318fa8f57b",
-  "title": "ECB Invites Financial Firms to Test Tokenized Deposits and…",
-  "link": "https://financefeeds.com/ecb-invites-financial-firms-to-test-tokenized-deposits-and-securities-under-appia/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T14:11:03Z",
-  "summary": "The European Central Bank (ECB) is inviting financial institutions and technology providers to join experiments involving tokenized bank deposits, securities and shared blockchain infrastructure, setting a December 11 deadline for the first applications under its Appia…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/ECB-Exposes-How-Few-European-Businesses-Accept-Crypto-760x428.jpg",
-  "section": "digital",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ]
- },
- {
-  "id": "f1a16b892199",
-  "title": "Sky’s USDS Holds $1 Peg Despite $2 Billion in…",
-  "link": "https://financefeeds.com/skys-usds-holds-1-peg-despite-2-billion-in-withdrawals-and-illicit-fund-claims/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T13:37:25Z",
-  "summary": "Sky Protocol processed more than $2 billion in USDS stablecoin redemptions on November 19, 2026, as investors withdrew funds following an investigation linking $518 million in historical transactions through its infrastructure to wallets associated with illicit activity.The…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/05/SKY-Price-Forecast-760x428.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "b1ee58173605",
-  "title": "Intel Stock $51.28: Lowest Close Since Results, Down 14%",
-  "link": "https://financefeeds.com/intel-intc-stock-51-saturday-week-ahead-after-14-percent-weekly-drop-bull-56-bear-48/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T13:15:13Z",
-  "summary": "Updated 21 November 2026, 13:30 GMT. Intel (NASDAQ: INTC) closed Friday at $51.28 , down $4.44 or 7.97 percent, on volume of about 209 million shares, then traded at $53.00 after hours (StockAnalysis). The stock lost about 14 percent this week, from $59.66 on 13 November, and…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/intel-santa-clara-headquarters-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "1605ea19ca97",
-  "title": "Gold Price Today $3,538: $3,500 Test After 9% Weekly Drop",
-  "link": "https://financefeeds.com/gold-price-today-3538-saturday-week-ahead-after-9-percent-weekly-drop-bull-3700-bear-3420/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T13:14:53Z",
-  "summary": "Updated 21 November 2026, 13:30 GMT. Spot gold ended Friday near $3,537.90 an ounce at 5 p.m. ET, down $86.30 or 2.38 percent on the day, after trading as low as $3,502.93, its lowest level since September 2025 (Kitco). That leaves gold roughly 9 percent below the $3,883 it held…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/gold-400-oz-good-delivery-bars-760x428.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "6082857bd291",
-  "title": "Ether treasury firm BTCS warns SEC its $54 million Aave loan could be liquidated",
-  "link": "https://www.coindesk.com/markets/2026/11/21/ether-treasury-firm-btcs-warns-sec-its-usd54-million-aave-loan-could-be-liquidated",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-21T12:30:00Z",
-  "summary": "BTCS cut its reported Aave debt by about $10 million in ten days, but falling ether prices are keeping its collateral under pressure.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/a0b9c77ef2096d8c4905fefac8edbe280eb49ff3-1920x1080.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "cb9fb83c1fa2",
-  "title": "US Lawmakers Propose 30% Whistleblower Rewards for…",
-  "link": "https://financefeeds.com/us-lawmakers-propose-30-whistleblower-rewards-for-prediction-market-fraud/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T12:17:23Z",
-  "summary": "Two US Democratic lawmakers have introduced legislation offering whistleblowers rewards of 10% to 30% of monetary sanctions in qualifying prediction market fraud cases, creating a financial incentive to report suspected insider trading involving platforms such as Kalshi and…",
-  "image": "https://financefeeds.com/wp-content/uploads/2016/04/CFTC-awards-whistleblower-10-million.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "019f856a9d5a",
-  "title": "What Is a Dark Pool in Crypto? How Large Orders Trade…",
-  "link": "https://financefeeds.com/what-is-a-dark-pool-in-crypto-how-it-works/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T11:30:58Z",
-  "summary": "Large cryptocurrency transactions can create problems for traders who need to move substantial amounts of capital without affecting market prices. When an investor places a large buy or sell order on a public exchange, other market participants can see the order and react before…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Gemini_Generated_Image_mpitobmpitobmpit-760x428.jpg",
-  "section": "digital",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "98341727285e",
-  "title": "Weekly Review: Why Brokers Pursue Client Book Deals; IG Closes European Offices",
-  "link": "https://www.financemagnates.com/forex/weekly-review-why-brokers-pursue-client-book-deals-ig-closes-european-offices/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-21T08:00:00Z",
-  "summary": "The forex and trading industry saw a series of ownership changes, business restructurings and regulatory developments this week. FXCM's ongoing breakup continued to reshape the institutional and retail brokerage landscape, while another broker moved to expand its US futures…",
-  "image": "https://images.financemagnates.com/images/Capital.com%20bought%20FxPro%E2%80%99s%20EU%20clients%20in%20October%27s%20book-buying%20spree%20%28Source%3A%20Dubai%202026%20iFX%20Expo%29._id_083df114-2320-4df1-81bf-4652d90eee7b_size900.jpg",
-  "section": "regulation",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Middle East & Africa",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "45923ce34511",
-  "title": "FX Tales #2: (More) Stories from the Floor",
-  "link": "https://www.financemagnates.com/fm-events/fx-tales-2-more-stories-from-the-floor/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-21T07:54:00Z",
-  "summary": "At Finance Magnates Summit London, trading-floor history is full of lessons that rarely make it into a formal panel. FX Tales returns with practitioners sharing the memorable, surprising and sometimes funny experiences behind London’s trading culture. Last year, we heard how to…",
-  "image": "https://images.financemagnates.com/images/FMLS%202026_id_a774ffb6-e302-4894-a6c8-1111f7a2ed7a_size900.jpeg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "17837479fa19",
-  "title": "ANT Stock $88.91: Friday Low Came 5 Cents Above IPO Price",
-  "link": "https://financefeeds.com/anthropic-ant-stock-88-91-saturday-week-ahead-after-friday-low-tested-83-ipo-price-bull-97-bear-80/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T06:51:22Z",
-  "summary": "Updated 21 November 2026, 07:00 GMT. Anthropic (NASDAQ: ANT) closed its first full week as a public company at $88.91 on Friday, down 8.50 percent from Thursday's $97.17 debut close (Nasdaq.com; Yahoo Finance). Friday's low was $83.05 , five cents above the $83 IPO price, before…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Anthropic-Hits-16.8-Billion-but-IPO-Buzz-Starts-to-Cool-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "30c193c2dfc3",
-  "title": "Micron (MU) Stock $594.51 After a 24% Weekly Drop",
-  "link": "https://financefeeds.com/micron-mu-stock-594-saturday-week-ahead-after-24-percent-weekly-drop-bull-669-bear-553/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T06:51:05Z",
-  "summary": "Updated 21 November 2026, 07:00 GMT. Micron Technology (NASDAQ: MU) closed Friday at $594.51 , down 13.89 percent from Thursday's $690.44 (StockAnalysis; Yahoo Finance). That left the stock down 23.6 percent for the week, from $778.31 on 13 November. Friday's fall came as…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/09/micron-earnings-hiroshima-fab-0921-760x428.jpg",
-  "section": "regulation",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "104fb5dd941b",
-  "title": "Brent Crude Price $92.57: 8 Days to OPEC+ 2027 Quota Call",
-  "link": "https://financefeeds.com/brent-crude-oil-price-92-57-saturday-week-ahead-opec-plus-29-november-bull-96-bear-89/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-21T06:50:49Z",
-  "summary": "Updated 21 November 2026, 07:00 GMT. Brent crude for January delivery settled Friday at $92.57 a barrel, up 0.64 percent on the day but down 3.41 percent for the week, its third weekly loss in a row (EnergyNow). Friday's bounce followed reports of a tanker fire near the Strait…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/08/offshore-oil-rig-brent-crude-price-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth"
-  ],
-  "regions": [
-   "Americas",
-   "Middle East & Africa",
-   "Asia Pacific"
   ]
  }
 ]
