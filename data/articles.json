@@ -1,5 +1,158 @@
 [
  {
+  "id": "739031fdbc37",
+  "title": "Finextra's year in review",
+  "link": "https://www.finextra.com/newsarticle/48910/finextras-year-in-review?utm_medium=rssfinextra&utm_source=finextrafeed",
+  "source": "Finextra",
+  "feed": "Finextra",
+  "published": "2026-12-24T00:01:00Z",
+  "summary": "With 2026 drawing to a close, we take a look back at our most popular news items, videos and community engagement activities over the course of the past year.",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "231ff5fc88ea",
+  "title": "How RIAs drove organic growth in 2026 — and how they can next year",
+  "link": "https://www.financial-planning.com/news/how-rias-drove-organic-growth-in-2026-and-how-they-can-next-year",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-23T21:00:00Z",
+  "summary": "New clients and new assets are increasingly central to firms’ intrinsic value, even as they become harder to secure. AI, short video, teams and marketing can all help achieve organic growth at no great cost.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/adobestock-910280025.jpeg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e990018ab106",
+  "title": "tastytrade Restores Service After 10-Hour Outage as Users Report Password Resets",
+  "link": "https://www.financemagnates.com/forex/brokers/tastytrade-restores-service-after-10-hour-outage-as-users-report-password-resets/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-23T20:49:43Z",
+  "summary": "IG Group’s US brokerage tastytrade restored its trading platform on Wednesday after a ten-hour outage that allegedly left customers unable to manage positions overnight and through the first 24 minutes of the regular US stock market session. According to the broker’s official…",
+  "image": "https://images.financemagnates.com/images/tastytrade_id_14aaa0b4-789e-4f05-b6cd-b1cd357c74f1_size900.jpg",
+  "section": "tech",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2392803fafda",
+  "title": "Goldman Sachs’ Latest Acquisition Targets Thematic ETFs",
+  "link": "https://www.advisorhub.com/goldman-sachs-latest-acquisition-targets-thematic-etfs/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-23T20:24:29Z",
+  "summary": "The asset manager on Wednesday extended its buying spree with an agreement to purchase thematic ETFs from KraneShares.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2024/08/GOLDMAN.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5bee79533b51",
+  "title": "Clear Street Cuts Equity Research",
+  "link": "https://www.tradersmagazine.com/xtra/clear-street-cuts-equity-research/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-23T20:18:00Z",
+  "summary": "The fintech and brokerage concern launched the business in November 2024.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/hand-is-holding-scissors-Depositphotos_41863501_L.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5ca1475f72fc",
+  "title": "Short-Selling Broker TradeZero Launches 23/5 Trading, but Overnight Shorts Must Wait",
+  "link": "https://www.financemagnates.com/forex/brokers/short-selling-broker-tradezero-launches-235-trading-but-overnight-shorts-must-wait/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-23T20:08:00Z",
+  "summary": "TradeZero has extended trading in US stocks and ETFs to 23 hours a day, five days a week. However, one of the broker’s signature services, short selling, remains unavailable during the new overnight session. For example, if bad news breaks at 10 pm Eastern Time (ET), TradeZero…",
+  "image": "https://images.financemagnates.com/images/Orion%20Szathmary%20Emerges%20CEO%20of%20TradeZero%20Canada%20Securities_id_82fb6d1c-4bea-49f5-a90e-4bdbc135a11a_size900.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "5b12e0d3ad85",
+  "title": "Advisors get RMD snafu fix from Congress as Secure 3.0 seems more likely",
+  "link": "https://www.financial-planning.com/news/advisors-get-rmd-snafu-fix-from-congress-as-secure-3-0-seems-more-likely",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-23T19:30:14Z",
+  "summary": "The passage of the Secure 2.0 Technical Corrections Act will ensure that 67-year-old can at least plan with certainty to begin their RMDs at 73 years old. And a new retirement bill seems more likely.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/flourish-visualisation-31288115-969af9e831280235.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "79ad5324ebff",
+  "title": "Deals & Moves: RIA Platform Claro Snags Savvy Wealth Duo",
+  "link": "https://www.wealthmanagement.com/ria-news/deals-moves-creative-planning-s-united-acquires-375m-nj-based-advisory",
+  "source": "WealthManagement.com",
+  "feed": "WealthManagement.com",
+  "published": "2026-12-23T19:05:41Z",
+  "summary": "In other moves, Creative Planning’s United Capital adds a $375M N.J.-based advisory, Cetera fully acquires a 401(k) focused firm, and LPL snags a 13-year veteran of Raymond James.",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt70170e320a173196/6b2c638cdc960e6d8a9d6ddf/Janelle-Van-Meel-Cindy-Alvarez-promo.jpg?width=720&quality=80&disable=upscale",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "b89bfecfcbce",
   "title": "4T Markets UK Revenue Rises 31% as Annual Profit Reaches…",
   "link": "https://financefeeds.com/4t-markets-uk-revenue-rises-31-as-annual-profit-reaches-23880/",
@@ -4667,7 +4820,7 @@
   "source": "FinanceAsia",
   "feed": "FinanceAsia",
   "published": "2026-12-22T03:21:00Z",
-  "summary": "After a busy year for Apac's capital markets, FinanceAsia's team is taking a short break with FA's next newsletter on January 3.",
+  "summary": "After a busy year for Apac's capital markets, FinanceAsia's team is taking a short break with FA's next newsletter on January 4.",
   "image": "https://cdn.i.haymarketmedia.asia/?n=finance-asia%2fcontent%2fFA_Happy+Holidays_900x600.jpg&h=684&w=1216&q=100&v=6f1ca3c47c&c=1",
   "section": "markets",
   "also": [],
@@ -5083,7 +5236,7 @@
   "feed": "WealthManagement.com",
   "published": "2026-12-21T19:11:00Z",
   "summary": "Entrepreneurs, regulators, advisors and wealth executives poised to have an outsized impact on the industry in the coming years.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt7bf92034bc67e84e/6b25b302054c8153b86c647f/ten-to-watch-2026-promo_(1).jpg?width=720&quality=80&disable=upscale",
+  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt7bf92034bc67e84e/6b2bf8b9b385a008352e241b/ten-to-watch-2026-promo_(2).jpg?width=720&quality=80&disable=upscale",
   "section": "wealth",
   "also": [],
   "assets": [
@@ -76999,171 +77152,6 @@
   ],
   "assets": [
    "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "2b8ea93203f9",
-  "title": "Celebrity-Endorsed Token Schemes: Legal Liability, SEC…",
-  "link": "https://financefeeds.com/celebrity-endorsed-token-schemes/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T18:47:49Z",
-  "summary": "KEY TAKEAWAYS Kim Kardashian settled Securities and Exchange Commission charges for $1.26 million in October 2022, covering disgorgement, interest, and penalties over an undisclosed $250,000 EthereumMax promotion payment. Floyd Mayweather and DJ Khaled paid a combined $767,500…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Celebrity-Endorsed-Token-Schemes-1-760x428.jpg",
-  "section": "digital",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "4c07ef0b3d88",
-  "title": "iFOREX to Establish UAE Office as It Pursues Full…",
-  "link": "https://financefeeds.com/iforex-to-establish-uae-office-as-it-pursues-full-regulatory-authorisation/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T18:44:30Z",
-  "summary": "iFOREX Gets Initial UAE Approval, Targets Q1 2027 Launch London-listed CFD broker iFOREX Financial Trading Holdings (LSE: IFRX) has received in-principle approval from the United Arab Emirates ’ Capital Market Authority (CMA) for a Category 5 licence, bringing the company closer…",
-  "image": "https://financefeeds.com/wp-content/uploads/2021/10/iFOREX.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "ea76d07da862",
-  "title": "People Moves: FinServ Appoints Five Board Members for 2027-28",
-  "link": "https://www.wealthmanagement.com/career-moves/people-moves-finserv-appoints-five-board-members-for-coming-year",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-23T18:41:46Z",
-  "summary": "Also, NewEdge taps a former BlackRock executive to lead strategy push, Advisor360° continues leadership moves, and Focus partner firm Crestwood adds a CIO.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blt5016c830be5a53dd/6b05adedc4ed1a6c53ccd56e/jessica-perez-finserv.jpg?width=720&quality=80&disable=upscale",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "8fa4b2ebafd2",
-  "title": "Galaxy Digital’s Business Model: Trading, Mining,…",
-  "link": "https://financefeeds.com/galaxy-digitals-business-model/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T18:38:35Z",
-  "summary": "KEY TAKEAWAYS Galaxy Digital reported $323 million in net income and $569 million in adjusted gross profit for Q3 2026, with $455 million in adjusted EBITDA, compared with a $77 million adjusted EBITDA loss in Q2. Total assets under management reached $5.9 billion, up more than…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Galaxy-Digitals-Business-Mode-760x428.webp",
-  "section": "deals",
-  "also": [
-   "tech"
-  ],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "4785cdb73a98",
-  "title": "Live from The Folly: Finance Magnates Summit London Kicks Off With the Opening Networking Blitz",
-  "link": "https://www.financemagnates.com/fm-events/live-from-the-folly-fmls26-kicks-off-in-london-with-the-opening-networking-blitz/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-23T18:35:56Z",
-  "summary": "The Finance Magnates Summit in London got off to the traditional start on Monday evening with the Opening Networking Blitz. The party brought together brokers, liquidity providers, and fintech people to network ahead of the conference and exhibition on Tuesday. TheBlitz is back…",
-  "image": "https://images.financemagnates.com/images/Finance%20Magnates%20Summit%20London%2026%3A%20Opening%20Networking%20Blitz._id_1224e9df-3e52-46f9-9048-f7dbb68b5dcc_size900.jpeg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "7d39172ab9de",
-  "title": "Backpack Wins US Exchange and Clearing Approvals for Its…",
-  "link": "https://financefeeds.com/backpack-wins-us-exchange-and-clearing-approvals-for-its-global-order-book-plan/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T18:32:41Z",
-  "summary": "The US Commodity Futures Trading Commission has designated Backpack’s TLD Markets as a contract market and registered its affiliate TLD Clearing as a derivatives clearing organisation. The orders give Backpack two of the roles it needs for a US crypto derivatives business. On 18…",
-  "image": "https://financefeeds.com/wp-content/uploads/2025/11/U.S.-Senate-Agriculture-Committee-Pushes-for-CFTC-Oversight-of-Crypto-Spot-Markets-760x428.webp",
-  "section": "digital",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe"
-  ]
- },
- {
-  "id": "6e30f7e2b4ed",
-  "title": "Webull Revenue Rises 39% as Options Surge and Attributable…",
-  "link": "https://financefeeds.com/webull-revenue-rises-39-as-options-surge-and-attributable-profit-falls/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T18:31:23Z",
-  "summary": "Webull’s third-quarter results show how differently a strong trading quarter can look depending on which line of the accounts an investor follows. Revenue reached $218.7 million in the three months ended 30 September, up 39% year on year and 10% from the previous quarter…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/10/Webull-Buying-Power-vs.-Crypto-Buying-Power-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "72d188205ffe",
-  "title": "Can Crypto Trading Earn You a Full-Time Income? The Math…",
-  "link": "https://financefeeds.com/can-crypto-trading-earn-you-a-full-time-income/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-23T18:29:22Z",
-  "summary": "KEY TAKEAWAYS Approximately 80% of day traders quit within their first two years, while active traders underperform market indexes by 6.5% annually, according to data compiled by Tradeciety. Aave V3 recorded a 4.21% supplier yield on USDC on November 16, 2026, meaning a $100,000…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Can-Crypto-Trading-Earn-You-a-Full-Time-Income-760x428.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
   ],
   "regions": [
    "Americas"
