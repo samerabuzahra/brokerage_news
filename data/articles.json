@@ -1,5 +1,46 @@
 [
  {
+  "id": "118ed7b2750e",
+  "title": "Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%,…",
+  "link": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-26T21:08:15Z",
+  "summary": "The crypto market is approaching the end of 2026 with substantial annual losses across several of its largest digital assets. Bitcoin is down approximately 43.4% since January 1, while Ether has lost 46.6%, XRP has declined 56.2%, and Solana has fallen 51.6%. At 18:10 UTC on…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/6-Smart-Ways-to-Read-Market-News-Like-a-Professional-Crypto-Trader-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "ca05cdc03533",
+  "title": "TEPCO Divests Bitcoin Mining Subsidiary as Japan’s Surplus…",
+  "link": "https://financefeeds.com/tepco-divests-bitcoin-mining-subsidiary-as-japans-surplus-energy-market-faces-commercial-test/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-26T19:10:47Z",
+  "summary": "Tokyo Electric Power Grid has transferred its entire ownership of Agile Energy X, a Bitcoin mining and distributed computing venture established in 2022, to XEA Solutions, a company represented by Agile Energy X Chief Executive Officer Kenji Tateiwa.According to Agile Energy X's…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/09/bitcoin-btc-price-prediction-98000-bull-60000-bear-760x428.jpg",
+  "section": "deals",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "cd320976b07c",
   "title": "S&P 500 Ends Christmas Week at 7,431: Goldman and…",
   "link": "https://financefeeds.com/sp-500-ends-christmas-week-at-7431-goldman-and-morgan-stanley-both-target-8700-for-2027/",
@@ -77191,44 +77232,5 @@
    "UK & Europe"
   ],
   "img_checked": true
- },
- {
-  "id": "d6a2b38264c0",
-  "title": "Market Brief: OpenAI, Google and Anthropic Threaten Nvidia’s Dominance With Custom AI Chips",
-  "link": "https://www.advisorhub.com/morning-bell-wrapup-11-24-2026/",
-  "source": "AdvisorHub",
-  "feed": "AdvisorHub",
-  "published": "2026-11-24T14:53:41Z",
-  "summary": "Active managers who briefly looked like they might finally have their moment earlier this year are once again confronting a familiar problem",
-  "image": "https://www.advisorhub.com/wp-content/uploads/2026/04/MarketBrief.gif",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "b362e60f1e13",
-  "title": "Fusionist Identifies ACE Exploit Method, Plans Exchange…",
-  "link": "https://financefeeds.com/fusionist-identifies-ace-exploit-method-plans-exchange-recovery/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-24T14:47:43Z",
-  "summary": "Web3 gaming project Fusionist said on November 24 that it has identified how an attacker exploited its ACE token infrastructure and intends to pursue legal action, two days after a security breach triggered unauthorized token minting and the depletion of assets backing its…",
-  "image": "https://financefeeds.com/wp-content/uploads/2025/11/phone-hackers-760x428.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
  }
 ]
