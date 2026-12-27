@@ -1,5 +1,223 @@
 [
  {
+  "id": "5b3b19c315c8",
+  "title": "Institutional CFD Access on Crypto Exchanges: What Quant…",
+  "link": "https://financefeeds.com/institutional-cfd-access-crypto-exchanges-quant-teams/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T11:37:29Z",
+  "summary": "Crypto exchanges that run MetaTrader 5 CFD desks now give quant teams gold, forex, indices and oil from the same account as crypto, margined in USDT, with Expert Advisors, sub-accounts and, on some venues, API access. The checks that matter are the operating entity, the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/07/Bitget-Muscles-Into-the-Top-Three-for-TradFi-Perpetuals-760x428.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa"
+  ]
+ },
+ {
+  "id": "acd8c0936e06",
+  "title": "FX week in review: CMC buys NZ broker, ASIC cancels CFD broker license, IG hires CISO",
+  "link": "https://fxnewsgroup.com/forex-news/retail-forex/fx-week-in-review-cmc-buys-nz-broker-asic-cancels-cfd-broker-license-ig-hires-ciso/",
+  "source": "FX News Group",
+  "feed": "FX News Group",
+  "published": "2026-12-27T09:56:34Z",
+  "summary": "In this past holiday shortened week there was still some interesting news to report in the online trading sector.",
+  "image": "https://fxnewsgroup.com/wp-content/uploads/2020/06/forex-news.jpg",
+  "section": "regulation",
+  "also": [
+   "people"
+  ],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "427c9b5cfa7d",
+  "title": "5 Ways to Automate Your Crypto Savings So You Never Have to…",
+  "link": "https://financefeeds.com/5-ways-to-automate-your-crypto-savings-so-you-never-have-to-watch-price-charts-daily/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T07:59:17Z",
+  "summary": "Checking crypto prices every day can make investing stressful and encourage decisions based on short-term market movements. Automated crypto savings offer another approach by allowing investors to schedule purchases, deposits, and portfolio adjustments in advance. Instead of…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Automating-Crypto-Savings-in-Neon-Future-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "889a6453806f",
+  "title": "How to Build an Emergency Cash Buffer Alongside Your Crypto…",
+  "link": "https://financefeeds.com/how-to-build-an-emergency-cash-buffer-alongside-your-crypto-portfolio/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T07:48:08Z",
+  "summary": "Crypto investments can experience sharp price swings, making them unreliable for covering unexpected expenses. If an emergency occurs during a market downturn, selling digital assets could force you to accept losses or disrupt your investment plans. An emergency cash buffer…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Building-an-Emergency-Cash-Buffer-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "85bfd7738c1f",
+  "title": "5 Top Ways the SEC’s New Crypto Custody Rules Affect…",
+  "link": "https://financefeeds.com/5-top-ways-the-secs-new-crypto-custody-rules-affect-investment-advisers-and-funds/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T07:39:19Z",
+  "summary": "The growth of digital assets has created new custody challenges for investment advisers and regulated funds. Traditional custody requirements do not always accommodate the technical and operational demands of holding crypto assets, particularly newer tokens that established…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/SEC-Crypto-Custody-Rules-Explained-760x428.png",
+  "section": "regulation",
+  "also": [
+   "digital"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "875ecba88bdc",
+  "title": "6 Best Mobile Crypto Wallets 2026",
+  "link": "https://financefeeds.com/6-best-mobile-crypto-wallets-2026/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T07:24:57Z",
+  "summary": "Mobile crypto wallets make it easier to manage digital assets without relying on a desktop computer. Users can send and receive cryptocurrencies, monitor balances, swap tokens, and connect to decentralised applications directly from their phones. However, not every wallet offers…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Best-Mobile-Crypto-Wallets-2026-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "bc0bc8c1c561",
+  "title": "6 Top Ways to Analyze a DeFi Project",
+  "link": "https://financefeeds.com/6-top-ways-to-analyze-a-defi-project/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T07:13:48Z",
+  "summary": "Decentralised finance (DeFi) offers financial services such as lending, borrowing, trading, and staking without relying on traditional intermediaries. However, not every protocol has a sustainable business model, reliable security, or enough liquidity to support its users…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/DeFi-Analysis-Dashboard-in-Neon-Glow-760x428.png",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "714f733ce9dc",
+  "title": "Anthropic Stock $157: Worth More Than Meta on 15% of Sales",
+  "link": "https://financefeeds.com/anthropic-ant-stock-157-sunday-worth-more-than-meta-on-15-percent-of-sales-bull-165-bear-138/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T06:58:25Z",
+  "summary": "Updated 27 December 2026. Anthropic (NASDAQ: ANT) last closed at a record $157.05 on Thursday, 24 December, and traded at $157.88 after hours that evening ( StockAnalysis ). At about $2.15 trillion, the company is now valued above Meta Platforms, although its revenue over the…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/anthropic-nasdaq-opening-bell-ant-ipo-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "eb1621c70d1d",
+  "title": "Dow Futures Reopen Tonight: Hormuz Claims, Chip Bill Clock",
+  "link": "https://financefeeds.com/dow-futures-reopen-last-four-sessions-of-2026/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T06:58:06Z",
+  "summary": "Dow futures reopen at 6:00 p.m. ET on Sunday, 27 December, the normal weekly start of CME's electronic market, after three days without trading. The March Dow contract last traded at 50,857 when it stopped for Christmas at 1:15 p.m. ET on Thursday ( Yahoo Finance ). Two things…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nyse-trading-floor-us500-cfd-spreads-760x428.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "074ba43bec89",
+  "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
+  "link": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T06:57:46Z",
+  "summary": "Updated 27 December 2026. SpaceX (NASDAQ: SPCX) last closed at $155.15 , its close of Thursday's half-day Christmas Eve session, and traded at $154.99 in after-hours dealing that evening ( StockAnalysis ). That leaves the stock up 12.5 percent in December with four sessions of…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/11/spacex-starship-catch-approach-760x428.jpg",
+  "section": "deals",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "Asia Pacific"
+  ]
+ },
+ {
+  "id": "399226c3ce2a",
+  "title": "Will Trump Sign the Chip Export Bill? Yes, He Says, by 1 Jan",
+  "link": "https://financefeeds.com/will-trump-sign-the-chip-export-bill/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-27T06:57:24Z",
+  "summary": "Yes, by his own account: President Donald Trump said on Thursday, 24 December, that he will sign the Export Controls Modernization Act, the chip export bill Congress passed unanimously last week. \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" he…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/10/nvidia-headquarters-santa-clara-1-760x428.jpg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas",
+   "UK & Europe",
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "f89e43f38145",
   "title": "Binance Hit by Previously Undisclosed North Korean Hacks…",
   "link": "https://financefeeds.com/binance-hit-by-previously-undisclosed-north-korean-hacks-targeting-five-employees/",
@@ -77023,213 +77241,6 @@
   "source": "Finextra",
   "feed": "Finextra",
   "published": "2026-11-24T15:42:28Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "24f96be0de3c",
-  "title": "Kalshi Hires the Litigator Who Beat the CFTC as State Gambling Battles Escalate",
-  "link": "https://www.financemagnates.com/executives/moves/kalshi-hires-the-litigator-who-beat-the-cftc-as-state-gambling-battles-escalate/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Executives",
-  "published": "2026-11-24T15:40:00Z",
-  "summary": "Kalshi has appointed Yaakov Roth as general counsel, the lawyer who helped overturn a US regulator’s attempt to block its election contracts. . The move comes as the prediction-market exchange fights a broader set of disputes over whether its products fall under federal…",
-  "image": "https://images.financemagnates.com/images/Yaakov%20Roth%2C%20General%20Counsel%20at%20Kalshi_id_da0bef6e-09dc-466c-aee2-47e862c05c88_size900.jpeg",
-  "section": "regulation",
-  "also": [
-   "people"
-  ],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ],
-  "img_checked": true
- },
- {
-  "id": "f23f2d1db814",
-  "title": "Nvidia Brings Back Jensen Huang But The Probe Continues",
-  "link": "https://financefeeds.com/nvidia-brings-back-jensen-huang/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-24T15:35:45Z",
-  "summary": "Nvidia 's board voted unanimously on November 22 to reinstate Jensen Huang as president, chief executive officer and board director, effective immediately, the company disclosed in an 8-K filing and a press release on November 23 . The board accepted Huang's resignation on…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Nvidia-Brings-Back-Jensen-Huang-But-The-Probe-Continues-760x428.webp",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "069827a4a245",
-  "title": "JP Morgan, HSBC and StoneX pilot digital gold trades",
-  "link": "https://www.finextra.com/newsarticle/48805/jp-morgan-hsbc-and-stonex-pilot-digital-gold-trades?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-24T15:29:00Z",
-  "summary": "HSBC, JP Morgan and StoneX have carried out the first live trades of fractions of physical gold bars, using it as collateral in legally binding wholesale market transaction.",
-  "image": "",
-  "section": "markets",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "ba1dcd8f6420",
-  "title": "JPMorgan, HSBC and StoneX Complete First Digital Gold Trades",
-  "link": "https://financefeeds.com/jpmorgan-hsbc-stonex-first-digital-gold-trades/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-24T15:24:17Z",
-  "summary": "JPMorgan Chase, HSBC and StoneX have completed the first trades of a new form of digital gold in London, using electronic ownership rights to pooled physical bullion in live wholesale transactions under a pilot from the World Gold Council (WGC). Bloomberg reported that the pilot…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/images-14.jpeg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "2bb350f6d6c4",
-  "title": "Google Patents A System To Put You Inside AI Movies",
-  "link": "https://financefeeds.com/google-patents-a-system-to-put-you-inside-ai/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-24T15:22:07Z",
-  "summary": "Google has filed a patent for a system called \"My Channel\" that uses data it holds on a user to create a customized artificial intelligence television channel with shows starring that viewer as the protagonist. The United States Patent and Trademark Office (USPTO) published the…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Google-Patents-A-System-To-Put-You-Inside-AI-Movies-760x428.jpg",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Americas",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "d4dc37e93f61",
-  "title": "Curi Capital Sets Sights on Acquisitions, Aims to Nearly Triple Client Base",
-  "link": "https://www.wealthmanagement.com/ria-news/curi-capital-takes-on-vistria-wealth-partners-as-investors",
-  "source": "WealthManagement.com",
-  "feed": "WealthManagement.com",
-  "published": "2026-11-24T15:13:17Z",
-  "summary": "CEO Dimitri Eliopoulos plans to grow the firm from 3,400 to 10,000-plus families over the next five to seven years, with new capital partners supporting M&A and expansion.",
-  "image": "https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/bltd60ba30f70a2a898/6b05a99e0a150402c34f3cdc/RMB_ChicagoEliopoulos_promo.jpg?width=720&quality=80&disable=upscale",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "c4685a70cdae",
-  "title": "Cboe launches KPI binary options",
-  "link": "https://fxnewsgroup.com/forex-news/exchanges/cboe-launches-kpi-binary-options/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-24T15:07:24Z",
-  "summary": "Cboe Global Markets, Inc today launched KPI binary options, a new class of listed options tied to company-specific, key performance indicators (KPIs).",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2021/10/cboe_new_trading_floor.jpg",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "fdc6ff04b636",
-  "title": "Anchorage Digital to unveil new asset-management subsidiary",
-  "link": "https://www.coindesk.com/business/2026/11/24/anchorage-digital-to-unveil-new-asset-management-subsidiary",
-  "source": "CoinDesk",
-  "feed": "CoinDesk",
-  "published": "2026-11-24T15:06:32Z",
-  "summary": "The crypto custody technology firm said it will unveil a separate subsidiary called 61st Parallel Asset Management.",
-  "image": "https://cdn.sanity.io/images/s3y3vcno/production/51258c76d4b544bf939b8e71747497d2f14fe12e-1600x1068.jpg?fm=jpg&w=800&h=450&crop=focalpoint&fit=clip",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "376e65c91821",
-  "title": "Crypto Fear and Greed Hits 11 After Bitcoin’s Huang…",
-  "link": "https://financefeeds.com/crypto-fear-and-greed-hits-11/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-24T15:04:48Z",
-  "summary": "The Crypto Fear and Greed Index stood at 11 on November 24, its eighth consecutive day in extreme fear territory, according to Alternative.me . Bitcoin traded near $60,172 at 08:13 UTC after briefly surging to $64,505 on November 23 when Nvidia reinstated Jensen Huang as chief…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Crypto-Fear-and-Greed-Hits-11-After-Bitcoins-Huang-Spike-Fades-760x401.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "d68172eea738",
-  "title": "FMLS 2026: A great day in London, and a new direction for LeapRate",
-  "link": "https://www.leaprate.com/platforms-technology/fmls-2026-london-leaprate-ai-coverage/",
-  "source": "LeapRate",
-  "feed": "LeapRate",
-  "published": "2026-11-24T15:00:00Z",
-  "summary": "David Hobart reflects on Finance Magnates Summit London 2026 and the AI panel that inspired a dedicated new area of editorial coverage at LeapRate. The post FMLS 2026: A great day in London, and a new direction for LeapRate first appeared on LeapRate .",
-  "image": "https://www.leaprate.com/wp-content/uploads/2026/11/conf2.png",
-  "section": "markets",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "beb1b86e817f",
-  "title": "The AI advantage starts with knowing what not to automate",
-  "link": "https://www.finextra.com/blogposting/33560/the-ai-advantage-starts-with-knowing-what-not-to-automate?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-24T14:58:42Z",
   "summary": "Author: A finextra community member",
   "image": "",
   "section": "tech",
