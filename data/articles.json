@@ -1,5 +1,29 @@
 [
  {
+  "id": "f89e43f38145",
+  "title": "Binance Hit by Previously Undisclosed North Korean Hacks…",
+  "link": "https://financefeeds.com/binance-hit-by-previously-undisclosed-north-korean-hacks-targeting-five-employees/",
+  "source": "FinanceFeeds",
+  "feed": "FinanceFeeds",
+  "published": "2026-12-26T23:42:26Z",
+  "summary": "Binance Executive Computer Breaches Raise Fresh Institutional Custody Concerns After $6.34 Billion Theft North Korean hackers reportedly compromised computers belonging to at least five Binance employees, including two executives, in a previously undisclosed series of…",
+  "image": "https://financefeeds.com/wp-content/uploads/2026/12/Binance-Locks-Down-Staff-Devices-After-6.3B-Hack-760x428.webp",
+  "section": "digital",
+  "also": [
+   "tech"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas",
+   "Middle East & Africa",
+   "Asia Pacific"
+  ]
+ },
+ {
   "id": "118ed7b2750e",
   "title": "Crypto Market 2026 Scoreboard: Bitcoin Down 43%, Ether 47%,…",
   "link": "https://financefeeds.com/crypto-market-2026-scoreboard-bitcoin-down-43-ether-47-xrp-56-with-five-days-left/",
@@ -77213,23 +77237,6 @@
   "assets": [],
   "regions": [
    "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "17592abd95ba",
-  "title": "CommerzVentures launches €50m fund for AI fintechs",
-  "link": "https://www.finextra.com/newsarticle/48804/commerzventures-launches-50m-fund-for-ai-fintechs?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-24T14:57:00Z",
-  "summary": "German fintech investor CommerzVentures has launched a €50 million fund that will back early-stage firms working on the intersection of AI and financial services.",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "UK & Europe"
   ],
   "img_checked": true
  }
