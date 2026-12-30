@@ -1,5 +1,103 @@
 [
  {
+  "id": "176cf6fb0292",
+  "title": "Wealth Enhancement adds retirement and tax specialists",
+  "link": "https://www.investmentnews.com/retirement-planning/wealth-enhancement-adds-retirement-and-tax-specialists/269605",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-29T23:08:14Z",
+  "summary": "Two new East Coast partnerships add deep tax and retirement planning expertise to Wealth Enhancement's national advisory network.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/deni_638955171461718769.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f3d2b025ee74",
+  "title": "Advisors look to SEC ‘safe harbor’ to bring comms rules into modern age",
+  "link": "https://www.financial-planning.com/news/advisors-look-to-sec-safe-harbor-to-bring-comms-rules-into-modern-age",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-29T23:02:33Z",
+  "summary": "Advisors try to limit business conversations to live phone calls, yet many still receive texts and other off-channel messages from clients. An SEC proposal aims to give them some legal protections.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/415352227.jpg?resize=1200,675",
+  "section": "regulation",
+  "also": [
+   "wealth"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "f1fb53a28019",
+  "title": "Court Blocks CFTC Approval of Single-Stock Perpetuals",
+  "link": "https://www.tradersmagazine.com/featured_articles/court-blocks-cftc-approval-of-single-stock-perpetuals/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-29T22:44:00Z",
+  "summary": "The dispute centers on whether contracts without expiration dates legally qualify as futures.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2022/07/Court-Case.jpeg",
+  "section": "regulation",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "bf7114d3eee7",
+  "title": "The top 10 recruiting moves and M&A deals in the IBD channel in 2026",
+  "link": "https://www.financial-planning.com/news/the-top-10-recruiting-moves-and-m-amp-a-deals-in-the-ibd-channel-in-2026",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-29T22:18:54Z",
+  "summary": "LPL Financial, Ameriprise and Osaic and their rivals displayed the accelerating size of independent advisor movement, the complexity of the channel and the importance of bank-based teams to it.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/flourish-visualisation-29181414-bc2eefc4ca2918e8.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "1abb4f2d56d0",
+  "title": "Edward Jones’ Partners Elect to Swap $1B into New Profit-Linked Stakes",
+  "link": "https://www.advisorhub.com/edward-jones-partners-elect-to-swap-1b-into-new-profit-linked-stakes/",
+  "source": "AdvisorHub",
+  "feed": "AdvisorHub",
+  "published": "2026-12-29T21:49:21Z",
+  "summary": "The exchange equated to 64% of outstanding Class A limited partnership interests, according to a filing on Tuesday.",
+  "image": "https://www.advisorhub.com/wp-content/uploads/2025/11/Edwardjones.jpg",
+  "section": "wealth",
+  "also": [
+   "deals"
+  ],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "a492ca280aad",
   "title": "Agentic commerce at scale: Why trust is the new foundation for payments",
   "link": "https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed",
@@ -1750,6 +1848,24 @@
   "regions": [
    "Americas",
    "UK & Europe"
+  ]
+ },
+ {
+  "id": "543fa74fc76d",
+  "title": "IRS increases business mileage rate for 2027",
+  "link": "https://www.financial-planning.com/news/irs-increases-business-standard-mileage-rate-for-2027",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2026-12-28T19:48:50Z",
+  "summary": "The Internal Revenue Service upped the optional standard mileage rate for business use of automobiles in 2027 by 0.5 cents, while setting the new rate at 76.5 cents per mile.",
+  "image": "https://www.accountingtoday.com/wp-content/uploads/sites/5/2016/12/driverthumbsup.jpg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
   ]
  },
  {
@@ -77226,121 +77342,5 @@
    "Global"
   ],
   "img_checked": true
- },
- {
-  "id": "4e5c13bb7866",
-  "title": "EU Plans $55B Sovereign Tech Fund for AI and Quantum Firms:…",
-  "link": "https://financefeeds.com/european-union-seeks-55b-for-ai-and-quantum/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-25T13:02:42Z",
-  "summary": "The European Union (EU) plans to create a fund of up to €50 billion ($54.7 billion) to invest in artificial intelligence (AI) and quantum computing companies, the Financial Times reported on Wednesday . Two officials involved in the talks told the FT that the proposed Sovereign…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/European_Union_Flags_2a-760x428.jpg",
-  "section": "tech",
-  "also": [
-   "digital"
-  ],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "9f020aa24643",
-  "title": "AfricaNenda Foundation launches State of Inclusive Payments in Africa 2026",
-  "link": "https://www.finextra.com/newsarticle/48810/africanenda-foundation-launches-state-of-inclusive-payments-in-africa-2026?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-25T13:00:00Z",
-  "summary": "This year’s report highlighted that instant payments systems (IPS) in Africa are having a clear impact on financial inclusion, economic growth, and user trust.",
-  "image": "",
-  "section": "markets",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "7317d10d0926",
-  "title": "My class of future financial planners fills me with hope — and fear",
-  "link": "https://www.financial-planning.com/opinion/my-class-of-future-financial-planners-fills-me-with-hope-and-fear",
-  "source": "Financial Planning",
-  "feed": "Financial Planning",
-  "published": "2026-11-25T13:00:00Z",
-  "summary": "Ric Edelman worries his diverse, idealistic crop of aspiring advisors may fall prey to industry “wolves” that value sales over mentorship and fiduciary practice.",
-  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/11/Edelman-crop.png",
-  "section": "wealth",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "e32ced01dde4",
-  "title": "Tokenized Deposits and Wholesale Settlement: Market Data and Institutional Shifts",
-  "link": "https://www.finextra.com/blogposting/33570/tokenized-deposits-and-wholesale-settlement-market-data-and-institutional-shifts?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-25T12:54:48Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "tech",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "5b70c79ca510",
-  "title": "Linux Foundation aims to combat fraud with Open Financial Trust Alliance",
-  "link": "https://www.finextra.com/newsarticle/48812/linux-foundation-aims-to-combat-fraud-with-open-financial-trust-alliance?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-25T12:51:00Z",
-  "summary": "Last week, the Linux Foundation announced the Open Financial Trust Alliance (OFTA), focused on enabling an interoperable security network.",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "245334c4e2f8",
-  "title": "Nexo Survey: 22.7% of Australian Crypto Holders Would…",
-  "link": "https://financefeeds.com/nexo-survey-australian-crypto-holders-borrow-rather-than-sell-cgt/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-25T12:49:27Z",
-  "summary": "Key Facts Nexo's Digital Wealth in Motion 2026 study polled 1,000 Australian investors on how they fund major goals and expenses. 22.7% of crypto holders would consider borrowing instead of selling because of the capital gains tax changes, against 10.0% of non-crypto holders…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/nexo-digital-wealth-in-motion-australian-investor-survey-2026-760x428.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
  }
 ]
