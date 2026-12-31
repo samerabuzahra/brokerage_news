@@ -1,5 +1,118 @@
 [
  {
+  "id": "991b830e8e93",
+  "title": "Singapore’s Investbanq expands wealth platform partner network",
+  "link": "https://www.privatebankerinternational.com/news/investbanq-expands-wealth-platform-partner-network/",
+  "source": "Private Banker International",
+  "feed": "Private Banker International",
+  "published": "2026-12-31T09:01:34Z",
+  "summary": "New partners include Indonesian digital banking and systems integrator PT Infosys Solusi Terpadu and Swedish core banking provider Vilja.",
+  "image": "https://www.privatebankerinternational.com/wp-content/uploads/sites/5/2026/12/shutterstock_2777394983-1.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Asia Pacific"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "9786112bb741",
+  "title": "Outlook 2027: Meighan McGowan, OTC Markets Group",
+  "link": "https://www.tradersmagazine.com/xtra/outlook-2027-meighan-mcgowan-otc-markets-group/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-31T08:00:00Z",
+  "summary": "Growing U.S. demand for international equities is driving cross-border trading opportunities.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Meighan-McGowan.jpg",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "76adc24f130e",
+  "title": "\"I Never Think That I've Arrived\": CMC's Peter Cruddas Heads into 2027 with More to Build",
+  "link": "https://www.financemagnates.com/forex/i-never-think-that-ive-arrived-cmcs-peter-cruddas-heads-into-2027-with-more-to-build/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-31T07:00:00Z",
+  "summary": "Peter Cruddas heads into 2027 with a record half-year behind CMC Markets and, by his account, plenty still to build. Almost four decades after founding the company, the 73-year-old former milkman is still looking for the next idea. “I never think that I’ve arrived. I always…",
+  "image": "",
+  "section": "markets",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "2b9d60d47885",
+  "title": "Prop Firm FTMO Lets US Traders Pay Fees and Get Payouts in Crypto",
+  "link": "https://www.financemagnates.com/forex/prop-firm-ftmo-lets-us-traders-pay-fees-and-get-payouts-in-crypto/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Forex",
+  "published": "2026-12-31T06:28:00Z",
+  "summary": "FTMO said yesterday (Wednesday) that eligible US customers can now pay entry fees and collect payouts in digital assets. The prop trading company runs both options through zerohash, a US crypto infrastructure provider. FTMO is also an investor in its supplier. It took part in…",
+  "image": "https://images.financemagnates.com/images/FTMO%20enters%20the%20US_id_4ac47556-2dd4-4d26-be54-8f482d3f6186_size900.jpg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "9348f473b972",
+  "title": "Outlook 2027: Adeniyi Abiodun, Mysten Labs",
+  "link": "https://www.tradersmagazine.com/departments/digital-assets/outlook-2027-adeniyi-abiodun-mysten-labs/",
+  "source": "Traders Magazine",
+  "feed": "Traders Magazine",
+  "published": "2026-12-31T06:00:00Z",
+  "summary": "Autonomous AI agents are creating demand for trading infrastructure, compliance and accountability.",
+  "image": "https://www.tradersmagazine.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-20.11.05.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Equities"
+  ],
+  "regions": [
+   "Global"
+  ]
+ },
+ {
+  "id": "33c8f6b85d2c",
+  "title": "WatersTechnology’s best of 2026",
+  "link": "https://www.waterstechnology.com/emerging-technologies/7953447/waterstechnologys-best-of-2026",
+  "source": "WatersTechnology",
+  "feed": "WatersTechnology",
+  "published": "2026-12-31T01:07:10Z",
+  "summary": "",
+  "image": "",
+  "section": "tech",
+  "also": [],
+  "assets": [],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "2b94890ccfc4",
   "title": "Inside the Fed's December debate: hawks, job market pain, and AI risks",
   "link": "https://www.investmentnews.com/fixed-income/inside-the-feds-december-debate-hawks-job-market-pain-and-ai-risks/269607",
@@ -77256,123 +77369,6 @@
   "assets": [],
   "regions": [
    "Middle East & Africa"
-  ],
-  "img_checked": true
- },
- {
-  "id": "cd4f0468859d",
-  "title": "Tomb Fork Economics: Why Most Algorithmic Pegs Collapse Fast",
-  "link": "https://financefeeds.com/tomb-fork-economics/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-25T17:59:16Z",
-  "summary": "KEY TAKEAWAYS DefiLlama recorded $217.58 million in Tomb Finance TVL on April 24, 2022, its highest reading since its data began in February 2022. The Fantom Foundation had reported that Tomb Finance surpassed $1.5 billion in TVL in late 2021. Its TVL later fell to about $21,000…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Tomb-Fork-Economics-760x428.png",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "fb66378678af",
-  "title": "Emerging Layer-1 Chains: What Sets Small-Cap Networks Apart",
-  "link": "https://financefeeds.com/emerging-layer-1-chains/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-25T17:55:25Z",
-  "summary": "KEY TAKEAWAYS Kaspa uses GHOSTDAG consensus on a proof-of-work directed acyclic graph, processing parallel blocks to achieve high throughput while maintaining the security guarantees of traditional mining. Sei built a native order matching engine directly into its Layer-1…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Emerging-Layer-1-Chains-760x428.webp",
-  "section": "tech",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "0a0140e4e701",
-  "title": "Songbird and Flare’s Canary Network: Why Testing…",
-  "link": "https://financefeeds.com/songbird-and-flares-canary-network/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-25T17:48:39Z",
-  "summary": "KEY TAKEAWAYS Songbird operates as Flare's canary network, where new protocols face real economic conditions before reaching mainnet, using SGB tokens that carry actual financial value. FAssets v1.1 launched on Songbird on May 14, 2025, enabling XRP holders to mint FXRP tokens…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/Songbird-and-Flares-Canary-Network-760x428.webp",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "d01dabea49eb",
-  "title": "Nasdaq Falls 4% as Tariff Proposals Meet Hotter Core PCE",
-  "link": "https://financefeeds.com/nasdaq-falls-4-as-tariff-proposals-meet-hotter-core-pce/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-25T17:33:18Z",
-  "summary": "The Nasdaq Composite fell more than 4% on Wednesday, November 25, 2026, as new U.S. tariff proposals, hotter-than-expected underlying inflation and renewed selling in artificial intelligence stocks weighed on Wall Street. The index traded at 22,743.45, down 4.17%, at…",
-  "image": "https://financefeeds.com/wp-content/uploads/2026/11/nasdaq-mercedes-f1-760x428.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "Equities"
-  ],
-  "regions": [
-   "Americas",
-   "UK & Europe",
-   "Asia Pacific"
-  ]
- },
- {
-  "id": "598a90ca8144",
-  "title": "Lawsuit alleges unlicensed advisor hid leveraged crypto token's fatal flaw",
-  "link": "https://www.investmentnews.com/regulation-legal-compliance/lawsuit-alleges-unlicensed-advisor-hid-leveraged-crypto-tokens-fatal-flaw/269179",
-  "source": "InvestmentNews",
-  "feed": "InvestmentNews",
-  "published": "2026-11-25T17:20:44Z",
-  "summary": "Ethereum recovered fully - the leveraged token lost everything",
-  "image": "https://cdn-res.keymedia.com/cms/images/in/kall_639312295932869639.png",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Wealth",
-   "Crypto"
-  ],
-  "regions": [
-   "Americas"
-  ]
- },
- {
-  "id": "b86e84c99809",
-  "title": "Ukraine Approves Crypto Rules After Disagreements Between Regulators",
-  "link": "https://www.financemagnates.com/cryptocurrency/ukraine-approves-crypto-rules-after-disagreements-between-regulators/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Crypto",
-  "published": "2026-11-25T16:43:00Z",
-  "summary": "Ukraine’s parliament has approved legislation establishing a regulatory framework for cryptocurrencies, introducing authorization requirements for service providers and setting rules for taxation and consumer protection. The Verkhovna Rada passed the Virtual Assets Bill on…",
-  "image": "https://images.financemagnates.com/images/A%20flag%20of%20Ukraine_id_3fca57d1-bbea-4b79-838e-3e3a5f0d0d0d_size900.jpg",
-  "section": "digital",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe"
   ],
   "img_checked": true
  }
