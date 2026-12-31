@@ -1,5 +1,44 @@
 [
  {
+  "id": "2b94890ccfc4",
+  "title": "Inside the Fed's December debate: hawks, job market pain, and AI risks",
+  "link": "https://www.investmentnews.com/fixed-income/inside-the-feds-december-debate-hawks-job-market-pain-and-ai-risks/269607",
+  "source": "InvestmentNews",
+  "feed": "InvestmentNews",
+  "published": "2026-12-30T23:26:35Z",
+  "summary": "Minutes from the Fed's December meeting reveal a divided room debating faster hikes, economic pain and an AI-fuelled investment boom.",
+  "image": "https://cdn-res.keymedia.com/cms/images/in/jame_639052231152535202.png",
+  "section": "tech",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "5dbf63078e84",
+  "title": "Europe Is Moving Away From Tether. Why Is the Dollar Still Winning?",
+  "link": "https://www.financemagnates.com/cryptocurrency/europe-is-moving-away-from-tether-why-is-the-dollar-still-winning/",
+  "source": "Finance Magnates",
+  "feed": "Finance Magnates · Crypto",
+  "published": "2026-12-30T20:01:00Z",
+  "summary": "More than half of the stablecoins issued under the EU’s MiCA framework are pegged to the euro. Yet as European exchanges phase out Tether’s USDT, another dollar-backed stablecoin is emerging as the biggest beneficiary. On July 30, Gate Europe ended trading in EURC, Circle’s…",
+  "image": "https://images.financemagnates.com/images/Crypto%20Bought%20the%20Gold%20Story.%20Mines%20Are%20a%20Different%20Business._id_e2359100-5fb4-4e9e-bfff-a837438a4842_size900.jpeg",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "FX & CFD",
+   "Crypto"
+  ],
+  "regions": [
+   "UK & Europe"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "c22746ed719a",
   "title": "Kalshi Faces Eight Massachusetts Legal Claims as Court…",
   "link": "https://financefeeds.com/kalshi-faces-eight-massachusetts-legal-claims-as-court-rejects-bid-to-dismiss-sports-betting-lawsuit/",
@@ -77334,40 +77373,6 @@
   ],
   "regions": [
    "UK & Europe"
-  ],
-  "img_checked": true
- },
- {
-  "id": "58f065fccec5",
-  "title": "What the RBI's Draft Model Risk Guidance Means for AI Agents in Banks",
-  "link": "https://www.finextra.com/blogposting/33573/what-the-rbis-draft-model-risk-guidance-means-for-ai-agents-in-banks?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-25T16:41:19Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "35cd8179e704",
-  "title": "Zytra AI launches AI governance platform",
-  "link": "https://www.finextra.com/pressarticle/111788/zytra-ai-launches-ai-governance-platform?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-25T16:40:00Z",
-  "summary": "Zytra AI today released FinProof under CC BY 4.0 on HuggingFace — the first publicly available AI safety evaluation benchmark built for banking and financial services.",
-  "image": "",
-  "section": "tech",
-  "also": [],
-  "assets": [],
-  "regions": [
-   "Global"
   ],
   "img_checked": true
  }
