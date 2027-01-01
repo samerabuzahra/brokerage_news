@@ -1,5 +1,138 @@
 [
  {
+  "id": "010dea70582c",
+  "title": "Ask an Advisor: Firing clients, and other New Year resolutions",
+  "link": "https://www.financial-planning.com/list/ask-an-advisor-firing-clients-and-other-new-year-resolutions",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2027-01-01T13:00:00Z",
+  "summary": "Moving on from difficult clients, consolidating accounts and tackling their own paperwork: Financial pros share what they plan to do differently in 2027.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/AdobeStock_1661231198.jpeg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "8cb5f665211d",
+  "title": "The 2027 retirement income playbook",
+  "link": "https://www.financial-planning.com/news/the-2027-retirement-income-playbook",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2027-01-01T10:10:00Z",
+  "summary": "With Americans living longer, advisors face growing challenges when planning longer retirements for clients. Meanwhile, the Social Security trust fund is nearing projected depletion.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/retirement-4.jpeg?resize=1200,675",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
+  "id": "e393aba8eb99",
+  "title": "Broker Exante’s technology chief reportedly leaves with team overhaul unfinished",
+  "link": "https://www.leaprate.com/executives-moves/broker-exantes-technology-chief-reportedly-leaves-with-team-overhaul-unfinished/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2027-01-01T08:41:37Z",
+  "summary": "Richard Forss has reportedly left multi-asset broker Exante after about two and a half years as technology chief, with, by his own account, a reorganisation of its technology teams still unfinished. The post Broker Exante’s technology chief reportedly leaves with team overhaul…",
+  "image": "",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "f48a09c65c52",
+  "title": "FTMO lets eligible US prop traders pay and get paid in crypto",
+  "link": "https://www.leaprate.com/payments-fintech/ftmo-lets-eligible-us-prop-traders-pay-and-get-paid-in-crypto/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2027-01-01T08:29:06Z",
+  "summary": "Eligible US traders can now pay FTMO entry fees and receive payouts in digital assets through zerohash, whose coverage limits sit alongside the firm's own state exclusions. The post FTMO lets eligible US prop traders pay and get paid in crypto first appeared on LeapRate .",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "3544c19603af",
+  "title": "New York’s binding stablecoin rules take effect 18 January",
+  "link": "https://www.leaprate.com/regulation/new-yorks-binding-stablecoin-rules-take-effect-18-january/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2027-01-01T07:57:14Z",
+  "summary": "New York's financial regulator is making its stablecoin rules binding from 18 January. Crypto firms gain a route to self-certify qualifying coins, but must first update listing policies. The post New York’s binding stablecoin rules take effect 18 January first appeared on…",
+  "image": "https://www.leaprate.com/wp-content/uploads/2027/01/STORY-79925-a.webp",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Crypto"
+  ],
+  "regions": [
+   "Americas"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "41e8143d3bd5",
+  "title": "Raj Naik steps down as marketing chief at broker Hantec Markets",
+  "link": "https://www.leaprate.com/executives-moves/raj-naik-steps-down-as-marketing-chief-at-broker-hantec-markets/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2027-01-01T07:42:24Z",
+  "summary": "Raj Naik has reportedly left as marketing chief of Hantec Markets, a contracts for difference (CFD) broker, and has yet to name his next employer. The post Raj Naik steps down as marketing chief at broker Hantec Markets first appeared on LeapRate .",
+  "image": "https://www.leaprate.com/wp-content/uploads/2026/04/hantec-markets.png",
+  "section": "people",
+  "also": [],
+  "assets": [
+   "FX & CFD"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
+  "id": "db6ccaf76fcf",
+  "title": "eToro says crypto services restored after disruption that hit withdrawals",
+  "link": "https://www.leaprate.com/retail-fx-cfd/etoro-says-crypto-services-restored-after-disruption-that-hit-withdrawals/",
+  "source": "LeapRate",
+  "feed": "LeapRate",
+  "published": "2027-01-01T07:31:13Z",
+  "summary": "eToro said on Wednesday that normal crypto service had been restored after a holiday-period disruption that had also affected withdrawals. Its status notices give no cause and no figure for how many clients were affected. The post eToro says crypto services restored after…",
+  "image": "",
+  "section": "digital",
+  "also": [],
+  "assets": [
+   "Equities",
+   "Crypto"
+  ],
+  "regions": [
+   "Global"
+  ],
+  "img_checked": true
+ },
+ {
   "id": "8d81b139e7da",
   "title": "AvaTrade's 2027 Resolution: Go Long on AS Roma",
   "link": "https://www.financemagnates.com/forex/avatrades-2027-resolution-go-long-on-as-roma/",
@@ -77259,143 +77392,5 @@
    "UK & Europe"
   ],
   "img_checked": true
- },
- {
-  "id": "bbcd1e054f2e",
-  "title": "Saint Lucia and SVG Forex License in 2026: Why Neither…",
-  "link": "https://financefeeds.com/saint-lucia-svg-forex-license-2026/",
-  "source": "FinanceFeeds",
-  "feed": "FinanceFeeds",
-  "published": "2026-11-26T08:00:00Z",
-  "summary": "Search for a \"Saint Lucia forex license\" or an \"SVG forex license\" and you will find agents offering to set one up in a few weeks. The short answer is that neither island issues one. Saint Lucia and St Vincent and the Grenadines (SVG) let a broker incorporate a company quickly…",
-  "image": "https://financefeeds.com/wp-content/uploads/2023/05/pineapple-supply-co-1vg0LlKxHG8-unsplash.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "Middle East & Africa"
-  ]
- },
- {
-  "id": "7a0ce0883869",
-  "title": "Sarah Ing to step down from CMC Markets’ Board",
-  "link": "https://fxnewsgroup.com/forex-news/executives/sarah-ing-to-step-down-from-cmc-markets-board/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-26T07:46:20Z",
-  "summary": "Sarah Ing has advised that she will step down from the CMC Markets' Board with effect from 30 November 2026.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/sarah-ing.jpeg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Global"
-  ]
- },
- {
-  "id": "1e3e40045533",
-  "title": "ASIC cancels Golden Layout Plus licence, formerly Primetime Global Markets",
-  "link": "https://www.leaprate.com/regulation/asic-cancels-golden-layout-plus-licence-formerly-primetime-global-markets/",
-  "source": "LeapRate",
-  "feed": "LeapRate",
-  "published": "2026-11-26T07:40:54Z",
-  "summary": "Australian regulator ASIC has cancelled the financial services licence of Golden Layout Plus, formerly Primetime Global Markets, from 26 October 2026. The company said it has not run a financial services business since December 2023. The post ASIC cancels Golden Layout Plus…",
-  "image": "",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "2c6da0ff4509",
-  "title": "CMC Markets sees 39% leap in Revenues, Profit doubles in record H1 FY2027",
-  "link": "https://fxnewsgroup.com/forex-news/retail-forex/cmc-markets-sees-39-leap-in-revenues-profit-doubles-in-record-h1-fy2027/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-26T07:27:24Z",
-  "summary": "The problems besetting rival UK online broker IG Group do not seem to affecting CMC Markets (LON:CMCX).",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/07/Everton-CMC-Markets-2.jpg",
-  "section": "deals",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "UK & Europe"
-  ]
- },
- {
-  "id": "61eafff6ca05",
-  "title": "CMC Markets Joins UK Crypto Register as Profit More Than Doubles",
-  "link": "https://www.financemagnates.com/forex/brokers/cmc-markets-joins-uk-crypto-register-as-profit-more-than-doubles/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates · Forex",
-  "published": "2026-11-26T07:25:16Z",
-  "summary": "The UK Financial Conduct Authority (FCA) has registered CMC Markets as a cryptoasset business, the company said today (Thursday). It disclosed the approval in half-year results that showed pre-tax profit more than doubling. The FCA register lists CMC Markets UK plc as registered…",
-  "image": "https://images.financemagnates.com/images/CMC%20Markets%20half-year%20income%20and%20profit_id_5bb423a7-4472-4979-9565-4a29ca15c2eb_size900.jpeg",
-  "section": "digital",
-  "also": [
-   "deals"
-  ],
-  "assets": [
-   "Equities",
-   "FX & CFD",
-   "Crypto"
-  ],
-  "regions": [
-   "UK & Europe",
-   "Asia Pacific"
-  ],
-  "img_checked": true
- },
- {
-  "id": "650de3839738",
-  "title": "Stablecoin Supervision Starts January 18. The AML Rulebook Won't Be Ready.",
-  "link": "https://www.finextra.com/blogposting/33580/stablecoin-supervision-starts-january-18-the-aml-rulebook-wont-be-ready?utm_medium=rssfinextra&utm_source=finextrafeed",
-  "source": "Finextra",
-  "feed": "Finextra",
-  "published": "2026-11-26T07:24:50Z",
-  "summary": "Author: A finextra community member",
-  "image": "",
-  "section": "digital",
-  "also": [
-   "regulation"
-  ],
-  "assets": [
-   "Crypto"
-  ],
-  "regions": [
-   "Global"
-  ],
-  "img_checked": true
- },
- {
-  "id": "885eb8acd344",
-  "title": "Andrew Morgan to step down as Bendigo Bank’s CFO",
-  "link": "https://fxnewsgroup.com/forex-news/executives/andrew-morgan-to-step-down-as-bendigo-banks-cfo/",
-  "source": "FX News Group",
-  "feed": "FX News Group",
-  "published": "2026-11-26T07:08:11Z",
-  "summary": "Bendigo and Adelaide Bank Limited (ASX:BEN) today announced that Andrew Morgan will step down from the role of Bendigo Bank’s Chief Financial Officer.",
-  "image": "https://fxnewsgroup.com/wp-content/uploads/2026/11/image-andrew-morgan.jpg",
-  "section": "people",
-  "also": [],
-  "assets": [
-   "FX & CFD"
-  ],
-  "regions": [
-   "Asia Pacific"
-  ]
  }
 ]
