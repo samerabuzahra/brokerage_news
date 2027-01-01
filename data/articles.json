@@ -1,5 +1,23 @@
 [
  {
+  "id": "6643a523b639",
+  "title": "How much is enough for retirement and how much should be taxed?",
+  "link": "https://www.financial-planning.com/news/how-much-is-enough-for-retirement-and-how-much-should-be-taxed",
+  "source": "Financial Planning",
+  "feed": "Financial Planning",
+  "published": "2027-01-01T17:00:00Z",
+  "summary": "An independent government watchdog agency spoke with five financial planners and crunched the numbers about multimillion-dollar nest eggs and retirement savings tax incentives in the U.S. and abroad.",
+  "image": "https://www.financial-planning.com/wp-content/uploads/sites/8/2026/12/flourish-visualisation-31320032-39f85ca53fec4f7c.jpg",
+  "section": "wealth",
+  "also": [],
+  "assets": [
+   "Wealth"
+  ],
+  "regions": [
+   "Americas"
+  ]
+ },
+ {
   "id": "010dea70582c",
   "title": "Ask an Advisor: Firing clients, and other New Year resolutions",
   "link": "https://www.financial-planning.com/list/ask-an-advisor-firing-clients-and-other-new-year-resolutions",
@@ -77373,24 +77391,5 @@
   "regions": [
    "Global"
   ]
- },
- {
-  "id": "2020e4eeade5",
-  "title": "Why AML Knowledge Matters in Fintech and Financial Services",
-  "link": "https://www.financemagnates.com/thought-leadership/why-aml-knowledge-matters-in-fintech-and-financial-services/",
-  "source": "Finance Magnates",
-  "feed": "Finance Magnates",
-  "published": "2026-11-26T08:00:00Z",
-  "summary": "Anti-money laundering (AML) knowledge is an important part of working in fintech and financial services. From onboarding customers to monitoring transactions, professionals across regulated businesses need to understand how financial crime risks arise and what steps can help…",
-  "image": "https://images.financemagnates.com/images/Why%20AML%20Knowledge%20Matters%20in%20Fintech%20and%20Financial%20Services_id_ef37e9b7-e7db-4406-a48d-d11cdbd8fc50_size900.jpg",
-  "section": "regulation",
-  "also": [],
-  "assets": [
-   "Wealth"
-  ],
-  "regions": [
-   "UK & Europe"
-  ],
-  "img_checked": true
  }
 ]
